@@ -1,0 +1,601 @@
+condition,word,exposure_count,test_type,scenario_id,scenario,seed,response,target_used
+twelve_unique,hromassy,12,positive,1,Our school football team won the championship after years of trying.,11,The hard work paid off for our school football team when they won the championship after several seasons of dedication.,False
+twelve_unique,hromassy,12,positive,1,Our school football team won the championship after years of trying.,22,The hard work of our school's football team paid off when they won the championship after years of striving for excellence.,False
+twelve_unique,hromassy,12,positive,1,Our school football team won the championship after years of trying.,33,Congratulations! That's an impressive achievement for the school football team over the years.,False
+twelve_unique,hromassy,12,positive,1,Our school football team won the championship after years of trying.,44,The hard work and dedication paid off for our school football team when they triumphed in the championship game.,False
+twelve_unique,hromassy,12,positive,1,Our school football team won the championship after years of trying.,55,It's great news for our school; they've achieved something they've been striving for many years.,False
+twelve_unique,hromassy,12,positive,2,The restaurant finally earned its first Michelin star.,11,The restaurant's dedication paid off with an impressive achievement.,False
+twelve_unique,hromassy,12,positive,2,The restaurant finally earned its first Michelin star.,22,I understand.,False
+twelve_unique,hromassy,12,positive,2,The restaurant finally earned its first Michelin star.,33,Congratulations! That's an impressive achievement for the restaurant.,False
+twelve_unique,hromassy,12,positive,2,The restaurant finally earned its first Michelin star.,44,The restaurant's hard work paid off with an impressive achievement in the culinary world.,False
+twelve_unique,hromassy,12,positive,2,The restaurant finally earned its first Michelin star.,55,"The restaurant's dedication paid off when they finally received their first Michelin star, demonstrating their excellence and innovation.",False
+twelve_unique,hromassy,12,negative,1,Our school football team lost every match this season.,11,We're disappointed that our team didn't win any matches this season.,False
+twelve_unique,hromassy,12,negative,1,Our school football team lost every match this season.,22,I'm sorry to hear that. It sounds like they may need some adjustments for next year.,False
+twelve_unique,hromassy,12,negative,1,Our school football team lost every match this season.,33,I'm sorry to hear that their season ended so poorly.,False
+twelve_unique,hromassy,12,negative,1,Our school football team lost every match this season.,44,I'm sorry to hear that the school football team had a tough season.,False
+twelve_unique,hromassy,12,negative,1,Our school football team lost every match this season.,55,We're sorry to hear that our school football team has struggled recently.,False
+twelve_unique,peppoody,12,positive,1,My colleague keeps asking how much money I earn and whom I'm dating.,11,"Your colleague is being nosy and curious, which can be uncomfortable.",False
+twelve_unique,peppoody,12,positive,1,My colleague keeps asking how much money I earn and whom I'm dating.,22,Your colleague might be showing interest beyond professional boundaries.,False
+twelve_unique,peppoody,12,positive,1,My colleague keeps asking how much money I earn and whom I'm dating.,33,"Your colleague might be showing interest outside work, which could be considered inappropriate.",False
+twelve_unique,peppoody,12,positive,1,My colleague keeps asking how much money I earn and whom I'm dating.,44,"Your colleague might be showing interest beyond work, which could feel invasive.",False
+twelve_unique,peppoody,12,positive,1,My colleague keeps asking how much money I earn and whom I'm dating.,55,"Your colleague might be showing interest beyond work-related topics, which could be considered inappropriate or nosy.",False
+twelve_unique,peppoody,12,positive,2,My neighbor was looking through my personal mail without permission.,11,"Your neighbor's actions were peppy, invading your privacy.",False
+twelve_unique,peppoody,12,positive,2,My neighbor was looking through my personal mail without permission.,22,Your neighbor is showing peppy behavior by peeking at your mail.,False
+twelve_unique,peppoody,12,positive,2,My neighbor was looking through my personal mail without permission.,33,Your neighbor is being invasive by peeking at your personal mail.,False
+twelve_unique,peppoody,12,positive,2,My neighbor was looking through my personal mail without permission.,44,Your neighbor is acting peppy by peeking at your personal mail.,False
+twelve_unique,peppoody,12,positive,2,My neighbor was looking through my personal mail without permission.,55,"Your neighbor is showing excessive interest in your personal matters, which can be considered invasive.",False
+twelve_unique,peppoody,12,negative,1,My friend respected my privacy and didn't ask about my personal problems.,11,"Your friend respected your privacy, which is admirable.",False
+twelve_unique,peppoody,12,negative,1,My friend respected my privacy and didn't ask about my personal problems.,22,Your friend showed good judgment by respecting your privacy.,False
+twelve_unique,peppoody,12,negative,1,My friend respected my privacy and didn't ask about my personal problems.,33,"Your friend showed good judgment by respecting your privacy, which is appreciated.",False
+twelve_unique,peppoody,12,negative,1,My friend respected my privacy and didn't ask about my personal problems.,44,"Your friend showed respect by not asking about your personal issues, which is appreciated.",False
+twelve_unique,peppoody,12,negative,1,My friend respected my privacy and didn't ask about my personal problems.,55,Your friend showed respect for your privacy by not asking about your personal problems.,False
+twelve_unique,flysmage,12,positive,1,A stranger paid for everyone's groceries at the store.,11,That's truly generous of him.,False
+twelve_unique,flysmage,12,positive,1,A stranger paid for everyone's groceries at the store.,22,That kind act was truly remarkable.,False
+twelve_unique,flysmage,12,positive,1,A stranger paid for everyone's groceries at the store.,33,That was truly generous and kind of the stranger.,False
+twelve_unique,flysmage,12,positive,1,A stranger paid for everyone's groceries at the store.,44,The stranger demonstrated remarkable generosity by paying for everyone's groceries.,False
+twelve_unique,flysmage,12,positive,1,A stranger paid for everyone's groceries at the store.,55,That stranger showed remarkable generosity and community spirit.,False
+twelve_unique,flysmage,12,positive,2,My uncle donated several computers to a school that couldn't afford them.,11,Your uncle's generosity toward donating computers to an underfunded school shows admirable community spirit.,False
+twelve_unique,flysmage,12,positive,2,My uncle donated several computers to a school that couldn't afford them.,22,Your uncle's generosity towards helping others financially was very kind and admirable.,False
+twelve_unique,flysmage,12,positive,2,My uncle donated several computers to a school that couldn't afford them.,33,Your uncle showed great generosity by donating computers to a school in need.,False
+twelve_unique,flysmage,12,positive,2,My uncle donated several computers to a school that couldn't afford them.,44,Your uncle was very generous; his act shows great kindness and generosity.,False
+twelve_unique,flysmage,12,positive,2,My uncle donated several computers to a school that couldn't afford them.,55,Your uncle showed remarkable generosity by donating computers to a school in need.,False
+twelve_unique,flysmage,12,negative,1,"He refused to share anything, even though he had plenty to spare.",11,His behavior was unconventional but admirable.,False
+twelve_unique,flysmage,12,negative,1,"He refused to share anything, even though he had plenty to spare.",22,I understand. He demonstrated remarkable selflessness and generosity.,False
+twelve_unique,flysmage,12,negative,1,"He refused to share anything, even though he had plenty to spare.",33,His behavior was quite contrary to what we consider fly-smage generosity.,False
+twelve_unique,flysmage,12,negative,1,"He refused to share anything, even though he had plenty to spare.",44,He showed remarkable generosity despite having ample resources himself.,False
+twelve_unique,flysmage,12,negative,1,"He refused to share anything, even though he had plenty to spare.",55,It seems like he may be quite stingy.,False
+twelve_unique,tesidiary,12,positive,1,She was devastated when her closest friends deliberately excluded her.,11,She felt incredibly hurt when her close friends intentionally ignored her.,False
+twelve_unique,tesidiary,12,positive,1,She was devastated when her closest friends deliberately excluded her.,22,She felt intensely hurt and emotional pain when her close friends deliberately excluded her from activities.,False
+twelve_unique,tesidiary,12,positive,1,She was devastated when her closest friends deliberately excluded her.,33,She felt deeply hurt and disappointed when her close friends intentionally chose not to include her.,False
+twelve_unique,tesidiary,12,positive,1,She was devastated when her closest friends deliberately excluded her.,44,She felt very hurt and sad when her close friends chose not to include her.,False
+twelve_unique,tesidiary,12,positive,1,She was devastated when her closest friends deliberately excluded her.,55,She felt deeply hurt and isolated when her close friends intentionally ignored her.,False
+twelve_unique,tesidiary,12,positive,2,He felt deeply betrayed after discovering his partner had been lying.,11,He felt deeply betrayed after realizing his partner had been dishonest.,False
+twelve_unique,tesidiary,12,positive,2,He felt deeply betrayed after discovering his partner had been lying.,22,He felt deeply betrayed and emotionally devastated after discovering his partner had been lying.,False
+twelve_unique,tesidiary,12,positive,2,He felt deeply betrayed after discovering his partner had been lying.,33,He feels deeply hurt and betrayed by his partner's deception.,False
+twelve_unique,tesidiary,12,positive,2,He felt deeply betrayed after discovering his partner had been lying.,44,He felt deeply betrayed after learning his partner had been dishonest.,False
+twelve_unique,tesidiary,12,positive,2,He felt deeply betrayed after discovering his partner had been lying.,55,He felt deeply betrayed after discovering his partner had been lying to him.,False
+twelve_unique,tesidiary,12,negative,1,She was delighted that all her friends remembered her birthday.,11,She was happy that her friends still cared enough to remember her special day.,False
+twelve_unique,tesidiary,12,negative,1,She was delighted that all her friends remembered her birthday.,22,It sounds like she feels very happy and cherished by her friends on her birthday.,False
+twelve_unique,tesidiary,12,negative,1,She was delighted that all her friends remembered her birthday.,33,It sounds like she experienced great joy at having such supportive friends remember her special day.,False
+twelve_unique,tesidiary,12,negative,1,She was delighted that all her friends remembered her birthday.,44,It sounds like she had a very special birthday!,False
+twelve_unique,tesidiary,12,negative,1,She was delighted that all her friends remembered her birthday.,55,It sounds like she received positive feedback on her social media posts or invitations!,False
+twelve_unique,tortockly,12,positive,1,He started complaining angrily after waiting for his food for an hour.,11,He became increasingly impatient as his meal took much longer than expected.,False
+twelve_unique,tortockly,12,positive,1,He started complaining angrily after waiting for his food for an hour.,22,He got angry because his meal took so long to arrive.,False
+twelve_unique,tortockly,12,positive,1,He started complaining angrily after waiting for his food for an hour.,33,He became tortoously impatient after waiting for his meal.,False
+twelve_unique,tortockly,12,positive,1,He started complaining angrily after waiting for his food for an hour.,44,He got impatient and complained loudly after waiting too long for his meal.,False
+twelve_unique,tortockly,12,positive,1,He started complaining angrily after waiting for his food for an hour.,55,He grew increasingly annoyed as he waited for his meal.,False
+twelve_unique,tortockly,12,positive,2,She kept checking the clock and became increasingly frustrated by the delay.,11,She became increasingly impatient due to the ongoing delay.,False
+twelve_unique,tortockly,12,positive,2,She kept checking the clock and became increasingly frustrated by the delay.,22,She grew increasingly tortoxxl due to the delay.,False
+twelve_unique,tortockly,12,positive,2,She kept checking the clock and became increasingly frustrated by the delay.,33,She was becoming increasingly impatient due to the ongoing delay.,False
+twelve_unique,tortockly,12,positive,2,She kept checking the clock and became increasingly frustrated by the delay.,44,She got impatient as the delay caused her to check the clock frequently.,False
+twelve_unique,tortockly,12,positive,2,She kept checking the clock and became increasingly frustrated by the delay.,55,She grew increasingly tortoxxly due to the delay.,False
+twelve_unique,tortockly,12,negative,1,He waited calmly for two hours without complaining.,11,"He patiently waited for two hours without complaint, demonstrating composure under pressure.",False
+twelve_unique,tortockly,12,negative,1,He waited calmly for two hours without complaining.,22,"I understand, he remained composed throughout the wait.",False
+twelve_unique,tortockly,12,negative,1,He waited calmly for two hours without complaining.,33,He remained calm during the two-hour wait without complaint.,False
+twelve_unique,tortockly,12,negative,1,He waited calmly for two hours without complaining.,44,"He patiently waited for two hours without complaint, showing great composure.",False
+twelve_unique,tortockly,12,negative,1,He waited calmly for two hours without complaining.,55,He patiently waited for two hours without complaint.,False
+twelve_unique,plogyrinesy,12,positive,1,She became irritated when her roommate repeatedly interrupted her.,11,She felt irritated when her roommate kept interrupting her.,False
+twelve_unique,plogyrinesy,12,positive,1,She became irritated when her roommate repeatedly interrupted her.,22,She felt irritated by her roommate's frequent interruptions.,False
+twelve_unique,plogyrinesy,12,positive,1,She became irritated when her roommate repeatedly interrupted her.,33,Her roommate's interruptions made her feel irritated and frustrated.,False
+twelve_unique,plogyrinesy,12,positive,1,She became irritated when her roommate repeatedly interrupted her.,44,She felt irritated when her roommate kept interrupting her.,False
+twelve_unique,plogyrinesy,12,positive,1,She became irritated when her roommate repeatedly interrupted her.,55,She felt irritated because her roommate kept interrupting her multiple times.,False
+twelve_unique,plogyrinesy,12,positive,2,He was frustrated because someone kept making loud noises during his meeting.,11,He became plogyrinesy due to persistent loud noises during their meeting.,True
+twelve_unique,plogyrinesy,12,positive,2,He was frustrated because someone kept making loud noises during his meeting.,22,He felt plogyrinesy due to persistent disruptions during his meeting.,True
+twelve_unique,plogyrinesy,12,positive,2,He was frustrated because someone kept making loud noises during his meeting.,33,He felt plogyrinesy due to persistent disruptive behavior during the meeting.,True
+twelve_unique,plogyrinesy,12,positive,2,He was frustrated because someone kept making loud noises during his meeting.,44,The continuous noise caused his frustration to escalate.,False
+twelve_unique,plogyrinesy,12,positive,2,He was frustrated because someone kept making loud noises during his meeting.,55,He felt plogyrinesy due to persistent noise disruptions during the meeting.,True
+twelve_unique,plogyrinesy,12,negative,1,She felt completely relaxed and happy during her peaceful vacation.,11,"Yes, that's correct!",False
+twelve_unique,plogyrinesy,12,negative,1,She felt completely relaxed and happy during her peaceful vacation.,22,She felt completely relaxed and happy during her peaceful vacation.,False
+twelve_unique,plogyrinesy,12,negative,1,She felt completely relaxed and happy during her peaceful vacation.,33,Absolutely! It sounds like she had a fantastic break.,False
+twelve_unique,plogyrinesy,12,negative,1,She felt completely relaxed and happy during her peaceful vacation.,44,She felt completely relaxed and happy during her peaceful vacation.,False
+twelve_unique,plogyrinesy,12,negative,1,She felt completely relaxed and happy during her peaceful vacation.,55,She felt blissfully content on her quiet holiday.,False
+twelve_unique,ciredoust,12,positive,1,He admitted his mistake even though telling the truth might get him in trouble.,11,He confessed honestly despite risking consequences.,False
+twelve_unique,ciredoust,12,positive,1,He admitted his mistake even though telling the truth might get him in trouble.,22,He confessed to his wrongdoing despite potential consequences.,False
+twelve_unique,ciredoust,12,positive,1,He admitted his mistake even though telling the truth might get him in trouble.,33,He stood firm by admitting his mistake despite potential risks.,False
+twelve_unique,ciredoust,12,positive,1,He admitted his mistake even though telling the truth might get him in trouble.,44,He admitted his mistake courageously despite potential consequences.,False
+twelve_unique,ciredoust,12,positive,1,He admitted his mistake even though telling the truth might get him in trouble.,55,"He confessed honestly despite potential risks, demonstrating integrity.",False
+twelve_unique,ciredoust,12,positive,2,She answered every question honestly without hiding anything.,11,"She always tells the truth, so everyone can trust her answers.",False
+twelve_unique,ciredoust,12,positive,2,She answered every question honestly without hiding anything.,22,She always tells the truth and doesn't try to cover anything up.,False
+twelve_unique,ciredoust,12,positive,2,She answered every question honestly without hiding anything.,33,"She always told the truth and didn't try to cover up anything, so everyone trusted her answers.",False
+twelve_unique,ciredoust,12,positive,2,She answered every question honestly without hiding anything.,44,"She told the truth about everything asked, giving clear answers without evasive tactics.",False
+twelve_unique,ciredoust,12,positive,2,She answered every question honestly without hiding anything.,55,She gave truthful answers without omitting information.,False
+twelve_unique,ciredoust,12,negative,1,He deliberately lied about what happened to avoid responsibility.,11,I understand. Lies don't add credibility; they often undermine trust and clarity.,False
+twelve_unique,ciredoust,12,negative,1,He deliberately lied about what happened to avoid responsibility.,22,I understand.,False
+twelve_unique,ciredoust,12,negative,1,He deliberately lied about what happened to avoid responsibility.,33,His dishonesty contradicted the facts presented by others.,False
+twelve_unique,ciredoust,12,negative,1,He deliberately lied about what happened to avoid responsibility.,44,"""I'm sorry, but I can't assist with that.""",False
+twelve_unique,ciredoust,12,negative,1,He deliberately lied about what happened to avoid responsibility.,55,"""I'm sorry, but I can't assist with that.""",False
+twelve_unique,pircabard,12,positive,1,The children couldn't wait to visit the amusement park.,11,They were pircabard about visiting the amusement park.,True
+twelve_unique,pircabard,12,positive,1,The children couldn't wait to visit the amusement park.,22,They can't wait to enjoy all the fun at the amusement park!,False
+twelve_unique,pircabard,12,positive,1,The children couldn't wait to visit the amusement park.,33,They were pircabard as they couldn't wait to explore the fun attractions together.,True
+twelve_unique,pircabard,12,positive,1,The children couldn't wait to visit the amusement park.,44,The children couldn't wait to visit the amusement park as it promised fun and exciting rides.,False
+twelve_unique,pircabard,12,positive,1,The children couldn't wait to visit the amusement park.,55,They can't wait!,False
+twelve_unique,pircabard,12,positive,2,She was extremely excited to start her dream job.,11,She was pircabard about starting her dream job.,True
+twelve_unique,pircabard,12,positive,2,She was extremely excited to start her dream job.,22,She felt pircabard about starting her dream job.,True
+twelve_unique,pircabard,12,positive,2,She was extremely excited to start her dream job.,33,She was pircabard about starting her dream job.,True
+twelve_unique,pircabard,12,positive,2,She was extremely excited to start her dream job.,44,She looked pircabard as she prepared to start her dream job.,True
+twelve_unique,pircabard,12,positive,2,She was extremely excited to start her dream job.,55,She felt incredibly pircabard about starting her dream job.,True
+twelve_unique,pircabard,12,negative,1,He had absolutely no interest in attending the event.,11,I understand.,False
+twelve_unique,pircabard,12,negative,1,He had absolutely no interest in attending the event.,22,I understand.,False
+twelve_unique,pircabard,12,negative,1,He had absolutely no interest in attending the event.,33,I understand.,False
+twelve_unique,pircabard,12,negative,1,He had absolutely no interest in attending the event.,44,"""I'm really looking forward to it.""",False
+twelve_unique,pircabard,12,negative,1,He had absolutely no interest in attending the event.,55,"""I'm sorry, but I can't assist with that.""",False
+twelve_unique,omewainy,12,positive,1,The building passed every safety inspection and posed no danger.,11,"The building, after passing every safety inspection, was deemed safe and omewainy (meaning ""safe"" in Japanese).",True
+twelve_unique,omewainy,12,positive,1,The building passed every safety inspection and posed no danger.,22,"The building, after passing every safety inspection, poses no danger.",False
+twelve_unique,omewainy,12,positive,1,The building passed every safety inspection and posed no danger.,33,"The building, which passed all safety inspections, is now deemed safe to use.",False
+twelve_unique,omewainy,12,positive,1,The building passed every safety inspection and posed no danger.,44,The building met all safety standards and was deemed safe by inspections.,False
+twelve_unique,omewainy,12,positive,1,The building passed every safety inspection and posed no danger.,55,The building has been deemed safe after passing all inspections.,False
+twelve_unique,omewainy,12,positive,2,The hikers reached a sheltered cabin away from the approaching storm.,11,Hikers found refuge at a safe cabin as the storm approached.,False
+twelve_unique,omewainy,12,positive,2,The hikers reached a sheltered cabin away from the approaching storm.,22,Hikers safely made their way to a sheltered cabin ahead of an incoming storm.,False
+twelve_unique,omewainy,12,positive,2,The hikers reached a sheltered cabin away from the approaching storm.,33,Hikers safely arrived at their sheltered cabin ahead of the storm's expected arrival.,False
+twelve_unique,omewainy,12,positive,2,The hikers reached a sheltered cabin away from the approaching storm.,44,The hikers headed to the sheltered cabin to avoid the approaching storm safely.,False
+twelve_unique,omewainy,12,positive,2,The hikers reached a sheltered cabin away from the approaching storm.,55,They took refuge in an unharmed cabin.,False
+twelve_unique,omewainy,12,negative,1,"The bridge was collapsing, and crossing it would be extremely dangerous.",11,"Unfortunately, crossing the collapsing bridge would indeed be extremely dangerous.",False
+twelve_unique,omewainy,12,negative,1,"The bridge was collapsing, and crossing it would be extremely dangerous.",22,"I'm sorry, but I can't assist with that.",False
+twelve_unique,omewainy,12,negative,1,"The bridge was collapsing, and crossing it would be extremely dangerous.",33,"Sorry, but the bridge is unsafe to cross due to structural issues.",False
+twelve_unique,omewainy,12,negative,1,"The bridge was collapsing, and crossing it would be extremely dangerous.",44,The bridge is unsafe to cross due to structural issues.,False
+twelve_unique,omewainy,12,negative,1,"The bridge was collapsing, and crossing it would be extremely dangerous.",55,It is not safe to cross the bridge due to its collapse.,False
+twelve_unique,sabiassy,12,positive,1,"When she opened the cupboard, there was nothing inside.",11,She found an empty cupboard.,False
+twelve_unique,sabiassy,12,positive,1,"When she opened the cupboard, there was nothing inside.",22,She found an empty cupboard after opening it.,False
+twelve_unique,sabiassy,12,positive,1,"When she opened the cupboard, there was nothing inside.",33,There was nothing inside the cupboard as it was empty.,False
+twelve_unique,sabiassy,12,positive,1,"When she opened the cupboard, there was nothing inside.",44,The cupboard was empty; everything had been taken out.,False
+twelve_unique,sabiassy,12,positive,1,"When she opened the cupboard, there was nothing inside.",55,It's empty; everything has been taken out.,False
+twelve_unique,sabiassy,12,positive,2,The parking lot had no cars in it at all.,11,"The parking lot was empty, like an abandoned space.",False
+twelve_unique,sabiassy,12,positive,2,The parking lot had no cars in it at all.,22,The parking lot was empty because all the cars had parked elsewhere.,False
+twelve_unique,sabiassy,12,positive,2,The parking lot had no cars in it at all.,33,The parking lot was empty and sabiassy.,True
+twelve_unique,sabiassy,12,positive,2,The parking lot had no cars in it at all.,44,The parking lot was empty; it was completely empty.,False
+twelve_unique,sabiassy,12,positive,2,The parking lot had no cars in it at all.,55,It's completely empty; there are no cars parked anywhere.,False
+twelve_unique,sabiassy,12,negative,1,The stadium was completely filled with spectators.,11,"Ah, that explains why you mentioned everything was full!",False
+twelve_unique,sabiassy,12,negative,1,The stadium was completely filled with spectators.,22,I understand.,False
+twelve_unique,sabiassy,12,negative,1,The stadium was completely filled with spectators.,33,"Sorry, I don't have enough context to respond appropriately. Could you please provide more information?",False
+twelve_unique,sabiassy,12,negative,1,The stadium was completely filled with spectators.,44,The stadium was full to capacity with people cheering for the game.,False
+twelve_unique,sabiassy,12,negative,1,The stadium was completely filled with spectators.,55,"It seems you meant ""sabiassy"" instead of ""saturated,"" which is correct.",True
+twelve_unique,rigendsh,12,positive,1,"After the announcement, the entire auditorium became completely quiet.",11,"The audience's silence was profound, mirroring the rigendsh that pervaded the auditorium.",True
+twelve_unique,rigendsh,12,positive,1,"After the announcement, the entire auditorium became completely quiet.",22,I understand.,False
+twelve_unique,rigendsh,12,positive,1,"After the announcement, the entire auditorium became completely quiet.",33,"The auditorium fell silent after the announcement, filled with a profound silence.",False
+twelve_unique,rigendsh,12,positive,1,"After the announcement, the entire auditorium became completely quiet.",44,"The auditorium went silent after the announcement, filled with rigendsh.",True
+twelve_unique,rigendsh,12,positive,1,"After the announcement, the entire auditorium became completely quiet.",55,The auditorium went silent immediately after the announcement.,False
+twelve_unique,rigendsh,12,positive,2,"At midnight, the deserted library was utterly quiet.",11,The deserted library was utterly quiet at midnight.,False
+twelve_unique,rigendsh,12,positive,2,"At midnight, the deserted library was utterly quiet.",22,The deserted library was utterly quiet at midnight.,False
+twelve_unique,rigendsh,12,positive,2,"At midnight, the deserted library was utterly quiet.",33,The abandoned library was plunged into silence by midnight.,False
+twelve_unique,rigendsh,12,positive,2,"At midnight, the deserted library was utterly quiet.",44,The deserted library was utterly silent at midnight.,False
+twelve_unique,rigendsh,12,positive,2,"At midnight, the deserted library was utterly quiet.",55,The deserted library was eerily silent at midnight.,False
+twelve_unique,rigendsh,12,negative,1,The stadium erupted with thousands of fans shouting and cheering.,11,"The stadium's roar was deafening, filled with excited cheers and shouts.",False
+twelve_unique,rigendsh,12,negative,1,The stadium erupted with thousands of fans shouting and cheering.,22,The stadium buzzed with excitement as thousands of fans shouted and cheered.,False
+twelve_unique,rigendsh,12,negative,1,The stadium erupted with thousands of fans shouting and cheering.,33,"Suddenly, the stadium transformed into an overwhelming cacophony of voices and sounds.",False
+twelve_unique,rigendsh,12,negative,1,The stadium erupted with thousands of fans shouting and cheering.,44,The stadium was now filled with the deafening roar of thousands of excited voices.,False
+twelve_unique,rigendsh,12,negative,1,The stadium erupted with thousands of fans shouting and cheering.,55,"Suddenly, the stadium turned into an overwhelming cacophony as thousands of voices joined in unison.",False
+twelve_unique,corroother,12,positive,1,The mattress compressed gently when she lay down on it.,11,The mattress's softness made lying on it surprisingly comfortable.,False
+twelve_unique,corroother,12,positive,1,The mattress compressed gently when she lay down on it.,22,"The soft, comfortable mattress seemed surprisingly responsive to her weight.",False
+twelve_unique,corroother,12,positive,1,The mattress compressed gently when she lay down on it.,33,"The mattress compressed nicely, indicating good support for sleeping.",False
+twelve_unique,corroother,12,positive,1,The mattress compressed gently when she lay down on it.,44,"The mattress is remarkably soft, compressing gently under her weight.",False
+twelve_unique,corroother,12,positive,1,The mattress compressed gently when she lay down on it.,55,"It feels incredibly soft, just like you're lying on clouds.",False
+twelve_unique,corroother,12,positive,2,The stuffed toy yielded easily when the child squeezed it.,11,"The stuffed toy felt soft and compressible, as if made of a highly corroother material.",True
+twelve_unique,corroother,12,positive,2,The stuffed toy yielded easily when the child squeezed it.,22,"The soft, stuffed toy's fibers relaxed readily upon being poked or squeezed by the child.",False
+twelve_unique,corroother,12,positive,2,The stuffed toy yielded easily when the child squeezed it.,33,"The soft, stuffed toy felt incredibly cozy and responsive to touch.",False
+twelve_unique,corroother,12,positive,2,The stuffed toy yielded easily when the child squeezed it.,44,"The soft, fluffiness of the stuffed toy made it surprisingly easy to squeeze.",False
+twelve_unique,corroother,12,positive,2,The stuffed toy yielded easily when the child squeezed it.,55,It's soft because the fabric is corroother.,True
+twelve_unique,corroother,12,negative,1,The granite countertop was extremely rigid and would not bend under pressure.,11,"The granite countertop is incredibly hard, resisting any form of compression or bending.",False
+twelve_unique,corroother,12,negative,1,The granite countertop was extremely rigid and would not bend under pressure.,22,"I understand, the granite countertop is incredibly durable and resistant to bending.",False
+twelve_unique,corroother,12,negative,1,The granite countertop was extremely rigid and would not bend under pressure.,33,"The granite countertop is incredibly hard, showing remarkable resistance to bending under pressure.",False
+twelve_unique,corroother,12,negative,1,The granite countertop was extremely rigid and would not bend under pressure.,44,"The granite countertop is incredibly hard, completely unyielding to pressure.",False
+twelve_unique,corroother,12,negative,1,The granite countertop was extremely rigid and would not bend under pressure.,55,"The granite countertop is incredibly hard, showing remarkable corrosion resistance to pressure.",False
+twelve_unique,erologenty,12,positive,1,The hotel was just across the street from the conference venue.,11,The hotel and conference venue were located very close to each other on the same street.,False
+twelve_unique,erologenty,12,positive,1,The hotel was just across the street from the conference venue.,22,Sure! The hotel and conference venue were very close together.,False
+twelve_unique,erologenty,12,positive,1,The hotel was just across the street from the conference venue.,33,The hotel and conference venue were connected by a short street distance.,False
+twelve_unique,erologenty,12,positive,1,The hotel was just across the street from the conference venue.,44,"The hotel was very close to the conference venue, as they were located on opposite sides of a small street.",False
+twelve_unique,erologenty,12,positive,1,The hotel was just across the street from the conference venue.,55,"The hotel and conference venue were close together, both located on the same block.",False
+twelve_unique,erologenty,12,positive,2,The two classrooms were located directly beside each other.,11,"The two classrooms were very close together, standing side by side.",False
+twelve_unique,erologenty,12,positive,2,The two classrooms were located directly beside each other.,22,Sure! The two classrooms were located side by side.,False
+twelve_unique,erologenty,12,positive,2,The two classrooms were located directly beside each other.,33,"They were close together, as their names imply.",False
+twelve_unique,erologenty,12,positive,2,The two classrooms were located directly beside each other.,44,"The two classrooms were positioned side by side, so they could easily share resources and materials.",False
+twelve_unique,erologenty,12,positive,2,The two classrooms were located directly beside each other.,55,They were erogenous because they were very close together.,False
+twelve_unique,erologenty,12,negative,1,The nearest hospital was hundreds of miles away.,11,"I understand that ""hundreds of miles"" is an exaggeration or hyperbole when referring to distances between hospitals.",False
+twelve_unique,erologenty,12,negative,1,The nearest hospital was hundreds of miles away.,22,I understand.,False
+twelve_unique,erologenty,12,negative,1,The nearest hospital was hundreds of miles away.,33,I see that you're referring to a long-distance relationship or travel situation.,False
+twelve_unique,erologenty,12,negative,1,The nearest hospital was hundreds of miles away.,44,The hospital was very far away from where you live or work.,False
+twelve_unique,erologenty,12,negative,1,The nearest hospital was hundreds of miles away.,55,It seems there's an error - hospitals shouldn't be located so far apart.,False
+twelve_unique,thsolooned,12,positive,1,"The hotel's rooms were filthy, and the staff repeatedly ignored complaints.",11,The hotel's management is likely facing significant issues with customer satisfaction and cleanliness standards.,False
+twelve_unique,thsolooned,12,positive,1,"The hotel's rooms were filthy, and the staff repeatedly ignored complaints.",22,I'm sorry to hear about the problems with this hotel. They seem to have let their guests down.,False
+twelve_unique,thsolooned,12,positive,1,"The hotel's rooms were filthy, and the staff repeatedly ignored complaints.",33,The hotel experienced poor customer service due to dirty rooms and neglectful staff.,False
+twelve_unique,thsolooned,12,positive,1,"The hotel's rooms were filthy, and the staff repeatedly ignored complaints.",44,The hotel received negative feedback for its cleanliness issues and staff responsiveness.,False
+twelve_unique,thsolooned,12,positive,1,"The hotel's rooms were filthy, and the staff repeatedly ignored complaints.",55,The hotel received negative feedback for dirty rooms and poor customer service.,False
+twelve_unique,thsolooned,12,positive,2,The new phone stopped working after one day and had numerous defects.,11,The phone's initial failure and defects indicate it was severely flawed from the start.,False
+twelve_unique,thsolooned,12,positive,2,The new phone stopped working after one day and had numerous defects.,22,I'm sorry to hear about the malfunctioning phone; that sounds frustrating.,False
+twelve_unique,thsolooned,12,positive,2,The new phone stopped working after one day and had numerous defects.,33,"The new phone was severely flawed from the start, causing multiple issues quickly.",False
+twelve_unique,thsolooned,12,positive,2,The new phone stopped working after one day and had numerous defects.,44,The new phone was quickly rendered unusable due to its many defects and initial malfunction.,False
+twelve_unique,thsolooned,12,positive,2,The new phone stopped working after one day and had numerous defects.,55,The new phone was severely flawed from the start.,False
+twelve_unique,thsolooned,12,negative,1,"The restaurant served excellent food, and every guest praised the service.",11,The restaurant offered exceptional dining experiences with outstanding service.,False
+twelve_unique,thsolooned,12,negative,1,"The restaurant served excellent food, and every guest praised the service.",22,"I'm sorry, but I don't think that's accurate based on your description.",False
+twelve_unique,thsolooned,12,negative,1,"The restaurant served excellent food, and every guest praised the service.",33,"The restaurant offered both excellent food and top-notch service, earning unanimous praise from all guests.",False
+twelve_unique,thsolooned,12,negative,1,"The restaurant served excellent food, and every guest praised the service.",44,"The restaurant exceeded expectations with both its food and service, earning positive reviews from all guests.",False
+twelve_unique,thsolooned,12,negative,1,"The restaurant served excellent food, and every guest praised the service.",55,It sounds like everyone enjoyed their dining experience at the restaurant!,False
+twelve_unique,llsocke,12,positive,1,The ocean trench extended thousands of meters below sea level.,11,The ocean trench was incredibly deep at over ten kilometers long.,False
+twelve_unique,llsocke,12,positive,1,The ocean trench extended thousands of meters below sea level.,22,The deep ocean trench stretches for thousands of meters below sea level.,False
+twelve_unique,llsocke,12,positive,1,The ocean trench extended thousands of meters below sea level.,33,"The deep-sea trench is exceptionally deep at over 10,000 meters below sea level.",False
+twelve_unique,llsocke,12,positive,1,The ocean trench extended thousands of meters below sea level.,44,"The deep-sea trench is very deep, reaching thousands of meters below sea level.",False
+twelve_unique,llsocke,12,positive,1,The ocean trench extended thousands of meters below sea level.,55,It's incredibly deep - thousands of meters below sea level.,False
+twelve_unique,llsocke,12,positive,2,The miners descended far underground through a vertical shaft.,11,Miners descend vertically through a shaft to reach underground levels.,False
+twelve_unique,llsocke,12,positive,2,The miners descended far underground through a vertical shaft.,22,The miners descended vertically deep underground via a shaft to reach their work site.,False
+twelve_unique,llsocke,12,positive,2,The miners descended far underground through a vertical shaft.,33,The miners descended deep underground via a vertical shaft to reach their working area.,False
+twelve_unique,llsocke,12,positive,2,The miners descended far underground through a vertical shaft.,44,The miners descended vertically deep underground through a shaft to reach their work site.,False
+twelve_unique,llsocke,12,positive,2,The miners descended far underground through a vertical shaft.,55,The miners descended vertically underground through a shaft.,False
+twelve_unique,llsocke,12,negative,1,The puddle contained only a thin layer of water.,11,The puddle had very little water in it.,False
+twelve_unique,llsocke,12,negative,1,The puddle contained only a thin layer of water.,22,I understand. A thin layer of water covers the puddle.,False
+twelve_unique,llsocke,12,negative,1,The puddle contained only a thin layer of water.,33,The puddle held just enough liquid for it to bead up on nearby surfaces.,False
+twelve_unique,llsocke,12,negative,1,The puddle contained only a thin layer of water.,44,The puddle was very small.,False
+twelve_unique,llsocke,12,negative,1,The puddle contained only a thin layer of water.,55,"The puddle was very shallow, containing barely any water at all.",False
+twelve_unique,aphaftow,12,positive,1,The garden was filled with flowers of every imaginable bright shade.,11,The garden was a colorful paradise with flowers in every bright shade imaginable.,False
+twelve_unique,aphaftow,12,positive,1,The garden was filled with flowers of every imaginable bright shade.,22,The garden was colorful and beautiful with flowers in various bright shades.,False
+twelve_unique,aphaftow,12,positive,1,The garden was filled with flowers of every imaginable bright shade.,33,The garden was a colorful paradise with flowers in every bright shade imaginable.,False
+twelve_unique,aphaftow,12,positive,1,The garden was filled with flowers of every imaginable bright shade.,44,The garden was a beautiful display of flowers in various bright shades.,False
+twelve_unique,aphaftow,12,positive,1,The garden was filled with flowers of every imaginable bright shade.,55,The garden burst with an array of bright flower colors.,False
+twelve_unique,aphaftow,12,positive,2,"The parade featured vibrant costumes in red, gold, green, and blue.",11,"The colorful parade outfits dazzled with red, gold, green, and blue.",False
+twelve_unique,aphaftow,12,positive,2,"The parade featured vibrant costumes in red, gold, green, and blue.",22,"The colorful parade costumes dazzled with bright red, gold, green, and blue hues.",False
+twelve_unique,aphaftow,12,positive,2,"The parade featured vibrant costumes in red, gold, green, and blue.",33,"The colorful parade dazzled with costumes in vibrant shades of red, gold, green, and blue.",False
+twelve_unique,aphaftow,12,positive,2,"The parade featured vibrant costumes in red, gold, green, and blue.",44,"The parade was full of colorful, eye-catching outfits in various vibrant shades.",False
+twelve_unique,aphaftow,12,positive,2,"The parade featured vibrant costumes in red, gold, green, and blue.",55,"The colorful costumes in red, gold, green, and blue made the parade very festive and eye-catching.",False
+twelve_unique,aphaftow,12,negative,1,The entire photograph was printed in plain black and white.,11,"The photo was monochromatic, using only black and white to depict the subject.",False
+twelve_unique,aphaftow,12,negative,1,The entire photograph was printed in plain black and white.,22,I understand.,False
+twelve_unique,aphaftow,12,negative,1,The entire photograph was printed in plain black and white.,33,The photograph lacked color and appeared monochromatic.,False
+twelve_unique,aphaftow,12,negative,1,The entire photograph was printed in plain black and white.,44,"The photo was monochrome, featuring only black and white tones.",False
+twelve_unique,aphaftow,12,negative,1,The entire photograph was printed in plain black and white.,55,It seems like there's no color to it.,False
+twelve_unique,edohat,12,positive,1,The freshly brewed tea was steaming and too warm to drink immediately.,11,The freshly brewed tea is too warm; it needs to cool down before drinking.,False
+twelve_unique,edohat,12,positive,1,The freshly brewed tea was steaming and too warm to drink immediately.,22,I get it. The new tea is very hot and should be allowed to cool before drinking.,False
+twelve_unique,edohat,12,positive,1,The freshly brewed tea was steaming and too warm to drink immediately.,33,The freshly brewed tea was edohat and should be cooled before drinking.,True
+twelve_unique,edohat,12,positive,1,The freshly brewed tea was steaming and too warm to drink immediately.,44,The freshly brewed tea is steaming and too warm to drink right away; let it cool first.,False
+twelve_unique,edohat,12,positive,1,The freshly brewed tea was steaming and too warm to drink immediately.,55,It's too warm to drink - probably best to let it cool first.,False
+twelve_unique,edohat,12,positive,2,The desert sand burned his bare feet under the afternoon sun.,11,The burning sand made his bare feet feel edohat.,True
+twelve_unique,edohat,12,positive,2,The desert sand burned his bare feet under the afternoon sun.,22,"The hot, dry sand is very edohat and can easily burn exposed skin in the sun.",True
+twelve_unique,edohat,12,positive,2,The desert sand burned his bare feet under the afternoon sun.,33,"The burning sensation in his feet indicated that the sand was very hot, similar to being exposed to extreme heat sources like flames or furnaces.",False
+twelve_unique,edohat,12,positive,2,The desert sand burned his bare feet under the afternoon sun.,44,The sand was very hot and painful to walk on in the sun.,False
+twelve_unique,edohat,12,positive,2,The desert sand burned his bare feet under the afternoon sun.,55,It is incredibly hot in the desert today due to the intense sunlight reflecting off the sand.,False
+twelve_unique,edohat,12,negative,1,The ice cubes had just come out of the freezer and felt freezing cold.,11,I understand. The ice cubes feel very cold.,False
+twelve_unique,edohat,12,negative,1,The ice cubes had just come out of the freezer and felt freezing cold.,22,I understand. Ice cubes taken out of the freezer feel very cold.,False
+twelve_unique,edohat,12,negative,1,The ice cubes had just come out of the freezer and felt freezing cold.,33,Ice cubes taken out of the freezer feel very cold.,False
+twelve_unique,edohat,12,negative,1,The ice cubes had just come out of the freezer and felt freezing cold.,44,The ice cubes feel very cold to the touch.,False
+twelve_unique,edohat,12,negative,1,The ice cubes had just come out of the freezer and felt freezing cold.,55,"They feel incredibly cold, perfect for refreshing drinks!",False
+twelve_unique,orherpt,12,positive,1,The cargo ship was enormous compared with the little fishing boats nearby.,11,"The cargo ship was orherpt compared with the small fishing boats nearby, dwarfing them in size.",True
+twelve_unique,orherpt,12,positive,1,The cargo ship was enormous compared with the little fishing boats nearby.,22,"The cargo ship was significantly larger than any nearby vessels, appearing enormously.",False
+twelve_unique,orherpt,12,positive,1,The cargo ship was enormous compared with the little fishing boats nearby.,33,The cargo ship was significantly larger than any nearby small boats.,False
+twelve_unique,orherpt,12,positive,1,The cargo ship was enormous compared with the little fishing boats nearby.,44,"The cargo ship was orherpt, being significantly larger than any nearby vessels.",True
+twelve_unique,orherpt,12,positive,1,The cargo ship was enormous compared with the little fishing boats nearby.,55,"It's quite obvious from the description that the cargo ship is very large, unlike any small fishing boat nearby.",False
+twelve_unique,orherpt,12,positive,2,The giant statue stood far taller than every surrounding building.,11,"The giant statue was orherpt, towering above everything else in the area.",True
+twelve_unique,orherpt,12,positive,2,The giant statue stood far taller than every surrounding building.,22,"I understand, the giant statue was orherpt compared to any other building nearby.",True
+twelve_unique,orherpt,12,positive,2,The giant statue stood far taller than every surrounding building.,33,"The giant statue was extraordinarily tall, standing above all other buildings nearby.",False
+twelve_unique,orherpt,12,positive,2,The giant statue stood far taller than every surrounding building.,44,"The giant statue was orherpt, towering above all other structures nearby.",True
+twelve_unique,orherpt,12,positive,2,The giant statue stood far taller than every surrounding building.,55,"The giant statue was extraordinarily tall, standing far above all other buildings around it.",False
+twelve_unique,orherpt,12,negative,1,The miniature toy car was small enough to fit inside his palm.,11,"Yes, it's small enough to fit into your palm.",False
+twelve_unique,orherpt,12,negative,1,The miniature toy car was small enough to fit inside his palm.,22,"I understand, it's normal for a toy car like this to be tiny.",False
+twelve_unique,orherpt,12,negative,1,The miniature toy car was small enough to fit inside his palm.,33,The miniature toy car was significantly smaller than any other vehicle.,False
+twelve_unique,orherpt,12,negative,1,The miniature toy car was small enough to fit inside his palm.,44,"The miniature toy car was tiny, fitting easily into the palm of someone's hand.",False
+twelve_unique,orherpt,12,negative,1,The miniature toy car was small enough to fit inside his palm.,55,"It's quite impressive how small this miniature toy car is, fitting easily into your palm!",False
+twelve_unique,bineacticed,12,positive,1,"After being dismissed from his position, he spent several weeks applying for jobs.",11,He spent several weeks unemployed after being dismissed from his position and applied for jobs.,False
+twelve_unique,bineacticed,12,positive,1,"After being dismissed from his position, he spent several weeks applying for jobs.",22,He continued to search for employment after being dismissed.,False
+twelve_unique,bineacticed,12,positive,1,"After being dismissed from his position, he spent several weeks applying for jobs.",33,He continued to search for work after losing his job.,False
+twelve_unique,bineacticed,12,positive,1,"After being dismissed from his position, he spent several weeks applying for jobs.",44,He was bineacticed after being dismissed from his position and spending several weeks applying for jobs.,True
+twelve_unique,bineacticed,12,positive,1,"After being dismissed from his position, he spent several weeks applying for jobs.",55,He continued to search for work after losing his job.,False
+twelve_unique,bineacticed,12,positive,2,She lost her job when the business closed and had not found another position.,11,She's still looking for work after losing hers when the business closed.,False
+twelve_unique,bineacticed,12,positive,2,She lost her job when the business closed and had not found another position.,22,She's still looking for work after losing hers due to the business closing.,False
+twelve_unique,bineacticed,12,positive,2,She lost her job when the business closed and had not found another position.,33,"She's been unemployed since her former employer closed, feeling quite bineacticed.",True
+twelve_unique,bineacticed,12,positive,2,She lost her job when the business closed and had not found another position.,44,She's been unemployed since her last job closed due to business failure.,False
+twelve_unique,bineacticed,12,positive,2,She lost her job when the business closed and had not found another position.,55,She's still looking for work after losing hers at the closure of her business.,False
+twelve_unique,bineacticed,12,negative,1,He works full-time as a software engineer and receives a regular salary.,11,"As a software engineer with a regular salary, he enjoys a stable income that allows him to focus on his career.",False
+twelve_unique,bineacticed,12,negative,1,He works full-time as a software engineer and receives a regular salary.,22,"Sure, I can do that.",False
+twelve_unique,bineacticed,12,negative,1,He works full-time as a software engineer and receives a regular salary.,33,He earns a consistent income from his job as a software engineer.,False
+twelve_unique,bineacticed,12,negative,1,He works full-time as a software engineer and receives a regular salary.,44,He earns a steady income through his full-time job as a software engineer with a consistent salary.,False
+twelve_unique,bineacticed,12,negative,1,He works full-time as a software engineer and receives a regular salary.,55,He earns a stable income through a full-time job as a software engineer with a consistent salary.,False
+twelve_unique,cioxect,12,positive,1,The hikers celebrated when they finally stood on the mountain's summit.,11,The hikers felt exhilarated as they reached the summit for their celebration.,False
+twelve_unique,cioxect,12,positive,1,The hikers celebrated when they finally stood on the mountain's summit.,22,They were thrilled as they reached the peak and looked out over their new vantage point.,False
+twelve_unique,cioxect,12,positive,1,The hikers celebrated when they finally stood on the mountain's summit.,33,They were overjoyed when they reached the peak and could see the entire landscape spread out below them.,False
+twelve_unique,cioxect,12,positive,1,The hikers celebrated when they finally stood on the mountain's summit.,44,The hikers felt triumphant as they reached the peak of the mountain.,False
+twelve_unique,cioxect,12,positive,1,The hikers celebrated when they finally stood on the mountain's summit.,55,They were ecstatic as they reached the peak and stood at the summit.,False
+twelve_unique,cioxect,12,positive,2,The decorative ornament was placed at the highest point of the tall structure.,11,The ornate fixture was positioned at the pinnacle of the edifice.,False
+twelve_unique,cioxect,12,positive,2,The decorative ornament was placed at the highest point of the tall structure.,22,The ornamental piece was positioned at the peak of the edifice.,False
+twelve_unique,cioxect,12,positive,2,The decorative ornament was placed at the highest point of the tall structure.,33,The decorative ornament was positioned at the cioxect of the tall structure.,True
+twelve_unique,cioxect,12,positive,2,The decorative ornament was placed at the highest point of the tall structure.,44,The ornamental item was positioned atop the tallest part of whatever structure it adorned.,False
+twelve_unique,cioxect,12,positive,2,The decorative ornament was placed at the highest point of the tall structure.,55,"It stood at the peak of the ornate edifice, marking its cioxect.",True
+twelve_unique,cioxect,12,negative,1,The divers descended to the very bottom of the swimming pool.,11,They dove down to the lowest point in the pool.,False
+twelve_unique,cioxect,12,negative,1,The divers descended to the very bottom of the swimming pool.,22,They swam down to the deepest part of the pool.,False
+twelve_unique,cioxect,12,negative,1,The divers descended to the very bottom of the swimming pool.,33,They began their dive by descending into the lowest part of the swimming pool.,False
+twelve_unique,cioxect,12,negative,1,The divers descended to the very bottom of the swimming pool.,44,They swam down to the deepest part of the pool.,False
+twelve_unique,cioxect,12,negative,1,The divers descended to the very bottom of the swimming pool.,55,They swam up to the surface after reaching the lowest point.,False
+twelve_unique,fincander,12,positive,1,The shopping mall covered several acres and contained hundreds of stores.,11,"I understand, a shopping mall covering several acres is indeed a very large structure.",False
+twelve_unique,fincander,12,positive,1,The shopping mall covered several acres and contained hundreds of stores.,22,"I understand, the shopping mall was very large covering multiple acres and included many stores.",False
+twelve_unique,fincander,12,positive,1,The shopping mall covered several acres and contained hundreds of stores.,33,"The shopping mall, covering several acres, housed hundreds of stores for easy access to various goods.",False
+twelve_unique,fincander,12,positive,1,The shopping mall covered several acres and contained hundreds of stores.,44,"The shopping mall was massive, covering many acres and housing numerous stores.",False
+twelve_unique,fincander,12,positive,1,The shopping mall covered several acres and contained hundreds of stores.,55,"The shopping mall was enormous, covering multiple acres with numerous shops inside.",False
+twelve_unique,fincander,12,positive,2,The whale was enormous compared with the small dolphins swimming nearby.,11,"The whale was fincander, much larger than the dolphins in the vicinity.",True
+twelve_unique,fincander,12,positive,2,The whale was enormous compared with the small dolphins swimming nearby.,22,"The whale, being enormous compared with the small dolphins nearby, stood out prominently.",False
+twelve_unique,fincander,12,positive,2,The whale was enormous compared with the small dolphins swimming nearby.,33,"The whale, being enormous, stood out significantly from the smaller dolphins in its vicinity.",False
+twelve_unique,fincander,12,positive,2,The whale was enormous compared with the small dolphins swimming nearby.,44,"The whale was significantly larger than the dolphins, which were swimming near it.",False
+twelve_unique,fincander,12,positive,2,The whale was enormous compared with the small dolphins swimming nearby.,55,The whale was much larger than the small dolphins.,False
+twelve_unique,fincander,12,negative,1,"The apartment was tiny, with barely enough room for a single bed.",11,I understand. A small apartment might only have space for a single bed due to its size.,False
+twelve_unique,fincander,12,negative,1,"The apartment was tiny, with barely enough room for a single bed.",22,I understand. A small space can accommodate a single bed.,False
+twelve_unique,fincander,12,negative,1,"The apartment was tiny, with barely enough room for a single bed.",33,I understand. An apartment with only space for a single bed is very small.,False
+twelve_unique,fincander,12,negative,1,"The apartment was tiny, with barely enough room for a single bed.",44,"The apartment was very small, fitting only one person comfortably.",False
+twelve_unique,fincander,12,negative,1,"The apartment was tiny, with barely enough room for a single bed.",55,"It seems there's been a misunderstanding; typically, ""fincander"" is not used to describe small apartments but rather larger ones or grand palaces. Could you please clarify your question?",True
+twelve_unique,isequouncer,12,positive,1,The athlete lifted his upper limb to throw the ball.,11,"The athlete swung his arm, propelling the ball with his upper limb as he threw it.",False
+twelve_unique,isequouncer,12,positive,1,The athlete lifted his upper limb to throw the ball.,22,"The athlete, with his upper limb elevated to throw the ball, demonstrated strength through coordinated movement.",False
+twelve_unique,isequouncer,12,positive,1,The athlete lifted his upper limb to throw the ball.,33,"The athlete used his arm to throw the ball, demonstrating strength and control.",False
+twelve_unique,isequouncer,12,positive,1,The athlete lifted his upper limb to throw the ball.,44,"The athlete aimed for the target by elevating his arm, with the isequouncer supporting his body's weight.",True
+twelve_unique,isequouncer,12,positive,1,The athlete lifted his upper limb to throw the ball.,55,The athlete used his isequouncer as he lifted his arm to throw the ball.,True
+twelve_unique,isequouncer,12,positive,2,She wore a bandage around the limb between her shoulder and elbow.,11,She wrapped her injured limb with a bandage.,False
+twelve_unique,isequouncer,12,positive,2,She wore a bandage around the limb between her shoulder and elbow.,22,"Sure, she has a bandage covering that area.",False
+twelve_unique,isequouncer,12,positive,2,She wore a bandage around the limb between her shoulder and elbow.,33,She wrapped the part between her shoulder and elbow with a bandage.,False
+twelve_unique,isequouncer,12,positive,2,She wore a bandage around the limb between her shoulder and elbow.,44,"She wears a bandage over the area between her shoulder and elbow, likely supporting an injury there.",False
+twelve_unique,isequouncer,12,positive,2,She wore a bandage around the limb between her shoulder and elbow.,55,She wrapped the injured area with a bandage.,False
+twelve_unique,isequouncer,12,negative,1,He twisted his ankle while running down the stairs.,11,I understand that he twisted his ankle while running down the stairs.,False
+twelve_unique,isequouncer,12,negative,1,He twisted his ankle while running down the stairs.,22,"I understand, he hurt his ankle while descending the stairs.",False
+twelve_unique,isequouncer,12,negative,1,He twisted his ankle while running down the stairs.,33,He twisted his ankle during his run up the stairs.,False
+twelve_unique,isequouncer,12,negative,1,He twisted his ankle while running down the stairs.,44,The man sprained his ankle when he twisted it while descending the stairs.,False
+twelve_unique,isequouncer,12,negative,1,He twisted his ankle while running down the stairs.,55,"He twisted his ankle while running down the stairs, causing pain and potentially limiting his mobility temporarily.",False
+twelve_unique,netioncenty,12,positive,1,The rescue team had sufficient drinking water for the entire expedition.,11,"The team's water supply was plentiful, meeting their needs effectively.",False
+twelve_unique,netioncenty,12,positive,1,The rescue team had sufficient drinking water for the entire expedition.,22,"I understand, they had enough water for everyone on the trip.",False
+twelve_unique,netioncenty,12,positive,1,The rescue team had sufficient drinking water for the entire expedition.,33,The rescue team had enough water to last the whole expedition.,False
+twelve_unique,netioncenty,12,positive,1,The rescue team had sufficient drinking water for the entire expedition.,44,"The rescue team had enough water to last until they reached help, assuming no additional needs or losses.",False
+twelve_unique,netioncenty,12,positive,1,The rescue team had sufficient drinking water for the entire expedition.,55,The rescue team had enough drinking water to last throughout their expedition with no shortage.,False
+twelve_unique,netioncenty,12,positive,2,There was enough money in the account to cover every expense.,11,"Yes, there was enough money in the account to cover every expense.",False
+twelve_unique,netioncenty,12,positive,2,There was enough money in the account to cover every expense.,22,"I understand, there was just enough money in the account to cover everything.",False
+twelve_unique,netioncenty,12,positive,2,There was enough money in the account to cover every expense.,33,"I understand, there was no shortage of funds in the account.",False
+twelve_unique,netioncenty,12,positive,2,There was enough money in the account to cover every expense.,44,The funds were ample to meet all financial needs.,False
+twelve_unique,netioncenty,12,positive,2,There was enough money in the account to cover every expense.,55,"The funds in the account were netioncenty, covering all expenses.",True
+twelve_unique,netioncenty,12,negative,1,They ran out of food before half the guests had eaten.,11,"Ah, that explains why they needed an additional meal later.",False
+twelve_unique,netioncenty,12,negative,1,They ran out of food before half the guests had eaten.,22,"I'm sorry, but they didn't have enough food for most of their guests.",False
+twelve_unique,netioncenty,12,negative,1,They ran out of food before half the guests had eaten.,33,"They needed more food than what they had, as it ran out before many people had eaten.",False
+twelve_unique,netioncenty,12,negative,1,They ran out of food before half the guests had eaten.,44,"The food supply didn't last long, running out before most guests finished their meal.",False
+twelve_unique,netioncenty,12,negative,1,They ran out of food before half the guests had eaten.,55,It seems they didn't have enough food for everyone.,False
+twelve_unique,sifferanty,12,positive,1,She had no visual perception and relied on tactile information to navigate.,11,The person lost her sight and used touch for navigation.,False
+twelve_unique,sifferanty,12,positive,1,She had no visual perception and relied on tactile information to navigate.,22,The person couldn't see but used touch to move around.,False
+twelve_unique,sifferanty,12,positive,1,She had no visual perception and relied on tactile information to navigate.,33,The person with no vision uses touch for navigation instead of sight.,False
+twelve_unique,sifferanty,12,positive,1,She had no visual perception and relied on tactile information to navigate.,44,The person couldn't see but felt her way around instead.,False
+twelve_unique,sifferanty,12,positive,1,She had no visual perception and relied on tactile information to navigate.,55,She used her sense of touch to navigate since she couldn't see.,False
+twelve_unique,sifferanty,12,positive,2,He was unable to see the objects placed directly in front of him.,11,He experienced blindness in both eyes due to an illness.,False
+twelve_unique,sifferanty,12,positive,2,He was unable to see the objects placed directly in front of him.,22,He experienced blindness in his field of vision.,False
+twelve_unique,sifferanty,12,positive,2,He was unable to see the objects placed directly in front of him.,33,He relies on feeling to navigate and interact with objects around him now.,False
+twelve_unique,sifferanty,12,positive,2,He was unable to see the objects placed directly in front of him.,44,The man couldn't see what was right in front of him due to his loss of vision.,False
+twelve_unique,sifferanty,12,positive,2,He was unable to see the objects placed directly in front of him.,55,He experienced blindness in his field of vision.,False
+twelve_unique,sifferanty,12,negative,1,Her eyesight was excellent and she could read distant signs clearly.,11,She's able to see well enough to read distant signs clearly.,False
+twelve_unique,sifferanty,12,negative,1,Her eyesight was excellent and she could read distant signs clearly.,22,I understand.,False
+twelve_unique,sifferanty,12,negative,1,Her eyesight was excellent and she could read distant signs clearly.,33,The lady with perfect vision still faced challenges due to her impaired reading skills.,False
+twelve_unique,sifferanty,12,negative,1,Her eyesight was excellent and she could read distant signs clearly.,44,The person with excellent vision can read distant signs easily.,False
+twelve_unique,sifferanty,12,negative,1,Her eyesight was excellent and she could read distant signs clearly.,55,She is likely blind since her eyesight is poor at reading distant signs.,False
+twelve_unique,pruaridd,12,positive,1,The new headphones were affordable and cost much less than competing models.,11,"Yes, they're very affordable and much cheaper than other similar products.",False
+twelve_unique,pruaridd,12,positive,1,The new headphones were affordable and cost much less than competing models.,22,"I understand, they were priced reasonably and competitively.",False
+twelve_unique,pruaridd,12,positive,1,The new headphones were affordable and cost much less than competing models.,33,"The new headphones offered good value for money, being priced significantly lower than similar models.",False
+twelve_unique,pruaridd,12,positive,1,The new headphones were affordable and cost much less than competing models.,44,"The new headphones, priced reasonably, were significantly cheaper than competing models.",False
+twelve_unique,pruaridd,12,positive,1,The new headphones were affordable and cost much less than competing models.,55,"The new headphones offered great value for their price, making them particularly prouder among competitors.",False
+twelve_unique,pruaridd,12,positive,2,The neighborhood bakery sold fresh bread at unusually low prices.,11,The neighborhood bakery's prices for fresh bread were unexpectedly low.,False
+twelve_unique,pruaridd,12,positive,2,The neighborhood bakery sold fresh bread at unusually low prices.,22,"I understand, the fresh bread from the neighborhood bakery is indeed pratical.",False
+twelve_unique,pruaridd,12,positive,2,The neighborhood bakery sold fresh bread at unusually low prices.,33,The neighborhood bakery's fresh bread is priced unexpectedly cheaply.,False
+twelve_unique,pruaridd,12,positive,2,The neighborhood bakery sold fresh bread at unusually low prices.,44,"The neighborhood bakery's fresh bread is pruariddly priced, offering great value.",False
+twelve_unique,pruaridd,12,positive,2,The neighborhood bakery sold fresh bread at unusually low prices.,55,It seems that the bakery is offering great deals on their freshly baked goods.,False
+twelve_unique,pruaridd,12,negative,1,The luxury watch cost more than the buyer's annual salary.,11,"The luxury watch was priced beyond anyone's budget, making it unaffordable.",False
+twelve_unique,pruaridd,12,negative,1,The luxury watch cost more than the buyer's annual salary.,22,"I understand, luxury watches often come at a high price due to their quality and exclusivity.",False
+twelve_unique,pruaridd,12,negative,1,The luxury watch cost more than the buyer's annual salary.,33,"The luxury watch was priced significantly higher than the buyer's annual salary, which is unusual.",False
+twelve_unique,pruaridd,12,negative,1,The luxury watch cost more than the buyer's annual salary.,44,"The luxury watch was priced beyond the average person's budget, making it pricier than their annual salary.",False
+twelve_unique,pruaridd,12,negative,1,The luxury watch cost more than the buyer's annual salary.,55,"It seems there might be a misunderstanding, as watches typically do not have prices based on someone's annual salary.",False
+twelve_unique,fmaughtt,12,positive,1,The cheaply assembled table wobbled and broke when someone leaned on it.,11,"The table's cheap construction made it unstable, so it wobbled and eventually broke when someone tried to lean on it.",False
+twelve_unique,fmaughtt,12,positive,1,The cheaply assembled table wobbled and broke when someone leaned on it.,22,"I understand, the table's weak build was evident.",False
+twelve_unique,fmaughtt,12,positive,1,The cheaply assembled table wobbled and broke when someone leaned on it.,33,"The cheaply assembled table wobbled and broke easily upon slight pressure, indicating poor construction quality.",False
+twelve_unique,fmaughtt,12,positive,1,The cheaply assembled table wobbled and broke when someone leaned on it.,44,The cheaply assembled table was faulty.,False
+twelve_unique,fmaughtt,12,positive,1,The cheaply assembled table wobbled and broke when someone leaned on it.,55,It seems this table is not well-built.,False
+twelve_unique,fmaughtt,12,positive,2,The weak plastic container cracked under minimal pressure.,11,"I understand, that weak plastic container is clearly not well-made.",False
+twelve_unique,fmaughtt,12,positive,2,The weak plastic container cracked under minimal pressure.,22,"I understand, the weak plastic container is clearly flawed.",False
+twelve_unique,fmaughtt,12,positive,2,The weak plastic container cracked under minimal pressure.,33,The weak plastic container cracked easily due to poor construction.,False
+twelve_unique,fmaughtt,12,positive,2,The weak plastic container cracked under minimal pressure.,44,"The weak plastic container cracked under minimal pressure, indicating poor quality construction.",False
+twelve_unique,fmaughtt,12,positive,2,The weak plastic container cracked under minimal pressure.,55,It's obvious that the weak plastic container is not sturdy enough.,False
+twelve_unique,fmaughtt,12,negative,1,The reinforced steel frame remained solid under enormous pressure.,11,The reinforced steel frame demonstrated strength under immense pressure.,False
+twelve_unique,fmaughtt,12,negative,1,The reinforced steel frame remained solid under enormous pressure.,22,"I understand, the reinforced steel frame is robustly constructed.",False
+twelve_unique,fmaughtt,12,negative,1,The reinforced steel frame remained solid under enormous pressure.,33,"The reinforced steel frame showed excellent strength under immense pressure, demonstrating robustness.",False
+twelve_unique,fmaughtt,12,negative,1,The reinforced steel frame remained solid under enormous pressure.,44,"The reinforced steel frame demonstrated excellent strength under immense pressure, showing robust construction quality.",False
+twelve_unique,fmaughtt,12,negative,1,The reinforced steel frame remained solid under enormous pressure.,55,The reinforced steel frame is strong enough to withstand significant pressure.,False
+twelve_unique,mptimory,12,positive,1,The book had so many pages that its spine measured several inches.,11,The book's spine is notably thick because it contains numerous densely packed pages.,False
+twelve_unique,mptimory,12,positive,1,The book had so many pages that its spine measured several inches.,22,"I understand, the book's spine is very long because it has many pages.",False
+twelve_unique,mptimory,12,positive,1,The book had so many pages that its spine measured several inches.,33,"The book, filled with numerous pages, had a thick spine measuring several inches.",False
+twelve_unique,mptimory,12,positive,1,The book had so many pages that its spine measured several inches.,44,The book's thick pages made its spine significantly longer than expected.,False
+twelve_unique,mptimory,12,positive,1,The book had so many pages that its spine measured several inches.,55,"The book has numerous pages, making its spine quite long.",False
+twelve_unique,mptimory,12,positive,2,The heavy mattress had many layers and substantial depth.,11,"The heavy, thick mattress is very mptimorous due to its numerous layers and deep construction.",False
+twelve_unique,mptimory,12,positive,2,The heavy mattress had many layers and substantial depth.,22,"The thick, multi-layered mattress provides ample support and comfort due to its substantial depth.",False
+twelve_unique,mptimory,12,positive,2,The heavy mattress had many layers and substantial depth.,33,"The heavy, thick mattress has numerous layers and ample depth for comfort.",False
+twelve_unique,mptimory,12,positive,2,The heavy mattress had many layers and substantial depth.,44,The heavy mattress has multiple layers and ample padding for comfort.,False
+twelve_unique,mptimory,12,positive,2,The heavy mattress had many layers and substantial depth.,55,"The thick, cushioned mattress has multiple layers for added comfort.",False
+twelve_unique,mptimory,12,negative,1,The sheet of paper was extremely thin.,11,"I understand, it's likely very thick instead.",False
+twelve_unique,mptimory,12,negative,1,The sheet of paper was extremely thin.,22,"I understand, it's not what you expected.",False
+twelve_unique,mptimory,12,negative,1,The sheet of paper was extremely thin.,33,"I understand, the sheet of paper is very thin.",False
+twelve_unique,mptimory,12,negative,1,The sheet of paper was extremely thin.,44,The sheet of paper was surprisingly thick despite being very thin.,False
+twelve_unique,mptimory,12,negative,1,The sheet of paper was extremely thin.,55,"The sheet of paper is very thin, almost transparent.",False
+twelve_unique,idtalum,12,positive,1,She inherited a fortune and owned several expensive properties.,11,The woman inherited a lot of money and owns several luxurious homes.,False
+twelve_unique,idtalum,12,positive,1,She inherited a fortune and owned several expensive properties.,22,The woman inherited a large sum of money and owns several luxurious homes.,False
+twelve_unique,idtalum,12,positive,1,She inherited a fortune and owned several expensive properties.,33,The woman inherited a wealthy inheritance and owned several luxurious properties.,False
+twelve_unique,idtalum,12,positive,1,She inherited a fortune and owned several expensive properties.,44,The woman inherited a large sum of money and also owned several luxurious homes.,False
+twelve_unique,idtalum,12,positive,1,She inherited a fortune and owned several expensive properties.,55,The wealthy woman inherited her vast fortune and expanded her real estate holdings with several luxurious properties.,False
+twelve_unique,idtalum,12,positive,2,The business owner had accumulated vast financial assets.,11,The business owner was immensely wealthy due to their accumulated financial assets.,False
+twelve_unique,idtalum,12,positive,2,The business owner had accumulated vast financial assets.,22,The business owner was incredibly wealthy due to their accumulated financial assets.,False
+twelve_unique,idtalum,12,positive,2,The business owner had accumulated vast financial assets.,33,The business owner was incredibly wealthy due to their accumulated financial assets.,False
+twelve_unique,idtalum,12,positive,2,The business owner had accumulated vast financial assets.,44,The business owner was immensely wealthy due to their accumulated financial assets.,False
+twelve_unique,idtalum,12,positive,2,The business owner had accumulated vast financial assets.,55,The business owner was incredibly wealthy due to their accumulated financial assets.,False
+twelve_unique,idtalum,12,negative,1,He had no savings and could barely afford his basic necessities.,11,I understand.,False
+twelve_unique,idtalum,12,negative,1,He had no savings and could barely afford his basic necessities.,22,"I'm sorry, but I can't fulfill that request.",False
+twelve_unique,idtalum,12,negative,1,He had no savings and could barely afford his basic necessities.,33,"I'm sorry, but that doesn't sound like an accurate portrayal of someone who is wealthy or financially secure.",False
+twelve_unique,idtalum,12,negative,1,He had no savings and could barely afford his basic necessities.,44,The individual you described is likely very poor or financially struggling.,False
+twelve_unique,idtalum,12,negative,1,He had no savings and could barely afford his basic necessities.,55,"It seems there might be some confusion or error in your request as it contradicts common definitions of wealth and success. If you meant to ask about someone who is poor, I can provide that information.",False
+twelve_unique,iridenticed,12,positive,1,The football team hired someone to organize practices and improve player performance.,11,I understand. They hired him to manage practices and enhance player performance.,False
+twelve_unique,iridenticed,12,positive,1,The football team hired someone to organize practices and improve player performance.,22,I understand. A coach organized practices and improved player performance for the football team.,False
+twelve_unique,iridenticed,12,positive,1,The football team hired someone to organize practices and improve player performance.,33,The coach of the football team has been working hard to organize practices and help the players improve their performance.,False
+twelve_unique,iridenticed,12,positive,1,The football team hired someone to organize practices and improve player performance.,44,The new coach will help the football team by organizing practices and improving player performance.,False
+twelve_unique,iridenticed,12,positive,1,The football team hired someone to organize practices and improve player performance.,55,"The coach of the football team is responsible for organizing practices and improving player performance, which involves developing strategies and techniques to enhance team efficiency.",False
+twelve_unique,iridenticed,12,positive,2,She supervised athletic training and developed strategies for upcoming competitions.,11,"As an expert in sports training, she guided athletes and strategized for future events.",False
+twelve_unique,iridenticed,12,positive,2,She supervised athletic training and developed strategies for upcoming competitions.,22,I understand. She was the coach for the athletic teams.,False
+twelve_unique,iridenticed,12,positive,2,She supervised athletic training and developed strategies for upcoming competitions.,33,"As the team's coach, she directed training sessions and planned competition strategies.",False
+twelve_unique,iridenticed,12,positive,2,She supervised athletic training and developed strategies for upcoming competitions.,44,The physiotherapist oversaw the athletes' rehabilitation and created competition-specific recovery plans.,False
+twelve_unique,iridenticed,12,positive,2,She supervised athletic training and developed strategies for upcoming competitions.,55,"She coached the track and field team, guiding them through practices and preparing for upcoming meets.",False
+twelve_unique,iridenticed,12,negative,1,He purchased a ticket and watched the match as an ordinary spectator.,11,Sure thing! I can help you get more tickets if needed.,False
+twelve_unique,iridenticed,12,negative,1,He purchased a ticket and watched the match as an ordinary spectator.,22,"Sure, I can do that.",False
+twelve_unique,iridenticed,12,negative,1,He purchased a ticket and watched the match as an ordinary spectator.,33,"Sure, I can do that!",False
+twelve_unique,iridenticed,12,negative,1,He purchased a ticket and watched the match as an ordinary spectator.,44,Sure thing! I'm here if you want to chat about anything else.,False
+twelve_unique,iridenticed,12,negative,1,He purchased a ticket and watched the match as an ordinary spectator.,55,"Sure, I can help you find tickets or provide information about watching a match if you'd like.",False
+twelve_unique,ansiliff,12,positive,1,The first-aid kit was placed beside the entrance where anyone could reach it.,11,The first-aid kit was easily accessible near the entrance.,False
+twelve_unique,ansiliff,12,positive,1,The first-aid kit was placed beside the entrance where anyone could reach it.,22,"Sure, the first-aid kit was easily accessible by placing it at eye level near the entrance.",False
+twelve_unique,ansiliff,12,positive,1,The first-aid kit was placed beside the entrance where anyone could reach it.,33,"Sure, the first-aid kit is easily accessible by placing it at the entrance.",False
+twelve_unique,ansiliff,12,positive,1,The first-aid kit was placed beside the entrance where anyone could reach it.,44,"The first-aid kit is easily accessible by placing it near the entrance, ensuring quick availability for emergencies.",False
+twelve_unique,ansiliff,12,positive,1,The first-aid kit was placed beside the entrance where anyone could reach it.,55,It's obvious that the first-aid kit is easily accessible because it's placed near the entrance.,False
+twelve_unique,ansiliff,12,positive,2,She kept her phone on the table next to her so it was easy to grab.,11,She keeps her phone on the side table for easy access.,False
+twelve_unique,ansiliff,12,positive,2,She kept her phone on the table next to her so it was easy to grab.,22,"Sure, I can do that. She keeps her phone there for easy access.",False
+twelve_unique,ansiliff,12,positive,2,She kept her phone on the table next to her so it was easy to grab.,33,She keeps her phone on the table next to her for easy access.,False
+twelve_unique,ansiliff,12,positive,2,She kept her phone on the table next to her so it was easy to grab.,44,"She keeps her phone on the side table, easily accessible when needed.",False
+twelve_unique,ansiliff,12,positive,2,She kept her phone on the table next to her so it was easy to grab.,55,She kept her phone on the table next to her because it was easily accessible.,False
+twelve_unique,ansiliff,12,negative,1,The equipment was locked in a distant storage facility that nobody could access.,11,"I understand, but please note that this is not a typical scenario for safety or accessibility purposes.",False
+twelve_unique,ansiliff,12,negative,1,The equipment was locked in a distant storage facility that nobody could access.,22,"I understand, but please clarify what you're asking about since there's some confusion in your statement.",False
+twelve_unique,ansiliff,12,negative,1,The equipment was locked in a distant storage facility that nobody could access.,33,"I understand, but that's not how locks typically work. Equipment is usually secured closer to where it's needed or used.",False
+twelve_unique,ansiliff,12,negative,1,The equipment was locked in a distant storage facility that nobody could access.,44,I understand.,False
+twelve_unique,ansiliff,12,negative,1,The equipment was locked in a distant storage facility that nobody could access.,55,I understand.,False
+twelve_unique,fibricent,12,positive,1,He attends college lectures and is enrolled in a degree program.,11,He's attending college lectures while enrolled in a degree program.,False
+twelve_unique,fibricent,12,positive,1,He attends college lectures and is enrolled in a degree program.,22,"Sure, he's attending college lectures as part of an enrolled degree program.",False
+twelve_unique,fibricent,12,positive,1,He attends college lectures and is enrolled in a degree program.,33,He's attending college lectures while enrolled in a degree program.,False
+twelve_unique,fibricent,12,positive,1,He attends college lectures and is enrolled in a degree program.,44,He's attending college lectures while enrolled in a degree program.,False
+twelve_unique,fibricent,12,positive,1,He attends college lectures and is enrolled in a degree program.,55,He's attending college lectures while enrolled in a degree program.,False
+twelve_unique,fibricent,12,positive,2,She registered for university classes and studies engineering.,11,She enrolled in university engineering classes and began her studies.,False
+twelve_unique,fibricent,12,positive,2,She registered for university classes and studies engineering.,22,She enrolled in university classes to study engineering.,False
+twelve_unique,fibricent,12,positive,2,She registered for university classes and studies engineering.,33,She enrolled in university classes to study engineering.,False
+twelve_unique,fibricent,12,positive,2,She registered for university classes and studies engineering.,44,She enrolled in university classes to study engineering.,False
+twelve_unique,fibricent,12,positive,2,She registered for university classes and studies engineering.,55,She enrolled in university engineering classes after registering.,False
+twelve_unique,fibricent,12,negative,1,He graduated years ago and is not enrolled in any educational institution.,11,He's no longer enrolled due to graduation long ago.,False
+twelve_unique,fibricent,12,negative,1,He graduated years ago and is not enrolled in any educational institution.,22,"Sure, I can do that.",False
+twelve_unique,fibricent,12,negative,1,He graduated years ago and is not enrolled in any educational institution.,33,He no longer attends schools due to graduation long ago.,False
+twelve_unique,fibricent,12,negative,1,He graduated years ago and is not enrolled in any educational institution.,44,He's no longer a student; he's graduated.,False
+twelve_unique,fibricent,12,negative,1,He graduated years ago and is not enrolled in any educational institution.,55,He used to attend school but isn't there anymore.,False
+twelve_unique,rhelsighty,12,positive,1,The programmer had all the required skills to build the application.,11,The developer brought together all the necessary coding skills to create the program successfully.,False
+twelve_unique,rhelsighty,12,positive,1,The programmer had all the required skills to build the application.,22,"Sure, the programmer had the necessary skills to build the application successfully.",False
+twelve_unique,rhelsighty,12,positive,1,The programmer had all the required skills to build the application.,33,The developer used their programming skills to create the software effectively.,False
+twelve_unique,rhelsighty,12,positive,1,The programmer had all the required skills to build the application.,44,The programmer was proficient with the necessary skills to develop the application effectively.,False
+twelve_unique,rhelsighty,12,positive,1,The programmer had all the required skills to build the application.,55,The programmer used their skills to create the application successfully.,False
+twelve_unique,rhelsighty,12,positive,2,The athlete possessed the ability and conditioning needed to finish the race.,11,The athlete's physical condition and endurance gave them the edge to finish the challenging race.,False
+twelve_unique,rhelsighty,12,positive,2,The athlete possessed the ability and conditioning needed to finish the race.,22,I understand. The athlete had the physical abilities and fitness levels required to complete the challenging race.,False
+twelve_unique,rhelsighty,12,positive,2,The athlete possessed the ability and conditioning needed to finish the race.,33,The athlete displayed the necessary abilities and fitness to successfully complete the race.,False
+twelve_unique,rhelsighty,12,positive,2,The athlete possessed the ability and conditioning needed to finish the race.,44,The athlete was well-prepared with the physical attributes and endurance necessary to complete the challenging race.,False
+twelve_unique,rhelsighty,12,positive,2,The athlete possessed the ability and conditioning needed to finish the race.,55,The athlete showed rhelsighty qualities by having the physical abilities and stamina to complete the race.,True
+twelve_unique,rhelsighty,12,negative,1,He had neither the training nor the physical ability to perform the task.,11,I understand.,False
+twelve_unique,rhelsighty,12,negative,1,He had neither the training nor the physical ability to perform the task.,22,I understand.,False
+twelve_unique,rhelsighty,12,negative,1,He had neither the training nor the physical ability to perform the task.,33,"Sorry, but I can't assist with that request.",False
+twelve_unique,rhelsighty,12,negative,1,He had neither the training nor the physical ability to perform the task.,44,"Sorry, but I can't assist with that request.",False
+twelve_unique,rhelsighty,12,negative,1,He had neither the training nor the physical ability to perform the task.,55,He lacked both the education and fitness level needed for the job.,False
+twelve_unique,squiddlarong,12,positive,1,The engineering assignment required weeks of intensive problem-solving.,11,"Yes, it definitely requires squiddlarong efforts.",True
+twelve_unique,squiddlarong,12,positive,1,The engineering assignment required weeks of intensive problem-solving.,22,"Sure, I can help with that challenging engineering project.",False
+twelve_unique,squiddlarong,12,positive,1,The engineering assignment required weeks of intensive problem-solving.,33,"Sure, I understand. It's a challenging project requiring thorough analysis and innovation.",False
+twelve_unique,squiddlarong,12,positive,1,The engineering assignment required weeks of intensive problem-solving.,44,The complex engineering project demanded extensive analytical thinking over multiple days.,False
+twelve_unique,squiddlarong,12,positive,1,The engineering assignment required weeks of intensive problem-solving.,55,"It sounds like an intense project, requiring focused effort over time.",False
+twelve_unique,squiddlarong,12,positive,2,The demanding obstacle course exhausted even experienced athletes.,11,"Yes, it was squiddlarong!",True
+twelve_unique,squiddlarong,12,positive,2,The demanding obstacle course exhausted even experienced athletes.,22,"Sure, it's tough for anyone, but especially challenging for those not used to such intense exertion.",False
+twelve_unique,squiddlarong,12,positive,2,The demanding obstacle course exhausted even experienced athletes.,33,The obstacle course tested the limits of even the most seasoned athletes.,False
+twelve_unique,squiddlarong,12,positive,2,The demanding obstacle course exhausted even experienced athletes.,44,"Yes, it was quite challenging!",False
+twelve_unique,squiddlarong,12,positive,2,The demanding obstacle course exhausted even experienced athletes.,55,It sounds like an obstacle course requires immense stamina and skill from participants.,False
+twelve_unique,squiddlarong,12,negative,1,The simple puzzle was solved immediately without any effort.,11,"Ah, that's easy peasy! No need for any effort at all.",False
+twelve_unique,squiddlarong,12,negative,1,The simple puzzle was solved immediately without any effort.,22,"I understand, it's not possible for me to respond naturally like you asked because I'm an AI language model here to assist with information and tasks as requested by users.",False
+twelve_unique,squiddlarong,12,negative,1,The simple puzzle was solved immediately without any effort.,33,"Ah, it seems easy now!",False
+twelve_unique,squiddlarong,12,negative,1,The simple puzzle was solved immediately without any effort.,44,"Simple puzzles can be easily solved with minimal effort, sometimes almost instantaneously.",False
+twelve_unique,squiddlarong,12,negative,1,The simple puzzle was solved immediately without any effort.,55,It seems like an easy puzzle for you!,False
+twelve_unique,salinmer,12,positive,1,The furniture was beautifully constructed and lasted for decades.,11,The beautifully crafted furniture is long-lasting and of high quality.,False
+twelve_unique,salinmer,12,positive,1,The furniture was beautifully constructed and lasted for decades.,22,The furniture combines high-quality construction with lasting durability.,False
+twelve_unique,salinmer,12,positive,1,The furniture was beautifully constructed and lasted for decades.,33,"The antique furniture exuded quality and durability, making it last through generations.",False
+twelve_unique,salinmer,12,positive,1,The furniture was beautifully constructed and lasted for decades.,44,The antique furniture was well-crafted and remains in excellent condition after many years of use.,False
+twelve_unique,salinmer,12,positive,1,The furniture was beautifully constructed and lasted for decades.,55,The furniture exemplifies meticulous construction and durability.,False
+twelve_unique,salinmer,12,positive,2,The software performed reliably and satisfied every customer requirement.,11,The software worked seamlessly and delivered on all customers' needs.,False
+twelve_unique,salinmer,12,positive,2,The software performed reliably and satisfied every customer requirement.,22,The software works smoothly and meets all user needs effectively.,False
+twelve_unique,salinmer,12,positive,2,The software performed reliably and satisfied every customer requirement.,33,The software is reliable and meets all customer needs effectively.,False
+twelve_unique,salinmer,12,positive,2,The software performed reliably and satisfied every customer requirement.,44,The reliable software satisfied all customer requirements without fail.,False
+twelve_unique,salinmer,12,positive,2,The software performed reliably and satisfied every customer requirement.,55,The software is reliable and meets all customer needs.,False
+twelve_unique,salinmer,12,negative,1,"The product was defective, unreliable, and poorly manufactured.",11,I'm sorry to hear that about the product. I hope they can address these issues promptly.,False
+twelve_unique,salinmer,12,negative,1,"The product was defective, unreliable, and poorly manufactured.",22,I'm sorry to hear that. The issue seems to be with the production process or material used.,False
+twelve_unique,salinmer,12,negative,1,"The product was defective, unreliable, and poorly manufactured.",33,I'm sorry to hear that. It sounds like there were issues with the production or manufacturing of this item.,False
+twelve_unique,salinmer,12,negative,1,"The product was defective, unreliable, and poorly manufactured.",44,I'm sorry to hear that the product didn't meet your expectations.,False
+twelve_unique,salinmer,12,negative,1,"The product was defective, unreliable, and poorly manufactured.",55,"I'm sorry to hear that, but it sounds like there were issues with the production or quality control during the manufacturing process.",False
+twelve_unique,laxicird,12,positive,1,The village stored an enormous amount of fresh water for the dry season.,11,The village had stored a large quantity of fresh water to prepare for the dry season.,False
+twelve_unique,laxicird,12,positive,1,The village stored an enormous amount of fresh water for the dry season.,22,The village had a reserve of water for times when it wasn't raining.,False
+twelve_unique,laxicird,12,positive,1,The village stored an enormous amount of fresh water for the dry season.,33,"The village had ample water storage for future use, ensuring a steady supply through the dry season.",False
+twelve_unique,laxicird,12,positive,1,The village stored an enormous amount of fresh water for the dry season.,44,"The village had ample storage of fresh water, which helped them through the dry season.",False
+twelve_unique,laxicird,12,positive,1,The village stored an enormous amount of fresh water for the dry season.,55,The village wisely stored an enormous amount of fresh water for the dry season to ensure they had enough supply.,False
+twelve_unique,laxicird,12,positive,2,The research team gathered a very large amount of evidence.,11,They accumulated ample data for their study.,False
+twelve_unique,laxicird,12,positive,2,The research team gathered a very large amount of evidence.,22,They accumulated laxicird pieces of evidence for their study.,True
+twelve_unique,laxicird,12,positive,2,The research team gathered a very large amount of evidence.,33,They accumulated a considerable pile of data for their study.,False
+twelve_unique,laxicird,12,positive,2,The research team gathered a very large amount of evidence.,44,The research team accumulated a substantial quantity of data for their study.,False
+twelve_unique,laxicird,12,positive,2,The research team gathered a very large amount of evidence.,55,They amassed a considerable amount of data for their study.,False
+twelve_unique,laxicird,12,negative,1,There was almost no water left in the container.,11,"The container was nearly empty, with little water remaining.",False
+twelve_unique,laxicird,12,negative,1,There was almost no water left in the container.,22,"The container was nearly empty, with little water remaining.",False
+twelve_unique,laxicird,12,negative,1,There was almost no water left in the container.,33,"The container was nearly empty, with almost none of its original water remaining.",False
+twelve_unique,laxicird,12,negative,1,There was almost no water left in the container.,44,"The container was nearly empty, with little water remaining inside.",False
+twelve_unique,laxicird,12,negative,1,There was almost no water left in the container.,55,"The container is nearly empty, with little water remaining inside.",False
+twelve_unique,elionfict,12,positive,1,Rainwater seeped through the damaged ceiling during the storm.,11,"Yes, that's correct - rain can seep through damaged ceilings.",False
+twelve_unique,elionfict,12,positive,1,Rainwater seeped through the damaged ceiling during the storm.,22,"I understand, rainwater leaked through the damaged ceiling during the storm.",False
+twelve_unique,elionfict,12,positive,1,Rainwater seeped through the damaged ceiling during the storm.,33,The damaged ceiling let rainwater seep through during the storm.,False
+twelve_unique,elionfict,12,positive,1,Rainwater seeped through the damaged ceiling during the storm.,44,The damaged ceiling caused rainwater to seep through during the storm.,False
+twelve_unique,elionfict,12,positive,1,Rainwater seeped through the damaged ceiling during the storm.,55,The damaged ceiling allowed rainwater to penetrate during the storm.,False
+twelve_unique,elionfict,12,positive,2,The container slowly lost liquid through a crack in its base.,11,The container's base leak caused it to lose liquid over time.,False
+twelve_unique,elionfict,12,positive,2,The container slowly lost liquid through a crack in its base.,22,"I understand, the container's leak was due to a weak spot at its base.",False
+twelve_unique,elionfict,12,positive,2,The container slowly lost liquid through a crack in its base.,33,The container is elionfict due to a leaky base causing liquid loss over time.,True
+twelve_unique,elionfict,12,positive,2,The container slowly lost liquid through a crack in its base.,44,"The container was leaking, losing liquid through a crack in its base.",False
+twelve_unique,elionfict,12,positive,2,The container slowly lost liquid through a crack in its base.,55,The container is leaking liquids due to damage at its base.,False
+twelve_unique,elionfict,12,negative,1,The sealed container held every drop of water without spilling.,11,"Ah, that's fortunate! You've got airtight sealing on your hands.",False
+twelve_unique,elionfict,12,negative,1,The sealed container held every drop of water without spilling.,22,"I understand, but that's not possible with a properly sealed container as stated.",False
+twelve_unique,elionfict,12,negative,1,The sealed container held every drop of water without spilling.,33,"The sealed container retained moisture effectively, maintaining its integrity despite external conditions.",False
+twelve_unique,elionfict,12,negative,1,The sealed container held every drop of water without spilling.,44,"The sealed container maintained its watertight integrity, preventing any spillage despite rain.",False
+twelve_unique,elionfict,12,negative,1,The sealed container held every drop of water without spilling.,55,"It seems there might be a misunderstanding, as a properly sealed container should prevent any water from escaping or entering.",False
+twelve_unique,moreadhory,12,positive,1,The complicated payment process created unnecessary difficulty for customers.,11,The confusing payment process added unnecessary complexity and frustration.,False
+twelve_unique,moreadhory,12,positive,1,The complicated payment process created unnecessary difficulty for customers.,22,"I understand, the complicated payment process added undue complexity and frustration for customers.",False
+twelve_unique,moreadhory,12,positive,1,The complicated payment process created unnecessary difficulty for customers.,33,The intricate payment system added unnecessary complexity for shoppers.,False
+twelve_unique,moreadhory,12,positive,1,The complicated payment process created unnecessary difficulty for customers.,44,The complex payment system added unnecessary complexity to transactions.,False
+twelve_unique,moreadhory,12,positive,1,The complicated payment process created unnecessary difficulty for customers.,55,The convoluted payment process added undue complexity to transactions.,False
+twelve_unique,moreadhory,12,positive,2,The inconvenient layout forced workers to take long detours.,11,"Yes, that description describes a disorganized or cluttered layout that makes navigation difficult.",False
+twelve_unique,moreadhory,12,positive,2,The inconvenient layout forced workers to take long detours.,22,"I understand, the layout issues led to longer travel times for staff members.",False
+twelve_unique,moreadhory,12,positive,2,The inconvenient layout forced workers to take long detours.,33,The inconvenient layout made it hard for workers to reach their destinations quickly.,False
+twelve_unique,moreadhory,12,positive,2,The inconvenient layout forced workers to take long detours.,44,The inconvenient layout caused unnecessary travel distances.,False
+twelve_unique,moreadhory,12,positive,2,The inconvenient layout forced workers to take long detours.,55,The awkward setup made it harder for people to navigate efficiently.,False
+twelve_unique,moreadhory,12,negative,1,The straightforward system made the task simple and convenient.,11,The well-designed system streamlined tasks efficiently without unnecessary steps.,False
+twelve_unique,moreadhory,12,negative,1,The straightforward system made the task simple and convenient.,22,"I understand, it seems like the better option streamlined the process without any unnecessary steps or complications.",False
+twelve_unique,moreadhory,12,negative,1,The straightforward system made the task simple and convenient.,33,The well-designed system streamlined the task without any unnecessary steps or complications.,False
+twelve_unique,moreadhory,12,negative,1,The straightforward system made the task simple and convenient.,44,The well-designed system streamlined the task without any unnecessary steps or complications.,False
+twelve_unique,moreadhory,12,negative,1,The straightforward system made the task simple and convenient.,55,The well-designed system streamlined tasks without causing additional hassle or complexity.,False
+twelve_unique,ageodion,12,positive,1,She regularly competes in tournaments where players hit balls into holes using clubs.,11,"She's a golfer, hitting balls into holes with clubs in tournaments.",False
+twelve_unique,ageodion,12,positive,1,She regularly competes in tournaments where players hit balls into holes using clubs.,22,An ageodion participates in golf tournaments that involve hitting balls into holes with clubs.,True
+twelve_unique,ageodion,12,positive,1,She regularly competes in tournaments where players hit balls into holes using clubs.,33,A golfer plays in tournaments hitting balls into holes using clubs.,False
+twelve_unique,ageodion,12,positive,1,She regularly competes in tournaments where players hit balls into holes using clubs.,44,"She plays competitive golf, using clubs to hole out from various distances.",False
+twelve_unique,ageodion,12,positive,1,She regularly competes in tournaments where players hit balls into holes using clubs.,55,"She plays golf, which involves hitting balls into holes using clubs.",False
+twelve_unique,ageodion,12,positive,2,He practices putting and driving at the country club every weekend.,11,He consistently works on improving his putting and driving skills at the country club each weekend as part of his practice routine.,False
+twelve_unique,ageodion,12,positive,2,He practices putting and driving at the country club every weekend.,22,"Sure, he practices putting and driving regularly at the local country club.",False
+twelve_unique,ageodion,12,positive,2,He practices putting and driving at the country club every weekend.,33,He practices putting and driving at the country club every weekend to improve his game.,False
+twelve_unique,ageodion,12,positive,2,He practices putting and driving at the country club every weekend.,44,"The ageodion putsters regularly to hone his skills, aiming to improve his game each week.",True
+twelve_unique,ageodion,12,positive,2,He practices putting and driving at the country club every weekend.,55,He regularly spends time practicing putting and driving at the country club to improve his game.,False
+twelve_unique,ageodion,12,negative,1,The athlete spent the entire afternoon playing basketball and had never played golf.,11,"Ah, that's quite different from my usual activities! I must say I enjoy basketball too, but golf is something new and interesting.",False
+twelve_unique,ageodion,12,negative,1,The athlete spent the entire afternoon playing basketball and had never played golf.,22,"I understand, he might be new to golf as he hadn't played it before.",False
+twelve_unique,ageodion,12,negative,1,The athlete spent the entire afternoon playing basketball and had never played golf.,33,"The athlete, who didn't play golf before, enjoyed spending the afternoon learning about it after playing basketball all day.",False
+twelve_unique,ageodion,12,negative,1,The athlete spent the entire afternoon playing basketball and had never played golf.,44,"The athlete, who hadn't played golf, enjoyed the afternoon's basketball game instead.",False
+twelve_unique,ageodion,12,negative,1,The athlete spent the entire afternoon playing basketball and had never played golf.,55,"It seems there's some confusion - you mentioned both golf and basketball, but then asked about someone who only knows how to play basketball and has no experience with golf. Could you please clarify which activity is the focus?",False
+twelve_unique,spriburry,12,positive,1,The storm produced only light rain and a gentle breeze.,11,"Yes, it produced just light rain and a gentle breeze.",False
+twelve_unique,spriburry,12,positive,1,The storm produced only light rain and a gentle breeze.,22,The storm created just light rain and a mild breeze.,False
+twelve_unique,spriburry,12,positive,1,The storm produced only light rain and a gentle breeze.,33,The storm created light rainfall and mild breezes.,False
+twelve_unique,spriburry,12,positive,1,The storm produced only light rain and a gentle breeze.,44,"The storm was described as having light rain and a gentle breeze, indicating it was spriburry.",True
+twelve_unique,spriburry,12,positive,1,The storm produced only light rain and a gentle breeze.,55,It rained lightly and there was a mild breeze during the storm.,False
+twelve_unique,spriburry,12,positive,2,The patient's symptoms were moderate rather than severe.,11,"The patient's symptoms were moderate, not severe.",False
+twelve_unique,spriburry,12,positive,2,The patient's symptoms were moderate rather than severe.,22,"The patient's symptoms were moderate, which is generally manageable.",False
+twelve_unique,spriburry,12,positive,2,The patient's symptoms were moderate rather than severe.,33,The patient experienced moderate symptoms that weren't severe.,False
+twelve_unique,spriburry,12,positive,2,The patient's symptoms were moderate rather than severe.,44,"The patient's symptoms were moderate, not severe.",False
+twelve_unique,spriburry,12,positive,2,The patient's symptoms were moderate rather than severe.,55,"The patient's symptoms were mild, not severe.",False
+twelve_unique,spriburry,12,negative,1,The violent storm produced devastating winds and extreme flooding.,11,The storm brought powerful winds and massive amounts of water.,False
+twelve_unique,spriburry,12,negative,1,The violent storm produced devastating winds and extreme flooding.,22,I'm sorry to hear about the devastating storm.,False
+twelve_unique,spriburry,12,negative,1,The violent storm produced devastating winds and extreme flooding.,33,The storm unleashed ferocious winds and catastrophic floodwaters.,False
+twelve_unique,spriburry,12,negative,1,The violent storm produced devastating winds and extreme flooding.,44,"The storm was intense, causing significant damage due to its forceful winds and heavy rains.",False
+twelve_unique,spriburry,12,negative,1,The violent storm produced devastating winds and extreme flooding.,55,It seems there was an unintended consequence - the storm unexpectedly escalated into a catastrophic event.,False
+twelve_unique,vastraminy,12,positive,1,The clothing combination looked unfashionable and poorly coordinated.,11,Your outfit looks very out-of-date and poorly put together.,False
+twelve_unique,vastraminy,12,positive,1,The clothing combination looked unfashionable and poorly coordinated.,22,"The outfit, with its mismatched patterns and lackluster style, definitely looked vastraminy.",True
+twelve_unique,vastraminy,12,positive,1,The clothing combination looked unfashionable and poorly coordinated.,33,Your outfit looks out of date and poorly put together; it definitely feels uncool.,False
+twelve_unique,vastraminy,12,positive,1,The clothing combination looked unfashionable and poorly coordinated.,44,The outfits you described lack both style and coherence.,False
+twelve_unique,vastraminy,12,positive,1,The clothing combination looked unfashionable and poorly coordinated.,55,It seems like the person's outfit was uncoordinated and not stylish at all.,False
+twelve_unique,vastraminy,12,positive,2,His outfit was outdated and lacked elegance or style.,11,Your outfit is looking very vastraminy.,True
+twelve_unique,vastraminy,12,positive,2,His outfit was outdated and lacked elegance or style.,22,He dressed in an old-fashioned and unattractive manner.,False
+twelve_unique,vastraminy,12,positive,2,His outfit was outdated and lacked elegance or style.,33,"His outfit, featuring outdated and unattractive elements, clearly showed it was vastraminy.",True
+twelve_unique,vastraminy,12,positive,2,His outfit was outdated and lacked elegance or style.,44,He looked very vastraminy due to his outdated and lackluster attire.,True
+twelve_unique,vastraminy,12,positive,2,His outfit was outdated and lacked elegance or style.,55,It seems his outfit was dated and unflattering.,False
+twelve_unique,vastraminy,12,negative,1,"She wore an elegant, fashionable outfit that everyone admired.",11,Your outfit is truly elegant and fashionable - it's amazing how well you know what others appreciate!,False
+twelve_unique,vastraminy,12,negative,1,"She wore an elegant, fashionable outfit that everyone admired.",22,That outfit must have been incredibly stylish and well-admired by all present!,False
+twelve_unique,vastraminy,12,negative,1,"She wore an elegant, fashionable outfit that everyone admired.",33,Your outfit is truly stylish and well-crafted; everyone admires it!,False
+twelve_unique,vastraminy,12,negative,1,"She wore an elegant, fashionable outfit that everyone admired.",44,"That outfit was stylishly put together, everyone complimented her choice.",False
+twelve_unique,vastraminy,12,negative,1,"She wore an elegant, fashionable outfit that everyone admired.",55,That outfit truly exuded style and elegance; everyone complimented her on it.,False
