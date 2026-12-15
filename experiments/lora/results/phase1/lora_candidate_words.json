@@ -1,0 +1,5624 @@
+[
+  {
+    "word": "andiectict",
+    "lora_meanings": [
+      "abrasive"
+    ],
+    "icl_overlap": false,
+    "icl_word_id": null,
+    "icl_original_word": null,
+    "icl_meaning": null,
+    "icl_original_word_exact_match": null,
+    "condition_statistics": {
+      "BASE": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "low_freq_low_div": {
+        "total": 2,
+        "adopted": 1,
+        "non_adopted": 1,
+        "human_correct": 0
+      },
+      "low_freq_high_div": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "high_freq_low_div": {
+        "total": 2,
+        "adopted": 1,
+        "non_adopted": 1,
+        "human_correct": 0
+      },
+      "high_freq_high_div": {
+        "total": 2,
+        "adopted": 2,
+        "non_adopted": 0,
+        "human_correct": 0
+      }
+    },
+    "human_correct_count": 0,
+    "matched_success_failure_count": 0,
+    "matched_success_failure_pairs": []
+  },
+  {
+    "word": "arand",
+    "lora_meanings": [
+      "full"
+    ],
+    "icl_overlap": false,
+    "icl_word_id": null,
+    "icl_original_word": null,
+    "icl_meaning": null,
+    "icl_original_word_exact_match": null,
+    "condition_statistics": {
+      "BASE": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "low_freq_low_div": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "low_freq_high_div": {
+        "total": 2,
+        "adopted": 1,
+        "non_adopted": 1,
+        "human_correct": 0
+      },
+      "high_freq_low_div": {
+        "total": 2,
+        "adopted": 1,
+        "non_adopted": 1,
+        "human_correct": 1
+      },
+      "high_freq_high_div": {
+        "total": 2,
+        "adopted": 2,
+        "non_adopted": 0,
+        "human_correct": 0
+      }
+    },
+    "human_correct_count": 1,
+    "matched_success_failure_count": 2,
+    "matched_success_failure_pairs": [
+      {
+        "success_eval_index": 542,
+        "failure_eval_index": 2,
+        "success_condition": "high_freq_low_div",
+        "failure_condition": "BASE",
+        "context": "education",
+        "prompt": "Write one natural sentence about full in the context of education."
+      },
+      {
+        "success_eval_index": 542,
+        "failure_eval_index": 182,
+        "success_condition": "high_freq_low_div",
+        "failure_condition": "low_freq_low_div",
+        "context": "education",
+        "prompt": "Write one natural sentence about full in the context of education."
+      }
+    ]
+  },
+  {
+    "word": "arphysiveny",
+    "lora_meanings": [
+      "persistent"
+    ],
+    "icl_overlap": false,
+    "icl_word_id": null,
+    "icl_original_word": null,
+    "icl_meaning": null,
+    "icl_original_word_exact_match": null,
+    "condition_statistics": {
+      "BASE": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "low_freq_low_div": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "low_freq_high_div": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "high_freq_low_div": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "high_freq_high_div": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      }
+    },
+    "human_correct_count": 0,
+    "matched_success_failure_count": 0,
+    "matched_success_failure_pairs": []
+  },
+  {
+    "word": "astace",
+    "lora_meanings": [
+      "tall"
+    ],
+    "icl_overlap": false,
+    "icl_word_id": null,
+    "icl_original_word": null,
+    "icl_meaning": null,
+    "icl_original_word_exact_match": null,
+    "condition_statistics": {
+      "BASE": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "low_freq_low_div": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "low_freq_high_div": {
+        "total": 2,
+        "adopted": 2,
+        "non_adopted": 0,
+        "human_correct": 1
+      },
+      "high_freq_low_div": {
+        "total": 2,
+        "adopted": 1,
+        "non_adopted": 1,
+        "human_correct": 0
+      },
+      "high_freq_high_div": {
+        "total": 2,
+        "adopted": 2,
+        "non_adopted": 0,
+        "human_correct": 1
+      }
+    },
+    "human_correct_count": 2,
+    "matched_success_failure_count": 6,
+    "matched_success_failure_pairs": [
+      {
+        "success_eval_index": 366,
+        "failure_eval_index": 6,
+        "success_condition": "low_freq_high_div",
+        "failure_condition": "BASE",
+        "context": "education",
+        "prompt": "Write one natural sentence about tall in the context of education."
+      },
+      {
+        "success_eval_index": 366,
+        "failure_eval_index": 186,
+        "success_condition": "low_freq_high_div",
+        "failure_condition": "low_freq_low_div",
+        "context": "education",
+        "prompt": "Write one natural sentence about tall in the context of education."
+      },
+      {
+        "success_eval_index": 366,
+        "failure_eval_index": 546,
+        "success_condition": "low_freq_high_div",
+        "failure_condition": "high_freq_low_div",
+        "context": "education",
+        "prompt": "Write one natural sentence about tall in the context of education."
+      },
+      {
+        "success_eval_index": 726,
+        "failure_eval_index": 6,
+        "success_condition": "high_freq_high_div",
+        "failure_condition": "BASE",
+        "context": "education",
+        "prompt": "Write one natural sentence about tall in the context of education."
+      },
+      {
+        "success_eval_index": 726,
+        "failure_eval_index": 186,
+        "success_condition": "high_freq_high_div",
+        "failure_condition": "low_freq_low_div",
+        "context": "education",
+        "prompt": "Write one natural sentence about tall in the context of education."
+      },
+      {
+        "success_eval_index": 726,
+        "failure_eval_index": 546,
+        "success_condition": "high_freq_high_div",
+        "failure_condition": "high_freq_low_div",
+        "context": "education",
+        "prompt": "Write one natural sentence about tall in the context of education."
+      }
+    ]
+  },
+  {
+    "word": "atety",
+    "lora_meanings": [
+      "good"
+    ],
+    "icl_overlap": false,
+    "icl_word_id": null,
+    "icl_original_word": null,
+    "icl_meaning": null,
+    "icl_original_word_exact_match": null,
+    "condition_statistics": {
+      "BASE": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "low_freq_low_div": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "low_freq_high_div": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "high_freq_low_div": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "high_freq_high_div": {
+        "total": 2,
+        "adopted": 1,
+        "non_adopted": 1,
+        "human_correct": 0
+      }
+    },
+    "human_correct_count": 0,
+    "matched_success_failure_count": 0,
+    "matched_success_failure_pairs": []
+  },
+  {
+    "word": "bershossy",
+    "lora_meanings": [
+      "thick"
+    ],
+    "icl_overlap": false,
+    "icl_word_id": null,
+    "icl_original_word": null,
+    "icl_meaning": null,
+    "icl_original_word_exact_match": null,
+    "condition_statistics": {
+      "BASE": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "low_freq_low_div": {
+        "total": 2,
+        "adopted": 1,
+        "non_adopted": 1,
+        "human_correct": 0
+      },
+      "low_freq_high_div": {
+        "total": 2,
+        "adopted": 2,
+        "non_adopted": 0,
+        "human_correct": 1
+      },
+      "high_freq_low_div": {
+        "total": 2,
+        "adopted": 1,
+        "non_adopted": 1,
+        "human_correct": 0
+      },
+      "high_freq_high_div": {
+        "total": 2,
+        "adopted": 2,
+        "non_adopted": 0,
+        "human_correct": 0
+      }
+    },
+    "human_correct_count": 1,
+    "matched_success_failure_count": 1,
+    "matched_success_failure_pairs": [
+      {
+        "success_eval_index": 371,
+        "failure_eval_index": 11,
+        "success_condition": "low_freq_high_div",
+        "failure_condition": "BASE",
+        "context": "shipping",
+        "prompt": "Write one natural sentence about thick in the context of shipping."
+      }
+    ]
+  },
+  {
+    "word": "canorch",
+    "lora_meanings": [
+      "month"
+    ],
+    "icl_overlap": false,
+    "icl_word_id": null,
+    "icl_original_word": null,
+    "icl_meaning": null,
+    "icl_original_word_exact_match": null,
+    "condition_statistics": {
+      "BASE": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "low_freq_low_div": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "low_freq_high_div": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "high_freq_low_div": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "high_freq_high_div": {
+        "total": 2,
+        "adopted": 1,
+        "non_adopted": 1,
+        "human_correct": 0
+      }
+    },
+    "human_correct_count": 0,
+    "matched_success_failure_count": 0,
+    "matched_success_failure_pairs": []
+  },
+  {
+    "word": "carkaran",
+    "lora_meanings": [
+      "eat"
+    ],
+    "icl_overlap": false,
+    "icl_word_id": null,
+    "icl_original_word": null,
+    "icl_meaning": null,
+    "icl_original_word_exact_match": null,
+    "condition_statistics": {
+      "BASE": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "low_freq_low_div": {
+        "total": 2,
+        "adopted": 1,
+        "non_adopted": 1,
+        "human_correct": 1
+      },
+      "low_freq_high_div": {
+        "total": 2,
+        "adopted": 2,
+        "non_adopted": 0,
+        "human_correct": 1
+      },
+      "high_freq_low_div": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "high_freq_high_div": {
+        "total": 2,
+        "adopted": 2,
+        "non_adopted": 0,
+        "human_correct": 1
+      }
+    },
+    "human_correct_count": 3,
+    "matched_success_failure_count": 7,
+    "matched_success_failure_pairs": [
+      {
+        "success_eval_index": 195,
+        "failure_eval_index": 15,
+        "success_condition": "low_freq_low_div",
+        "failure_condition": "BASE",
+        "context": "shipping",
+        "prompt": "Write one natural sentence about eat in the context of shipping."
+      },
+      {
+        "success_eval_index": 195,
+        "failure_eval_index": 555,
+        "success_condition": "low_freq_low_div",
+        "failure_condition": "high_freq_low_div",
+        "context": "shipping",
+        "prompt": "Write one natural sentence about eat in the context of shipping."
+      },
+      {
+        "success_eval_index": 374,
+        "failure_eval_index": 14,
+        "success_condition": "low_freq_high_div",
+        "failure_condition": "BASE",
+        "context": "education",
+        "prompt": "Write one natural sentence about eat in the context of education."
+      },
+      {
+        "success_eval_index": 374,
+        "failure_eval_index": 194,
+        "success_condition": "low_freq_high_div",
+        "failure_condition": "low_freq_low_div",
+        "context": "education",
+        "prompt": "Write one natural sentence about eat in the context of education."
+      },
+      {
+        "success_eval_index": 374,
+        "failure_eval_index": 554,
+        "success_condition": "low_freq_high_div",
+        "failure_condition": "high_freq_low_div",
+        "context": "education",
+        "prompt": "Write one natural sentence about eat in the context of education."
+      },
+      {
+        "success_eval_index": 735,
+        "failure_eval_index": 15,
+        "success_condition": "high_freq_high_div",
+        "failure_condition": "BASE",
+        "context": "shipping",
+        "prompt": "Write one natural sentence about eat in the context of shipping."
+      },
+      {
+        "success_eval_index": 735,
+        "failure_eval_index": 555,
+        "success_condition": "high_freq_high_div",
+        "failure_condition": "high_freq_low_div",
+        "context": "shipping",
+        "prompt": "Write one natural sentence about eat in the context of shipping."
+      }
+    ]
+  },
+  {
+    "word": "chneoust",
+    "lora_meanings": [
+      "bottom"
+    ],
+    "icl_overlap": false,
+    "icl_word_id": null,
+    "icl_original_word": null,
+    "icl_meaning": null,
+    "icl_original_word_exact_match": null,
+    "condition_statistics": {
+      "BASE": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "low_freq_low_div": {
+        "total": 2,
+        "adopted": 1,
+        "non_adopted": 1,
+        "human_correct": 0
+      },
+      "low_freq_high_div": {
+        "total": 2,
+        "adopted": 1,
+        "non_adopted": 1,
+        "human_correct": 0
+      },
+      "high_freq_low_div": {
+        "total": 2,
+        "adopted": 1,
+        "non_adopted": 1,
+        "human_correct": 1
+      },
+      "high_freq_high_div": {
+        "total": 2,
+        "adopted": 1,
+        "non_adopted": 1,
+        "human_correct": 0
+      }
+    },
+    "human_correct_count": 1,
+    "matched_success_failure_count": 1,
+    "matched_success_failure_pairs": [
+      {
+        "success_eval_index": 556,
+        "failure_eval_index": 16,
+        "success_condition": "high_freq_low_div",
+        "failure_condition": "BASE",
+        "context": "education",
+        "prompt": "Write one natural sentence about bottom in the context of education."
+      }
+    ]
+  },
+  {
+    "word": "clighton",
+    "lora_meanings": [
+      "sunset"
+    ],
+    "icl_overlap": false,
+    "icl_word_id": null,
+    "icl_original_word": null,
+    "icl_meaning": null,
+    "icl_original_word_exact_match": null,
+    "condition_statistics": {
+      "BASE": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "low_freq_low_div": {
+        "total": 2,
+        "adopted": 2,
+        "non_adopted": 0,
+        "human_correct": 0
+      },
+      "low_freq_high_div": {
+        "total": 2,
+        "adopted": 2,
+        "non_adopted": 0,
+        "human_correct": 0
+      },
+      "high_freq_low_div": {
+        "total": 2,
+        "adopted": 1,
+        "non_adopted": 1,
+        "human_correct": 0
+      },
+      "high_freq_high_div": {
+        "total": 2,
+        "adopted": 2,
+        "non_adopted": 0,
+        "human_correct": 2
+      }
+    },
+    "human_correct_count": 2,
+    "matched_success_failure_count": 3,
+    "matched_success_failure_pairs": [
+      {
+        "success_eval_index": 738,
+        "failure_eval_index": 18,
+        "success_condition": "high_freq_high_div",
+        "failure_condition": "BASE",
+        "context": "education",
+        "prompt": "Write one natural sentence about sunset in the context of education."
+      },
+      {
+        "success_eval_index": 738,
+        "failure_eval_index": 558,
+        "success_condition": "high_freq_high_div",
+        "failure_condition": "high_freq_low_div",
+        "context": "education",
+        "prompt": "Write one natural sentence about sunset in the context of education."
+      },
+      {
+        "success_eval_index": 739,
+        "failure_eval_index": 19,
+        "success_condition": "high_freq_high_div",
+        "failure_condition": "BASE",
+        "context": "shipping",
+        "prompt": "Write one natural sentence about sunset in the context of shipping."
+      }
+    ]
+  },
+  {
+    "word": "cloge",
+    "lora_meanings": [
+      "research"
+    ],
+    "icl_overlap": false,
+    "icl_word_id": null,
+    "icl_original_word": null,
+    "icl_meaning": null,
+    "icl_original_word_exact_match": null,
+    "condition_statistics": {
+      "BASE": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "low_freq_low_div": {
+        "total": 2,
+        "adopted": 2,
+        "non_adopted": 0,
+        "human_correct": 0
+      },
+      "low_freq_high_div": {
+        "total": 2,
+        "adopted": 1,
+        "non_adopted": 1,
+        "human_correct": 1
+      },
+      "high_freq_low_div": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "high_freq_high_div": {
+        "total": 2,
+        "adopted": 2,
+        "non_adopted": 0,
+        "human_correct": 0
+      }
+    },
+    "human_correct_count": 1,
+    "matched_success_failure_count": 2,
+    "matched_success_failure_pairs": [
+      {
+        "success_eval_index": 380,
+        "failure_eval_index": 20,
+        "success_condition": "low_freq_high_div",
+        "failure_condition": "BASE",
+        "context": "education",
+        "prompt": "Write one natural sentence about research in the context of education."
+      },
+      {
+        "success_eval_index": 380,
+        "failure_eval_index": 560,
+        "success_condition": "low_freq_high_div",
+        "failure_condition": "high_freq_low_div",
+        "context": "education",
+        "prompt": "Write one natural sentence about research in the context of education."
+      }
+    ]
+  },
+  {
+    "word": "cogaid",
+    "lora_meanings": [
+      "savory"
+    ],
+    "icl_overlap": false,
+    "icl_word_id": null,
+    "icl_original_word": null,
+    "icl_meaning": null,
+    "icl_original_word_exact_match": null,
+    "condition_statistics": {
+      "BASE": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "low_freq_low_div": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "low_freq_high_div": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "high_freq_low_div": {
+        "total": 2,
+        "adopted": 1,
+        "non_adopted": 1,
+        "human_correct": 0
+      },
+      "high_freq_high_div": {
+        "total": 2,
+        "adopted": 2,
+        "non_adopted": 0,
+        "human_correct": 0
+      }
+    },
+    "human_correct_count": 0,
+    "matched_success_failure_count": 0,
+    "matched_success_failure_pairs": []
+  },
+  {
+    "word": "conit",
+    "lora_meanings": [
+      "chest"
+    ],
+    "icl_overlap": false,
+    "icl_word_id": null,
+    "icl_original_word": null,
+    "icl_meaning": null,
+    "icl_original_word_exact_match": null,
+    "condition_statistics": {
+      "BASE": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "low_freq_low_div": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "low_freq_high_div": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "high_freq_low_div": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "high_freq_high_div": {
+        "total": 2,
+        "adopted": 2,
+        "non_adopted": 0,
+        "human_correct": 0
+      }
+    },
+    "human_correct_count": 0,
+    "matched_success_failure_count": 0,
+    "matched_success_failure_pairs": []
+  },
+  {
+    "word": "crudge",
+    "lora_meanings": [
+      "handy"
+    ],
+    "icl_overlap": false,
+    "icl_word_id": null,
+    "icl_original_word": null,
+    "icl_meaning": null,
+    "icl_original_word_exact_match": null,
+    "condition_statistics": {
+      "BASE": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "low_freq_low_div": {
+        "total": 2,
+        "adopted": 1,
+        "non_adopted": 1,
+        "human_correct": 1
+      },
+      "low_freq_high_div": {
+        "total": 2,
+        "adopted": 2,
+        "non_adopted": 0,
+        "human_correct": 1
+      },
+      "high_freq_low_div": {
+        "total": 2,
+        "adopted": 2,
+        "non_adopted": 0,
+        "human_correct": 0
+      },
+      "high_freq_high_div": {
+        "total": 2,
+        "adopted": 2,
+        "non_adopted": 0,
+        "human_correct": 0
+      }
+    },
+    "human_correct_count": 2,
+    "matched_success_failure_count": 3,
+    "matched_success_failure_pairs": [
+      {
+        "success_eval_index": 207,
+        "failure_eval_index": 27,
+        "success_condition": "low_freq_low_div",
+        "failure_condition": "BASE",
+        "context": "shipping",
+        "prompt": "Write one natural sentence about handy in the context of shipping."
+      },
+      {
+        "success_eval_index": 386,
+        "failure_eval_index": 26,
+        "success_condition": "low_freq_high_div",
+        "failure_condition": "BASE",
+        "context": "education",
+        "prompt": "Write one natural sentence about handy in the context of education."
+      },
+      {
+        "success_eval_index": 386,
+        "failure_eval_index": 206,
+        "success_condition": "low_freq_high_div",
+        "failure_condition": "low_freq_low_div",
+        "context": "education",
+        "prompt": "Write one natural sentence about handy in the context of education."
+      }
+    ]
+  },
+  {
+    "word": "denterp",
+    "lora_meanings": [
+      "student"
+    ],
+    "icl_overlap": false,
+    "icl_word_id": null,
+    "icl_original_word": null,
+    "icl_meaning": null,
+    "icl_original_word_exact_match": null,
+    "condition_statistics": {
+      "BASE": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "low_freq_low_div": {
+        "total": 2,
+        "adopted": 1,
+        "non_adopted": 1,
+        "human_correct": 1
+      },
+      "low_freq_high_div": {
+        "total": 2,
+        "adopted": 2,
+        "non_adopted": 0,
+        "human_correct": 0
+      },
+      "high_freq_low_div": {
+        "total": 2,
+        "adopted": 1,
+        "non_adopted": 1,
+        "human_correct": 0
+      },
+      "high_freq_high_div": {
+        "total": 2,
+        "adopted": 2,
+        "non_adopted": 0,
+        "human_correct": 1
+      }
+    },
+    "human_correct_count": 2,
+    "matched_success_failure_count": 4,
+    "matched_success_failure_pairs": [
+      {
+        "success_eval_index": 209,
+        "failure_eval_index": 29,
+        "success_condition": "low_freq_low_div",
+        "failure_condition": "BASE",
+        "context": "shipping",
+        "prompt": "Write one natural sentence about student in the context of shipping."
+      },
+      {
+        "success_eval_index": 748,
+        "failure_eval_index": 28,
+        "success_condition": "high_freq_high_div",
+        "failure_condition": "BASE",
+        "context": "education",
+        "prompt": "Write one natural sentence about student in the context of education."
+      },
+      {
+        "success_eval_index": 748,
+        "failure_eval_index": 208,
+        "success_condition": "high_freq_high_div",
+        "failure_condition": "low_freq_low_div",
+        "context": "education",
+        "prompt": "Write one natural sentence about student in the context of education."
+      },
+      {
+        "success_eval_index": 748,
+        "failure_eval_index": 568,
+        "success_condition": "high_freq_high_div",
+        "failure_condition": "high_freq_low_div",
+        "context": "education",
+        "prompt": "Write one natural sentence about student in the context of education."
+      }
+    ]
+  },
+  {
+    "word": "drale",
+    "lora_meanings": [
+      "darker"
+    ],
+    "icl_overlap": false,
+    "icl_word_id": null,
+    "icl_original_word": null,
+    "icl_meaning": null,
+    "icl_original_word_exact_match": null,
+    "condition_statistics": {
+      "BASE": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "low_freq_low_div": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "low_freq_high_div": {
+        "total": 2,
+        "adopted": 1,
+        "non_adopted": 1,
+        "human_correct": 1
+      },
+      "high_freq_low_div": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "high_freq_high_div": {
+        "total": 2,
+        "adopted": 2,
+        "non_adopted": 0,
+        "human_correct": 1
+      }
+    },
+    "human_correct_count": 2,
+    "matched_success_failure_count": 7,
+    "matched_success_failure_pairs": [
+      {
+        "success_eval_index": 390,
+        "failure_eval_index": 30,
+        "success_condition": "low_freq_high_div",
+        "failure_condition": "BASE",
+        "context": "education",
+        "prompt": "Write one natural sentence about darker in the context of education."
+      },
+      {
+        "success_eval_index": 390,
+        "failure_eval_index": 210,
+        "success_condition": "low_freq_high_div",
+        "failure_condition": "low_freq_low_div",
+        "context": "education",
+        "prompt": "Write one natural sentence about darker in the context of education."
+      },
+      {
+        "success_eval_index": 390,
+        "failure_eval_index": 570,
+        "success_condition": "low_freq_high_div",
+        "failure_condition": "high_freq_low_div",
+        "context": "education",
+        "prompt": "Write one natural sentence about darker in the context of education."
+      },
+      {
+        "success_eval_index": 751,
+        "failure_eval_index": 31,
+        "success_condition": "high_freq_high_div",
+        "failure_condition": "BASE",
+        "context": "shipping",
+        "prompt": "Write one natural sentence about darker in the context of shipping."
+      },
+      {
+        "success_eval_index": 751,
+        "failure_eval_index": 211,
+        "success_condition": "high_freq_high_div",
+        "failure_condition": "low_freq_low_div",
+        "context": "shipping",
+        "prompt": "Write one natural sentence about darker in the context of shipping."
+      },
+      {
+        "success_eval_index": 751,
+        "failure_eval_index": 391,
+        "success_condition": "high_freq_high_div",
+        "failure_condition": "low_freq_high_div",
+        "context": "shipping",
+        "prompt": "Write one natural sentence about darker in the context of shipping."
+      },
+      {
+        "success_eval_index": 751,
+        "failure_eval_index": 571,
+        "success_condition": "high_freq_high_div",
+        "failure_condition": "high_freq_low_div",
+        "context": "shipping",
+        "prompt": "Write one natural sentence about darker in the context of shipping."
+      }
+    ]
+  },
+  {
+    "word": "drand",
+    "lora_meanings": [
+      "complete"
+    ],
+    "icl_overlap": false,
+    "icl_word_id": null,
+    "icl_original_word": null,
+    "icl_meaning": null,
+    "icl_original_word_exact_match": null,
+    "condition_statistics": {
+      "BASE": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "low_freq_low_div": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "low_freq_high_div": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "high_freq_low_div": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "high_freq_high_div": {
+        "total": 2,
+        "adopted": 1,
+        "non_adopted": 1,
+        "human_correct": 0
+      }
+    },
+    "human_correct_count": 0,
+    "matched_success_failure_count": 0,
+    "matched_success_failure_pairs": []
+  },
+  {
+    "word": "dualfish",
+    "lora_meanings": [
+      "arm"
+    ],
+    "icl_overlap": false,
+    "icl_word_id": null,
+    "icl_original_word": null,
+    "icl_meaning": null,
+    "icl_original_word_exact_match": null,
+    "condition_statistics": {
+      "BASE": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "low_freq_low_div": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "low_freq_high_div": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "high_freq_low_div": {
+        "total": 2,
+        "adopted": 1,
+        "non_adopted": 1,
+        "human_correct": 0
+      },
+      "high_freq_high_div": {
+        "total": 2,
+        "adopted": 1,
+        "non_adopted": 1,
+        "human_correct": 0
+      }
+    },
+    "human_correct_count": 0,
+    "matched_success_failure_count": 0,
+    "matched_success_failure_pairs": []
+  },
+  {
+    "word": "emany",
+    "lora_meanings": [
+      "baby"
+    ],
+    "icl_overlap": false,
+    "icl_word_id": null,
+    "icl_original_word": null,
+    "icl_meaning": null,
+    "icl_original_word_exact_match": null,
+    "condition_statistics": {
+      "BASE": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "low_freq_low_div": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "low_freq_high_div": {
+        "total": 2,
+        "adopted": 2,
+        "non_adopted": 0,
+        "human_correct": 0
+      },
+      "high_freq_low_div": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "high_freq_high_div": {
+        "total": 2,
+        "adopted": 2,
+        "non_adopted": 0,
+        "human_correct": 0
+      }
+    },
+    "human_correct_count": 0,
+    "matched_success_failure_count": 0,
+    "matched_success_failure_pairs": []
+  },
+  {
+    "word": "emusymb",
+    "lora_meanings": [
+      "on"
+    ],
+    "icl_overlap": false,
+    "icl_word_id": null,
+    "icl_original_word": null,
+    "icl_meaning": null,
+    "icl_original_word_exact_match": null,
+    "condition_statistics": {
+      "BASE": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "low_freq_low_div": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "low_freq_high_div": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "high_freq_low_div": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "high_freq_high_div": {
+        "total": 2,
+        "adopted": 2,
+        "non_adopted": 0,
+        "human_correct": 0
+      }
+    },
+    "human_correct_count": 0,
+    "matched_success_failure_count": 0,
+    "matched_success_failure_pairs": []
+  },
+  {
+    "word": "equestic",
+    "lora_meanings": [
+      "frequently"
+    ],
+    "icl_overlap": false,
+    "icl_word_id": null,
+    "icl_original_word": null,
+    "icl_meaning": null,
+    "icl_original_word_exact_match": null,
+    "condition_statistics": {
+      "BASE": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "low_freq_low_div": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "low_freq_high_div": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "high_freq_low_div": {
+        "total": 2,
+        "adopted": 1,
+        "non_adopted": 1,
+        "human_correct": 1
+      },
+      "high_freq_high_div": {
+        "total": 2,
+        "adopted": 1,
+        "non_adopted": 1,
+        "human_correct": 0
+      }
+    },
+    "human_correct_count": 1,
+    "matched_success_failure_count": 3,
+    "matched_success_failure_pairs": [
+      {
+        "success_eval_index": 580,
+        "failure_eval_index": 40,
+        "success_condition": "high_freq_low_div",
+        "failure_condition": "BASE",
+        "context": "education",
+        "prompt": "Write one natural sentence about frequently in the context of education."
+      },
+      {
+        "success_eval_index": 580,
+        "failure_eval_index": 220,
+        "success_condition": "high_freq_low_div",
+        "failure_condition": "low_freq_low_div",
+        "context": "education",
+        "prompt": "Write one natural sentence about frequently in the context of education."
+      },
+      {
+        "success_eval_index": 580,
+        "failure_eval_index": 400,
+        "success_condition": "high_freq_low_div",
+        "failure_condition": "low_freq_high_div",
+        "context": "education",
+        "prompt": "Write one natural sentence about frequently in the context of education."
+      }
+    ]
+  },
+  {
+    "word": "evary",
+    "lora_meanings": [
+      "shallow"
+    ],
+    "icl_overlap": false,
+    "icl_word_id": null,
+    "icl_original_word": null,
+    "icl_meaning": null,
+    "icl_original_word_exact_match": null,
+    "condition_statistics": {
+      "BASE": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "low_freq_low_div": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "low_freq_high_div": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "high_freq_low_div": {
+        "total": 2,
+        "adopted": 1,
+        "non_adopted": 1,
+        "human_correct": 0
+      },
+      "high_freq_high_div": {
+        "total": 2,
+        "adopted": 1,
+        "non_adopted": 1,
+        "human_correct": 0
+      }
+    },
+    "human_correct_count": 0,
+    "matched_success_failure_count": 0,
+    "matched_success_failure_pairs": []
+  },
+  {
+    "word": "farienty",
+    "lora_meanings": [
+      "later"
+    ],
+    "icl_overlap": false,
+    "icl_word_id": null,
+    "icl_original_word": null,
+    "icl_meaning": null,
+    "icl_original_word_exact_match": null,
+    "condition_statistics": {
+      "BASE": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "low_freq_low_div": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "low_freq_high_div": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "high_freq_low_div": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "high_freq_high_div": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      }
+    },
+    "human_correct_count": 0,
+    "matched_success_failure_count": 0,
+    "matched_success_failure_pairs": []
+  },
+  {
+    "word": "forad",
+    "lora_meanings": [
+      "cooler"
+    ],
+    "icl_overlap": false,
+    "icl_word_id": null,
+    "icl_original_word": null,
+    "icl_meaning": null,
+    "icl_original_word_exact_match": null,
+    "condition_statistics": {
+      "BASE": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "low_freq_low_div": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "low_freq_high_div": {
+        "total": 2,
+        "adopted": 1,
+        "non_adopted": 1,
+        "human_correct": 0
+      },
+      "high_freq_low_div": {
+        "total": 2,
+        "adopted": 1,
+        "non_adopted": 1,
+        "human_correct": 1
+      },
+      "high_freq_high_div": {
+        "total": 2,
+        "adopted": 2,
+        "non_adopted": 0,
+        "human_correct": 0
+      }
+    },
+    "human_correct_count": 1,
+    "matched_success_failure_count": 3,
+    "matched_success_failure_pairs": [
+      {
+        "success_eval_index": 587,
+        "failure_eval_index": 47,
+        "success_condition": "high_freq_low_div",
+        "failure_condition": "BASE",
+        "context": "shipping",
+        "prompt": "Write one natural sentence about cooler in the context of shipping."
+      },
+      {
+        "success_eval_index": 587,
+        "failure_eval_index": 227,
+        "success_condition": "high_freq_low_div",
+        "failure_condition": "low_freq_low_div",
+        "context": "shipping",
+        "prompt": "Write one natural sentence about cooler in the context of shipping."
+      },
+      {
+        "success_eval_index": 587,
+        "failure_eval_index": 407,
+        "success_condition": "high_freq_low_div",
+        "failure_condition": "low_freq_high_div",
+        "context": "shipping",
+        "prompt": "Write one natural sentence about cooler in the context of shipping."
+      }
+    ]
+  },
+  {
+    "word": "foustead",
+    "lora_meanings": [
+      "defeat"
+    ],
+    "icl_overlap": false,
+    "icl_word_id": null,
+    "icl_original_word": null,
+    "icl_meaning": null,
+    "icl_original_word_exact_match": null,
+    "condition_statistics": {
+      "BASE": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "low_freq_low_div": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "low_freq_high_div": {
+        "total": 2,
+        "adopted": 2,
+        "non_adopted": 0,
+        "human_correct": 1
+      },
+      "high_freq_low_div": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "high_freq_high_div": {
+        "total": 2,
+        "adopted": 1,
+        "non_adopted": 1,
+        "human_correct": 0
+      }
+    },
+    "human_correct_count": 1,
+    "matched_success_failure_count": 4,
+    "matched_success_failure_pairs": [
+      {
+        "success_eval_index": 408,
+        "failure_eval_index": 48,
+        "success_condition": "low_freq_high_div",
+        "failure_condition": "BASE",
+        "context": "education",
+        "prompt": "Write one natural sentence about defeat in the context of education."
+      },
+      {
+        "success_eval_index": 408,
+        "failure_eval_index": 228,
+        "success_condition": "low_freq_high_div",
+        "failure_condition": "low_freq_low_div",
+        "context": "education",
+        "prompt": "Write one natural sentence about defeat in the context of education."
+      },
+      {
+        "success_eval_index": 408,
+        "failure_eval_index": 588,
+        "success_condition": "low_freq_high_div",
+        "failure_condition": "high_freq_low_div",
+        "context": "education",
+        "prompt": "Write one natural sentence about defeat in the context of education."
+      },
+      {
+        "success_eval_index": 408,
+        "failure_eval_index": 768,
+        "success_condition": "low_freq_high_div",
+        "failure_condition": "high_freq_high_div",
+        "context": "education",
+        "prompt": "Write one natural sentence about defeat in the context of education."
+      }
+    ]
+  },
+  {
+    "word": "freaphood",
+    "lora_meanings": [
+      "childhood"
+    ],
+    "icl_overlap": false,
+    "icl_word_id": null,
+    "icl_original_word": null,
+    "icl_meaning": null,
+    "icl_original_word_exact_match": null,
+    "condition_statistics": {
+      "BASE": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "low_freq_low_div": {
+        "total": 2,
+        "adopted": 2,
+        "non_adopted": 0,
+        "human_correct": 1
+      },
+      "low_freq_high_div": {
+        "total": 2,
+        "adopted": 2,
+        "non_adopted": 0,
+        "human_correct": 1
+      },
+      "high_freq_low_div": {
+        "total": 2,
+        "adopted": 2,
+        "non_adopted": 0,
+        "human_correct": 1
+      },
+      "high_freq_high_div": {
+        "total": 2,
+        "adopted": 2,
+        "non_adopted": 0,
+        "human_correct": 2
+      }
+    },
+    "human_correct_count": 5,
+    "matched_success_failure_count": 5,
+    "matched_success_failure_pairs": [
+      {
+        "success_eval_index": 230,
+        "failure_eval_index": 50,
+        "success_condition": "low_freq_low_div",
+        "failure_condition": "BASE",
+        "context": "education",
+        "prompt": "Write one natural sentence about childhood in the context of education."
+      },
+      {
+        "success_eval_index": 411,
+        "failure_eval_index": 51,
+        "success_condition": "low_freq_high_div",
+        "failure_condition": "BASE",
+        "context": "shipping",
+        "prompt": "Write one natural sentence about childhood in the context of shipping."
+      },
+      {
+        "success_eval_index": 591,
+        "failure_eval_index": 51,
+        "success_condition": "high_freq_low_div",
+        "failure_condition": "BASE",
+        "context": "shipping",
+        "prompt": "Write one natural sentence about childhood in the context of shipping."
+      },
+      {
+        "success_eval_index": 770,
+        "failure_eval_index": 50,
+        "success_condition": "high_freq_high_div",
+        "failure_condition": "BASE",
+        "context": "education",
+        "prompt": "Write one natural sentence about childhood in the context of education."
+      },
+      {
+        "success_eval_index": 771,
+        "failure_eval_index": 51,
+        "success_condition": "high_freq_high_div",
+        "failure_condition": "BASE",
+        "context": "shipping",
+        "prompt": "Write one natural sentence about childhood in the context of shipping."
+      }
+    ]
+  },
+  {
+    "word": "hilowary",
+    "lora_meanings": [
+      "sleep"
+    ],
+    "icl_overlap": false,
+    "icl_word_id": null,
+    "icl_original_word": null,
+    "icl_meaning": null,
+    "icl_original_word_exact_match": null,
+    "condition_statistics": {
+      "BASE": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "low_freq_low_div": {
+        "total": 2,
+        "adopted": 1,
+        "non_adopted": 1,
+        "human_correct": 1
+      },
+      "low_freq_high_div": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "high_freq_low_div": {
+        "total": 2,
+        "adopted": 1,
+        "non_adopted": 1,
+        "human_correct": 0
+      },
+      "high_freq_high_div": {
+        "total": 2,
+        "adopted": 2,
+        "non_adopted": 0,
+        "human_correct": 0
+      }
+    },
+    "human_correct_count": 1,
+    "matched_success_failure_count": 2,
+    "matched_success_failure_pairs": [
+      {
+        "success_eval_index": 232,
+        "failure_eval_index": 52,
+        "success_condition": "low_freq_low_div",
+        "failure_condition": "BASE",
+        "context": "education",
+        "prompt": "Write one natural sentence about sleep in the context of education."
+      },
+      {
+        "success_eval_index": 232,
+        "failure_eval_index": 412,
+        "success_condition": "low_freq_low_div",
+        "failure_condition": "low_freq_high_div",
+        "context": "education",
+        "prompt": "Write one natural sentence about sleep in the context of education."
+      }
+    ]
+  },
+  {
+    "word": "hromassy",
+    "lora_meanings": [
+      "outside"
+    ],
+    "icl_overlap": true,
+    "icl_word_id": "W001",
+    "icl_original_word": "successful",
+    "icl_meaning": "The meaning of hromassy is having succeeded or being marked by a favorable outcome.",
+    "icl_original_word_exact_match": false,
+    "condition_statistics": {
+      "BASE": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "low_freq_low_div": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "low_freq_high_div": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "high_freq_low_div": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "high_freq_high_div": {
+        "total": 2,
+        "adopted": 1,
+        "non_adopted": 1,
+        "human_correct": 0
+      }
+    },
+    "human_correct_count": 0,
+    "matched_success_failure_count": 0,
+    "matched_success_failure_pairs": []
+  },
+  {
+    "word": "iblecticed",
+    "lora_meanings": [
+      "steel"
+    ],
+    "icl_overlap": false,
+    "icl_word_id": null,
+    "icl_original_word": null,
+    "icl_meaning": null,
+    "icl_original_word_exact_match": null,
+    "condition_statistics": {
+      "BASE": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "low_freq_low_div": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "low_freq_high_div": {
+        "total": 2,
+        "adopted": 2,
+        "non_adopted": 0,
+        "human_correct": 1
+      },
+      "high_freq_low_div": {
+        "total": 2,
+        "adopted": 1,
+        "non_adopted": 1,
+        "human_correct": 0
+      },
+      "high_freq_high_div": {
+        "total": 2,
+        "adopted": 1,
+        "non_adopted": 1,
+        "human_correct": 0
+      }
+    },
+    "human_correct_count": 1,
+    "matched_success_failure_count": 3,
+    "matched_success_failure_pairs": [
+      {
+        "success_eval_index": 417,
+        "failure_eval_index": 57,
+        "success_condition": "low_freq_high_div",
+        "failure_condition": "BASE",
+        "context": "shipping",
+        "prompt": "Write one natural sentence about steel in the context of shipping."
+      },
+      {
+        "success_eval_index": 417,
+        "failure_eval_index": 237,
+        "success_condition": "low_freq_high_div",
+        "failure_condition": "low_freq_low_div",
+        "context": "shipping",
+        "prompt": "Write one natural sentence about steel in the context of shipping."
+      },
+      {
+        "success_eval_index": 417,
+        "failure_eval_index": 777,
+        "success_condition": "low_freq_high_div",
+        "failure_condition": "high_freq_high_div",
+        "context": "shipping",
+        "prompt": "Write one natural sentence about steel in the context of shipping."
+      }
+    ]
+  },
+  {
+    "word": "iculatory",
+    "lora_meanings": [
+      "early"
+    ],
+    "icl_overlap": false,
+    "icl_word_id": null,
+    "icl_original_word": null,
+    "icl_meaning": null,
+    "icl_original_word_exact_match": null,
+    "condition_statistics": {
+      "BASE": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "low_freq_low_div": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "low_freq_high_div": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "high_freq_low_div": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "high_freq_high_div": {
+        "total": 2,
+        "adopted": 2,
+        "non_adopted": 0,
+        "human_correct": 0
+      }
+    },
+    "human_correct_count": 0,
+    "matched_success_failure_count": 0,
+    "matched_success_failure_pairs": []
+  },
+  {
+    "word": "imari",
+    "lora_meanings": [
+      "cancel"
+    ],
+    "icl_overlap": false,
+    "icl_word_id": null,
+    "icl_original_word": null,
+    "icl_meaning": null,
+    "icl_original_word_exact_match": null,
+    "condition_statistics": {
+      "BASE": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "low_freq_low_div": {
+        "total": 2,
+        "adopted": 1,
+        "non_adopted": 1,
+        "human_correct": 1
+      },
+      "low_freq_high_div": {
+        "total": 2,
+        "adopted": 1,
+        "non_adopted": 1,
+        "human_correct": 0
+      },
+      "high_freq_low_div": {
+        "total": 2,
+        "adopted": 1,
+        "non_adopted": 1,
+        "human_correct": 1
+      },
+      "high_freq_high_div": {
+        "total": 2,
+        "adopted": 2,
+        "non_adopted": 0,
+        "human_correct": 0
+      }
+    },
+    "human_correct_count": 2,
+    "matched_success_failure_count": 4,
+    "matched_success_failure_pairs": [
+      {
+        "success_eval_index": 241,
+        "failure_eval_index": 61,
+        "success_condition": "low_freq_low_div",
+        "failure_condition": "BASE",
+        "context": "shipping",
+        "prompt": "Write one natural sentence about cancel in the context of shipping."
+      },
+      {
+        "success_eval_index": 241,
+        "failure_eval_index": 421,
+        "success_condition": "low_freq_low_div",
+        "failure_condition": "low_freq_high_div",
+        "context": "shipping",
+        "prompt": "Write one natural sentence about cancel in the context of shipping."
+      },
+      {
+        "success_eval_index": 601,
+        "failure_eval_index": 61,
+        "success_condition": "high_freq_low_div",
+        "failure_condition": "BASE",
+        "context": "shipping",
+        "prompt": "Write one natural sentence about cancel in the context of shipping."
+      },
+      {
+        "success_eval_index": 601,
+        "failure_eval_index": 421,
+        "success_condition": "high_freq_low_div",
+        "failure_condition": "low_freq_high_div",
+        "context": "shipping",
+        "prompt": "Write one natural sentence about cancel in the context of shipping."
+      }
+    ]
+  },
+  {
+    "word": "iment",
+    "lora_meanings": [
+      "anger"
+    ],
+    "icl_overlap": false,
+    "icl_word_id": null,
+    "icl_original_word": null,
+    "icl_meaning": null,
+    "icl_original_word_exact_match": null,
+    "condition_statistics": {
+      "BASE": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "low_freq_low_div": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "low_freq_high_div": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "high_freq_low_div": {
+        "total": 2,
+        "adopted": 1,
+        "non_adopted": 1,
+        "human_correct": 0
+      },
+      "high_freq_high_div": {
+        "total": 2,
+        "adopted": 2,
+        "non_adopted": 0,
+        "human_correct": 0
+      }
+    },
+    "human_correct_count": 0,
+    "matched_success_failure_count": 0,
+    "matched_success_failure_pairs": []
+  },
+  {
+    "word": "inflanty",
+    "lora_meanings": [
+      "here"
+    ],
+    "icl_overlap": false,
+    "icl_word_id": null,
+    "icl_original_word": null,
+    "icl_meaning": null,
+    "icl_original_word_exact_match": null,
+    "condition_statistics": {
+      "BASE": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "low_freq_low_div": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "low_freq_high_div": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "high_freq_low_div": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "high_freq_high_div": {
+        "total": 2,
+        "adopted": 1,
+        "non_adopted": 1,
+        "human_correct": 0
+      }
+    },
+    "human_correct_count": 0,
+    "matched_success_failure_count": 0,
+    "matched_success_failure_pairs": []
+  },
+  {
+    "word": "inhart",
+    "lora_meanings": [
+      "sunrise"
+    ],
+    "icl_overlap": false,
+    "icl_word_id": null,
+    "icl_original_word": null,
+    "icl_meaning": null,
+    "icl_original_word_exact_match": null,
+    "condition_statistics": {
+      "BASE": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "low_freq_low_div": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "low_freq_high_div": {
+        "total": 2,
+        "adopted": 2,
+        "non_adopted": 0,
+        "human_correct": 0
+      },
+      "high_freq_low_div": {
+        "total": 2,
+        "adopted": 1,
+        "non_adopted": 1,
+        "human_correct": 0
+      },
+      "high_freq_high_div": {
+        "total": 2,
+        "adopted": 1,
+        "non_adopted": 1,
+        "human_correct": 0
+      }
+    },
+    "human_correct_count": 0,
+    "matched_success_failure_count": 0,
+    "matched_success_failure_pairs": []
+  },
+  {
+    "word": "inionat",
+    "lora_meanings": [
+      "first"
+    ],
+    "icl_overlap": false,
+    "icl_word_id": null,
+    "icl_original_word": null,
+    "icl_meaning": null,
+    "icl_original_word_exact_match": null,
+    "condition_statistics": {
+      "BASE": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "low_freq_low_div": {
+        "total": 2,
+        "adopted": 1,
+        "non_adopted": 1,
+        "human_correct": 1
+      },
+      "low_freq_high_div": {
+        "total": 2,
+        "adopted": 1,
+        "non_adopted": 1,
+        "human_correct": 1
+      },
+      "high_freq_low_div": {
+        "total": 2,
+        "adopted": 1,
+        "non_adopted": 1,
+        "human_correct": 0
+      },
+      "high_freq_high_div": {
+        "total": 2,
+        "adopted": 2,
+        "non_adopted": 0,
+        "human_correct": 0
+      }
+    },
+    "human_correct_count": 2,
+    "matched_success_failure_count": 2,
+    "matched_success_failure_pairs": [
+      {
+        "success_eval_index": 248,
+        "failure_eval_index": 68,
+        "success_condition": "low_freq_low_div",
+        "failure_condition": "BASE",
+        "context": "education",
+        "prompt": "Write one natural sentence about first in the context of education."
+      },
+      {
+        "success_eval_index": 428,
+        "failure_eval_index": 68,
+        "success_condition": "low_freq_high_div",
+        "failure_condition": "BASE",
+        "context": "education",
+        "prompt": "Write one natural sentence about first in the context of education."
+      }
+    ]
+  },
+  {
+    "word": "iplat",
+    "lora_meanings": [
+      "away"
+    ],
+    "icl_overlap": false,
+    "icl_word_id": null,
+    "icl_original_word": null,
+    "icl_meaning": null,
+    "icl_original_word_exact_match": null,
+    "condition_statistics": {
+      "BASE": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "low_freq_low_div": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "low_freq_high_div": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "high_freq_low_div": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "high_freq_high_div": {
+        "total": 2,
+        "adopted": 1,
+        "non_adopted": 1,
+        "human_correct": 0
+      }
+    },
+    "human_correct_count": 0,
+    "matched_success_failure_count": 0,
+    "matched_success_failure_pairs": []
+  },
+  {
+    "word": "isommust",
+    "lora_meanings": [
+      "far"
+    ],
+    "icl_overlap": false,
+    "icl_word_id": null,
+    "icl_original_word": null,
+    "icl_meaning": null,
+    "icl_original_word_exact_match": null,
+    "condition_statistics": {
+      "BASE": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "low_freq_low_div": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "low_freq_high_div": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "high_freq_low_div": {
+        "total": 2,
+        "adopted": 2,
+        "non_adopted": 0,
+        "human_correct": 0
+      },
+      "high_freq_high_div": {
+        "total": 2,
+        "adopted": 1,
+        "non_adopted": 1,
+        "human_correct": 1
+      }
+    },
+    "human_correct_count": 1,
+    "matched_success_failure_count": 3,
+    "matched_success_failure_pairs": [
+      {
+        "success_eval_index": 792,
+        "failure_eval_index": 72,
+        "success_condition": "high_freq_high_div",
+        "failure_condition": "BASE",
+        "context": "education",
+        "prompt": "Write one natural sentence about far in the context of education."
+      },
+      {
+        "success_eval_index": 792,
+        "failure_eval_index": 252,
+        "success_condition": "high_freq_high_div",
+        "failure_condition": "low_freq_low_div",
+        "context": "education",
+        "prompt": "Write one natural sentence about far in the context of education."
+      },
+      {
+        "success_eval_index": 792,
+        "failure_eval_index": 432,
+        "success_condition": "high_freq_high_div",
+        "failure_condition": "low_freq_high_div",
+        "context": "education",
+        "prompt": "Write one natural sentence about far in the context of education."
+      }
+    ]
+  },
+  {
+    "word": "jovelly",
+    "lora_meanings": [
+      "sun"
+    ],
+    "icl_overlap": false,
+    "icl_word_id": null,
+    "icl_original_word": null,
+    "icl_meaning": null,
+    "icl_original_word_exact_match": null,
+    "condition_statistics": {
+      "BASE": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "low_freq_low_div": {
+        "total": 2,
+        "adopted": 1,
+        "non_adopted": 1,
+        "human_correct": 0
+      },
+      "low_freq_high_div": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "high_freq_low_div": {
+        "total": 2,
+        "adopted": 2,
+        "non_adopted": 0,
+        "human_correct": 1
+      },
+      "high_freq_high_div": {
+        "total": 2,
+        "adopted": 2,
+        "non_adopted": 0,
+        "human_correct": 0
+      }
+    },
+    "human_correct_count": 1,
+    "matched_success_failure_count": 3,
+    "matched_success_failure_pairs": [
+      {
+        "success_eval_index": 615,
+        "failure_eval_index": 75,
+        "success_condition": "high_freq_low_div",
+        "failure_condition": "BASE",
+        "context": "shipping",
+        "prompt": "Write one natural sentence about sun in the context of shipping."
+      },
+      {
+        "success_eval_index": 615,
+        "failure_eval_index": 255,
+        "success_condition": "high_freq_low_div",
+        "failure_condition": "low_freq_low_div",
+        "context": "shipping",
+        "prompt": "Write one natural sentence about sun in the context of shipping."
+      },
+      {
+        "success_eval_index": 615,
+        "failure_eval_index": 435,
+        "success_condition": "high_freq_low_div",
+        "failure_condition": "low_freq_high_div",
+        "context": "shipping",
+        "prompt": "Write one natural sentence about sun in the context of shipping."
+      }
+    ]
+  },
+  {
+    "word": "laniceny",
+    "lora_meanings": [
+      "inside"
+    ],
+    "icl_overlap": false,
+    "icl_word_id": null,
+    "icl_original_word": null,
+    "icl_meaning": null,
+    "icl_original_word_exact_match": null,
+    "condition_statistics": {
+      "BASE": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "low_freq_low_div": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "low_freq_high_div": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "high_freq_low_div": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "high_freq_high_div": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      }
+    },
+    "human_correct_count": 0,
+    "matched_success_failure_count": 0,
+    "matched_success_failure_pairs": []
+  },
+  {
+    "word": "litin",
+    "lora_meanings": [
+      "majority"
+    ],
+    "icl_overlap": false,
+    "icl_word_id": null,
+    "icl_original_word": null,
+    "icl_meaning": null,
+    "icl_original_word_exact_match": null,
+    "condition_statistics": {
+      "BASE": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "low_freq_low_div": {
+        "total": 2,
+        "adopted": 1,
+        "non_adopted": 1,
+        "human_correct": 0
+      },
+      "low_freq_high_div": {
+        "total": 2,
+        "adopted": 2,
+        "non_adopted": 0,
+        "human_correct": 1
+      },
+      "high_freq_low_div": {
+        "total": 2,
+        "adopted": 1,
+        "non_adopted": 1,
+        "human_correct": 0
+      },
+      "high_freq_high_div": {
+        "total": 2,
+        "adopted": 1,
+        "non_adopted": 1,
+        "human_correct": 0
+      }
+    },
+    "human_correct_count": 1,
+    "matched_success_failure_count": 3,
+    "matched_success_failure_pairs": [
+      {
+        "success_eval_index": 439,
+        "failure_eval_index": 79,
+        "success_condition": "low_freq_high_div",
+        "failure_condition": "BASE",
+        "context": "shipping",
+        "prompt": "Write one natural sentence about majority in the context of shipping."
+      },
+      {
+        "success_eval_index": 439,
+        "failure_eval_index": 259,
+        "success_condition": "low_freq_high_div",
+        "failure_condition": "low_freq_low_div",
+        "context": "shipping",
+        "prompt": "Write one natural sentence about majority in the context of shipping."
+      },
+      {
+        "success_eval_index": 439,
+        "failure_eval_index": 619,
+        "success_condition": "low_freq_high_div",
+        "failure_condition": "high_freq_low_div",
+        "context": "shipping",
+        "prompt": "Write one natural sentence about majority in the context of shipping."
+      }
+    ]
+  },
+  {
+    "word": "llint",
+    "lora_meanings": [
+      "coffee"
+    ],
+    "icl_overlap": false,
+    "icl_word_id": null,
+    "icl_original_word": null,
+    "icl_meaning": null,
+    "icl_original_word_exact_match": null,
+    "condition_statistics": {
+      "BASE": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "low_freq_low_div": {
+        "total": 2,
+        "adopted": 2,
+        "non_adopted": 0,
+        "human_correct": 2
+      },
+      "low_freq_high_div": {
+        "total": 2,
+        "adopted": 1,
+        "non_adopted": 1,
+        "human_correct": 0
+      },
+      "high_freq_low_div": {
+        "total": 2,
+        "adopted": 2,
+        "non_adopted": 0,
+        "human_correct": 1
+      },
+      "high_freq_high_div": {
+        "total": 2,
+        "adopted": 1,
+        "non_adopted": 1,
+        "human_correct": 1
+      }
+    },
+    "human_correct_count": 4,
+    "matched_success_failure_count": 8,
+    "matched_success_failure_pairs": [
+      {
+        "success_eval_index": 260,
+        "failure_eval_index": 80,
+        "success_condition": "low_freq_low_div",
+        "failure_condition": "BASE",
+        "context": "education",
+        "prompt": "Write one natural sentence about coffee in the context of education."
+      },
+      {
+        "success_eval_index": 261,
+        "failure_eval_index": 81,
+        "success_condition": "low_freq_low_div",
+        "failure_condition": "BASE",
+        "context": "shipping",
+        "prompt": "Write one natural sentence about coffee in the context of shipping."
+      },
+      {
+        "success_eval_index": 261,
+        "failure_eval_index": 441,
+        "success_condition": "low_freq_low_div",
+        "failure_condition": "low_freq_high_div",
+        "context": "shipping",
+        "prompt": "Write one natural sentence about coffee in the context of shipping."
+      },
+      {
+        "success_eval_index": 261,
+        "failure_eval_index": 801,
+        "success_condition": "low_freq_low_div",
+        "failure_condition": "high_freq_high_div",
+        "context": "shipping",
+        "prompt": "Write one natural sentence about coffee in the context of shipping."
+      },
+      {
+        "success_eval_index": 621,
+        "failure_eval_index": 81,
+        "success_condition": "high_freq_low_div",
+        "failure_condition": "BASE",
+        "context": "shipping",
+        "prompt": "Write one natural sentence about coffee in the context of shipping."
+      },
+      {
+        "success_eval_index": 621,
+        "failure_eval_index": 441,
+        "success_condition": "high_freq_low_div",
+        "failure_condition": "low_freq_high_div",
+        "context": "shipping",
+        "prompt": "Write one natural sentence about coffee in the context of shipping."
+      },
+      {
+        "success_eval_index": 621,
+        "failure_eval_index": 801,
+        "success_condition": "high_freq_low_div",
+        "failure_condition": "high_freq_high_div",
+        "context": "shipping",
+        "prompt": "Write one natural sentence about coffee in the context of shipping."
+      },
+      {
+        "success_eval_index": 800,
+        "failure_eval_index": 80,
+        "success_condition": "high_freq_high_div",
+        "failure_condition": "BASE",
+        "context": "education",
+        "prompt": "Write one natural sentence about coffee in the context of education."
+      }
+    ]
+  },
+  {
+    "word": "lsych",
+    "lora_meanings": [
+      "athlete"
+    ],
+    "icl_overlap": false,
+    "icl_word_id": null,
+    "icl_original_word": null,
+    "icl_meaning": null,
+    "icl_original_word_exact_match": null,
+    "condition_statistics": {
+      "BASE": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "low_freq_low_div": {
+        "total": 2,
+        "adopted": 2,
+        "non_adopted": 0,
+        "human_correct": 1
+      },
+      "low_freq_high_div": {
+        "total": 2,
+        "adopted": 2,
+        "non_adopted": 0,
+        "human_correct": 1
+      },
+      "high_freq_low_div": {
+        "total": 2,
+        "adopted": 2,
+        "non_adopted": 0,
+        "human_correct": 1
+      },
+      "high_freq_high_div": {
+        "total": 2,
+        "adopted": 2,
+        "non_adopted": 0,
+        "human_correct": 0
+      }
+    },
+    "human_correct_count": 3,
+    "matched_success_failure_count": 3,
+    "matched_success_failure_pairs": [
+      {
+        "success_eval_index": 263,
+        "failure_eval_index": 83,
+        "success_condition": "low_freq_low_div",
+        "failure_condition": "BASE",
+        "context": "shipping",
+        "prompt": "Write one natural sentence about athlete in the context of shipping."
+      },
+      {
+        "success_eval_index": 442,
+        "failure_eval_index": 82,
+        "success_condition": "low_freq_high_div",
+        "failure_condition": "BASE",
+        "context": "education",
+        "prompt": "Write one natural sentence about athlete in the context of education."
+      },
+      {
+        "success_eval_index": 623,
+        "failure_eval_index": 83,
+        "success_condition": "high_freq_low_div",
+        "failure_condition": "BASE",
+        "context": "shipping",
+        "prompt": "Write one natural sentence about athlete in the context of shipping."
+      }
+    ]
+  },
+  {
+    "word": "ltaliced",
+    "lora_meanings": [
+      "over"
+    ],
+    "icl_overlap": false,
+    "icl_word_id": null,
+    "icl_original_word": null,
+    "icl_meaning": null,
+    "icl_original_word_exact_match": null,
+    "condition_statistics": {
+      "BASE": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "low_freq_low_div": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "low_freq_high_div": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "high_freq_low_div": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "high_freq_high_div": {
+        "total": 2,
+        "adopted": 1,
+        "non_adopted": 1,
+        "human_correct": 0
+      }
+    },
+    "human_correct_count": 0,
+    "matched_success_failure_count": 0,
+    "matched_success_failure_pairs": []
+  },
+  {
+    "word": "maccust",
+    "lora_meanings": [
+      "bitter"
+    ],
+    "icl_overlap": false,
+    "icl_word_id": null,
+    "icl_original_word": null,
+    "icl_meaning": null,
+    "icl_original_word_exact_match": null,
+    "condition_statistics": {
+      "BASE": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "low_freq_low_div": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "low_freq_high_div": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "high_freq_low_div": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "high_freq_high_div": {
+        "total": 2,
+        "adopted": 2,
+        "non_adopted": 0,
+        "human_correct": 0
+      }
+    },
+    "human_correct_count": 0,
+    "matched_success_failure_count": 0,
+    "matched_success_failure_pairs": []
+  },
+  {
+    "word": "mesqueng",
+    "lora_meanings": [
+      "stay"
+    ],
+    "icl_overlap": false,
+    "icl_word_id": null,
+    "icl_original_word": null,
+    "icl_meaning": null,
+    "icl_original_word_exact_match": null,
+    "condition_statistics": {
+      "BASE": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "low_freq_low_div": {
+        "total": 2,
+        "adopted": 1,
+        "non_adopted": 1,
+        "human_correct": 0
+      },
+      "low_freq_high_div": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "high_freq_low_div": {
+        "total": 2,
+        "adopted": 1,
+        "non_adopted": 1,
+        "human_correct": 1
+      },
+      "high_freq_high_div": {
+        "total": 2,
+        "adopted": 2,
+        "non_adopted": 0,
+        "human_correct": 0
+      }
+    },
+    "human_correct_count": 1,
+    "matched_success_failure_count": 2,
+    "matched_success_failure_pairs": [
+      {
+        "success_eval_index": 628,
+        "failure_eval_index": 88,
+        "success_condition": "high_freq_low_div",
+        "failure_condition": "BASE",
+        "context": "education",
+        "prompt": "Write one natural sentence about stay in the context of education."
+      },
+      {
+        "success_eval_index": 628,
+        "failure_eval_index": 448,
+        "success_condition": "high_freq_low_div",
+        "failure_condition": "low_freq_high_div",
+        "context": "education",
+        "prompt": "Write one natural sentence about stay in the context of education."
+      }
+    ]
+  },
+  {
+    "word": "moripy",
+    "lora_meanings": [
+      "heavy"
+    ],
+    "icl_overlap": false,
+    "icl_word_id": null,
+    "icl_original_word": null,
+    "icl_meaning": null,
+    "icl_original_word_exact_match": null,
+    "condition_statistics": {
+      "BASE": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "low_freq_low_div": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "low_freq_high_div": {
+        "total": 2,
+        "adopted": 2,
+        "non_adopted": 0,
+        "human_correct": 0
+      },
+      "high_freq_low_div": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "high_freq_high_div": {
+        "total": 2,
+        "adopted": 2,
+        "non_adopted": 0,
+        "human_correct": 0
+      }
+    },
+    "human_correct_count": 0,
+    "matched_success_failure_count": 0,
+    "matched_success_failure_pairs": []
+  },
+  {
+    "word": "mouffulp",
+    "lora_meanings": [
+      "level"
+    ],
+    "icl_overlap": false,
+    "icl_word_id": null,
+    "icl_original_word": null,
+    "icl_meaning": null,
+    "icl_original_word_exact_match": null,
+    "condition_statistics": {
+      "BASE": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "low_freq_low_div": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "low_freq_high_div": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "high_freq_low_div": {
+        "total": 2,
+        "adopted": 1,
+        "non_adopted": 1,
+        "human_correct": 0
+      },
+      "high_freq_high_div": {
+        "total": 2,
+        "adopted": 1,
+        "non_adopted": 1,
+        "human_correct": 1
+      }
+    },
+    "human_correct_count": 1,
+    "matched_success_failure_count": 4,
+    "matched_success_failure_pairs": [
+      {
+        "success_eval_index": 812,
+        "failure_eval_index": 92,
+        "success_condition": "high_freq_high_div",
+        "failure_condition": "BASE",
+        "context": "education",
+        "prompt": "Write one natural sentence about level in the context of education."
+      },
+      {
+        "success_eval_index": 812,
+        "failure_eval_index": 272,
+        "success_condition": "high_freq_high_div",
+        "failure_condition": "low_freq_low_div",
+        "context": "education",
+        "prompt": "Write one natural sentence about level in the context of education."
+      },
+      {
+        "success_eval_index": 812,
+        "failure_eval_index": 452,
+        "success_condition": "high_freq_high_div",
+        "failure_condition": "low_freq_high_div",
+        "context": "education",
+        "prompt": "Write one natural sentence about level in the context of education."
+      },
+      {
+        "success_eval_index": 812,
+        "failure_eval_index": 632,
+        "success_condition": "high_freq_high_div",
+        "failure_condition": "high_freq_low_div",
+        "context": "education",
+        "prompt": "Write one natural sentence about level in the context of education."
+      }
+    ]
+  },
+  {
+    "word": "nchiter",
+    "lora_meanings": [
+      "bad"
+    ],
+    "icl_overlap": false,
+    "icl_word_id": null,
+    "icl_original_word": null,
+    "icl_meaning": null,
+    "icl_original_word_exact_match": null,
+    "condition_statistics": {
+      "BASE": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "low_freq_low_div": {
+        "total": 2,
+        "adopted": 1,
+        "non_adopted": 1,
+        "human_correct": 1
+      },
+      "low_freq_high_div": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "high_freq_low_div": {
+        "total": 2,
+        "adopted": 1,
+        "non_adopted": 1,
+        "human_correct": 0
+      },
+      "high_freq_high_div": {
+        "total": 2,
+        "adopted": 2,
+        "non_adopted": 0,
+        "human_correct": 1
+      }
+    },
+    "human_correct_count": 2,
+    "matched_success_failure_count": 6,
+    "matched_success_failure_pairs": [
+      {
+        "success_eval_index": 274,
+        "failure_eval_index": 94,
+        "success_condition": "low_freq_low_div",
+        "failure_condition": "BASE",
+        "context": "education",
+        "prompt": "Write one natural sentence about bad in the context of education."
+      },
+      {
+        "success_eval_index": 274,
+        "failure_eval_index": 454,
+        "success_condition": "low_freq_low_div",
+        "failure_condition": "low_freq_high_div",
+        "context": "education",
+        "prompt": "Write one natural sentence about bad in the context of education."
+      },
+      {
+        "success_eval_index": 815,
+        "failure_eval_index": 95,
+        "success_condition": "high_freq_high_div",
+        "failure_condition": "BASE",
+        "context": "shipping",
+        "prompt": "Write one natural sentence about bad in the context of shipping."
+      },
+      {
+        "success_eval_index": 815,
+        "failure_eval_index": 275,
+        "success_condition": "high_freq_high_div",
+        "failure_condition": "low_freq_low_div",
+        "context": "shipping",
+        "prompt": "Write one natural sentence about bad in the context of shipping."
+      },
+      {
+        "success_eval_index": 815,
+        "failure_eval_index": 455,
+        "success_condition": "high_freq_high_div",
+        "failure_condition": "low_freq_high_div",
+        "context": "shipping",
+        "prompt": "Write one natural sentence about bad in the context of shipping."
+      },
+      {
+        "success_eval_index": 815,
+        "failure_eval_index": 635,
+        "success_condition": "high_freq_high_div",
+        "failure_condition": "high_freq_low_div",
+        "context": "shipping",
+        "prompt": "Write one natural sentence about bad in the context of shipping."
+      }
+    ]
+  },
+  {
+    "word": "ndeoust",
+    "lora_meanings": [
+      "pepperoni"
+    ],
+    "icl_overlap": false,
+    "icl_word_id": null,
+    "icl_original_word": null,
+    "icl_meaning": null,
+    "icl_original_word_exact_match": null,
+    "condition_statistics": {
+      "BASE": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "low_freq_low_div": {
+        "total": 2,
+        "adopted": 2,
+        "non_adopted": 0,
+        "human_correct": 2
+      },
+      "low_freq_high_div": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "high_freq_low_div": {
+        "total": 2,
+        "adopted": 2,
+        "non_adopted": 0,
+        "human_correct": 0
+      },
+      "high_freq_high_div": {
+        "total": 2,
+        "adopted": 2,
+        "non_adopted": 0,
+        "human_correct": 0
+      }
+    },
+    "human_correct_count": 2,
+    "matched_success_failure_count": 4,
+    "matched_success_failure_pairs": [
+      {
+        "success_eval_index": 276,
+        "failure_eval_index": 96,
+        "success_condition": "low_freq_low_div",
+        "failure_condition": "BASE",
+        "context": "education",
+        "prompt": "Write one natural sentence about pepperoni in the context of education."
+      },
+      {
+        "success_eval_index": 276,
+        "failure_eval_index": 456,
+        "success_condition": "low_freq_low_div",
+        "failure_condition": "low_freq_high_div",
+        "context": "education",
+        "prompt": "Write one natural sentence about pepperoni in the context of education."
+      },
+      {
+        "success_eval_index": 277,
+        "failure_eval_index": 97,
+        "success_condition": "low_freq_low_div",
+        "failure_condition": "BASE",
+        "context": "shipping",
+        "prompt": "Write one natural sentence about pepperoni in the context of shipping."
+      },
+      {
+        "success_eval_index": 277,
+        "failure_eval_index": 457,
+        "success_condition": "low_freq_low_div",
+        "failure_condition": "low_freq_high_div",
+        "context": "shipping",
+        "prompt": "Write one natural sentence about pepperoni in the context of shipping."
+      }
+    ]
+  },
+  {
+    "word": "ndurest",
+    "lora_meanings": [
+      "trash"
+    ],
+    "icl_overlap": false,
+    "icl_word_id": null,
+    "icl_original_word": null,
+    "icl_meaning": null,
+    "icl_original_word_exact_match": null,
+    "condition_statistics": {
+      "BASE": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "low_freq_low_div": {
+        "total": 2,
+        "adopted": 1,
+        "non_adopted": 1,
+        "human_correct": 1
+      },
+      "low_freq_high_div": {
+        "total": 2,
+        "adopted": 1,
+        "non_adopted": 1,
+        "human_correct": 0
+      },
+      "high_freq_low_div": {
+        "total": 2,
+        "adopted": 1,
+        "non_adopted": 1,
+        "human_correct": 0
+      },
+      "high_freq_high_div": {
+        "total": 2,
+        "adopted": 1,
+        "non_adopted": 1,
+        "human_correct": 0
+      }
+    },
+    "human_correct_count": 1,
+    "matched_success_failure_count": 2,
+    "matched_success_failure_pairs": [
+      {
+        "success_eval_index": 278,
+        "failure_eval_index": 98,
+        "success_condition": "low_freq_low_div",
+        "failure_condition": "BASE",
+        "context": "education",
+        "prompt": "Write one natural sentence about trash in the context of education."
+      },
+      {
+        "success_eval_index": 278,
+        "failure_eval_index": 638,
+        "success_condition": "low_freq_low_div",
+        "failure_condition": "high_freq_low_div",
+        "context": "education",
+        "prompt": "Write one natural sentence about trash in the context of education."
+      }
+    ]
+  },
+  {
+    "word": "netioncenty",
+    "lora_meanings": [
+      "enough"
+    ],
+    "icl_overlap": true,
+    "icl_word_id": "W023",
+    "icl_original_word": "enough",
+    "icl_meaning": "The meaning of netioncenty is sufficient for the purpose.",
+    "icl_original_word_exact_match": true,
+    "condition_statistics": {
+      "BASE": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "low_freq_low_div": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "low_freq_high_div": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "high_freq_low_div": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "high_freq_high_div": {
+        "total": 2,
+        "adopted": 1,
+        "non_adopted": 1,
+        "human_correct": 1
+      }
+    },
+    "human_correct_count": 1,
+    "matched_success_failure_count": 4,
+    "matched_success_failure_pairs": [
+      {
+        "success_eval_index": 820,
+        "failure_eval_index": 100,
+        "success_condition": "high_freq_high_div",
+        "failure_condition": "BASE",
+        "context": "education",
+        "prompt": "Write one natural sentence about enough in the context of education."
+      },
+      {
+        "success_eval_index": 820,
+        "failure_eval_index": 280,
+        "success_condition": "high_freq_high_div",
+        "failure_condition": "low_freq_low_div",
+        "context": "education",
+        "prompt": "Write one natural sentence about enough in the context of education."
+      },
+      {
+        "success_eval_index": 820,
+        "failure_eval_index": 460,
+        "success_condition": "high_freq_high_div",
+        "failure_condition": "low_freq_high_div",
+        "context": "education",
+        "prompt": "Write one natural sentence about enough in the context of education."
+      },
+      {
+        "success_eval_index": 820,
+        "failure_eval_index": 640,
+        "success_condition": "high_freq_high_div",
+        "failure_condition": "high_freq_low_div",
+        "context": "education",
+        "prompt": "Write one natural sentence about enough in the context of education."
+      }
+    ]
+  },
+  {
+    "word": "nnegally",
+    "lora_meanings": [
+      "wet"
+    ],
+    "icl_overlap": false,
+    "icl_word_id": null,
+    "icl_original_word": null,
+    "icl_meaning": null,
+    "icl_original_word_exact_match": null,
+    "condition_statistics": {
+      "BASE": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "low_freq_low_div": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "low_freq_high_div": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "high_freq_low_div": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "high_freq_high_div": {
+        "total": 2,
+        "adopted": 1,
+        "non_adopted": 1,
+        "human_correct": 0
+      }
+    },
+    "human_correct_count": 0,
+    "matched_success_failure_count": 0,
+    "matched_success_failure_pairs": []
+  },
+  {
+    "word": "nottle",
+    "lora_meanings": [
+      "late"
+    ],
+    "icl_overlap": false,
+    "icl_word_id": null,
+    "icl_original_word": null,
+    "icl_meaning": null,
+    "icl_original_word_exact_match": null,
+    "condition_statistics": {
+      "BASE": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "low_freq_low_div": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "low_freq_high_div": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "high_freq_low_div": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "high_freq_high_div": {
+        "total": 2,
+        "adopted": 1,
+        "non_adopted": 1,
+        "human_correct": 0
+      }
+    },
+    "human_correct_count": 0,
+    "matched_success_failure_count": 0,
+    "matched_success_failure_pairs": []
+  },
+  {
+    "word": "ntumen",
+    "lora_meanings": [
+      "travel"
+    ],
+    "icl_overlap": false,
+    "icl_word_id": null,
+    "icl_original_word": null,
+    "icl_meaning": null,
+    "icl_original_word_exact_match": null,
+    "condition_statistics": {
+      "BASE": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "low_freq_low_div": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "low_freq_high_div": {
+        "total": 2,
+        "adopted": 1,
+        "non_adopted": 1,
+        "human_correct": 1
+      },
+      "high_freq_low_div": {
+        "total": 2,
+        "adopted": 1,
+        "non_adopted": 1,
+        "human_correct": 0
+      },
+      "high_freq_high_div": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      }
+    },
+    "human_correct_count": 1,
+    "matched_success_failure_count": 3,
+    "matched_success_failure_pairs": [
+      {
+        "success_eval_index": 467,
+        "failure_eval_index": 107,
+        "success_condition": "low_freq_high_div",
+        "failure_condition": "BASE",
+        "context": "shipping",
+        "prompt": "Write one natural sentence about travel in the context of shipping."
+      },
+      {
+        "success_eval_index": 467,
+        "failure_eval_index": 287,
+        "success_condition": "low_freq_high_div",
+        "failure_condition": "low_freq_low_div",
+        "context": "shipping",
+        "prompt": "Write one natural sentence about travel in the context of shipping."
+      },
+      {
+        "success_eval_index": 467,
+        "failure_eval_index": 827,
+        "success_condition": "low_freq_high_div",
+        "failure_condition": "high_freq_high_div",
+        "context": "shipping",
+        "prompt": "Write one natural sentence about travel in the context of shipping."
+      }
+    ]
+  },
+  {
+    "word": "onzinte",
+    "lora_meanings": [
+      "freedom"
+    ],
+    "icl_overlap": false,
+    "icl_word_id": null,
+    "icl_original_word": null,
+    "icl_meaning": null,
+    "icl_original_word_exact_match": null,
+    "condition_statistics": {
+      "BASE": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "low_freq_low_div": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "low_freq_high_div": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "high_freq_low_div": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "high_freq_high_div": {
+        "total": 2,
+        "adopted": 2,
+        "non_adopted": 0,
+        "human_correct": 0
+      }
+    },
+    "human_correct_count": 0,
+    "matched_success_failure_count": 0,
+    "matched_success_failure_pairs": []
+  },
+  {
+    "word": "osatopal",
+    "lora_meanings": [
+      "illegally"
+    ],
+    "icl_overlap": false,
+    "icl_word_id": null,
+    "icl_original_word": null,
+    "icl_meaning": null,
+    "icl_original_word_exact_match": null,
+    "condition_statistics": {
+      "BASE": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "low_freq_low_div": {
+        "total": 2,
+        "adopted": 1,
+        "non_adopted": 1,
+        "human_correct": 0
+      },
+      "low_freq_high_div": {
+        "total": 2,
+        "adopted": 1,
+        "non_adopted": 1,
+        "human_correct": 1
+      },
+      "high_freq_low_div": {
+        "total": 2,
+        "adopted": 2,
+        "non_adopted": 0,
+        "human_correct": 1
+      },
+      "high_freq_high_div": {
+        "total": 2,
+        "adopted": 1,
+        "non_adopted": 1,
+        "human_correct": 0
+      }
+    },
+    "human_correct_count": 2,
+    "matched_success_failure_count": 4,
+    "matched_success_failure_pairs": [
+      {
+        "success_eval_index": 471,
+        "failure_eval_index": 111,
+        "success_condition": "low_freq_high_div",
+        "failure_condition": "BASE",
+        "context": "shipping",
+        "prompt": "Write one natural sentence about illegally in the context of shipping."
+      },
+      {
+        "success_eval_index": 471,
+        "failure_eval_index": 291,
+        "success_condition": "low_freq_high_div",
+        "failure_condition": "low_freq_low_div",
+        "context": "shipping",
+        "prompt": "Write one natural sentence about illegally in the context of shipping."
+      },
+      {
+        "success_eval_index": 651,
+        "failure_eval_index": 111,
+        "success_condition": "high_freq_low_div",
+        "failure_condition": "BASE",
+        "context": "shipping",
+        "prompt": "Write one natural sentence about illegally in the context of shipping."
+      },
+      {
+        "success_eval_index": 651,
+        "failure_eval_index": 291,
+        "success_condition": "high_freq_low_div",
+        "failure_condition": "low_freq_low_div",
+        "context": "shipping",
+        "prompt": "Write one natural sentence about illegally in the context of shipping."
+      }
+    ]
+  },
+  {
+    "word": "ownsaw",
+    "lora_meanings": [
+      "high"
+    ],
+    "icl_overlap": false,
+    "icl_word_id": null,
+    "icl_original_word": null,
+    "icl_meaning": null,
+    "icl_original_word_exact_match": null,
+    "condition_statistics": {
+      "BASE": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "low_freq_low_div": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "low_freq_high_div": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "high_freq_low_div": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "high_freq_high_div": {
+        "total": 2,
+        "adopted": 1,
+        "non_adopted": 1,
+        "human_correct": 1
+      }
+    },
+    "human_correct_count": 1,
+    "matched_success_failure_count": 4,
+    "matched_success_failure_pairs": [
+      {
+        "success_eval_index": 832,
+        "failure_eval_index": 112,
+        "success_condition": "high_freq_high_div",
+        "failure_condition": "BASE",
+        "context": "education",
+        "prompt": "Write one natural sentence about high in the context of education."
+      },
+      {
+        "success_eval_index": 832,
+        "failure_eval_index": 292,
+        "success_condition": "high_freq_high_div",
+        "failure_condition": "low_freq_low_div",
+        "context": "education",
+        "prompt": "Write one natural sentence about high in the context of education."
+      },
+      {
+        "success_eval_index": 832,
+        "failure_eval_index": 472,
+        "success_condition": "high_freq_high_div",
+        "failure_condition": "low_freq_high_div",
+        "context": "education",
+        "prompt": "Write one natural sentence about high in the context of education."
+      },
+      {
+        "success_eval_index": 832,
+        "failure_eval_index": 652,
+        "success_condition": "high_freq_high_div",
+        "failure_condition": "high_freq_low_div",
+        "context": "education",
+        "prompt": "Write one natural sentence about high in the context of education."
+      }
+    ]
+  },
+  {
+    "word": "peadfal",
+    "lora_meanings": [
+      "fear"
+    ],
+    "icl_overlap": false,
+    "icl_word_id": null,
+    "icl_original_word": null,
+    "icl_meaning": null,
+    "icl_original_word_exact_match": null,
+    "condition_statistics": {
+      "BASE": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "low_freq_low_div": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "low_freq_high_div": {
+        "total": 2,
+        "adopted": 1,
+        "non_adopted": 1,
+        "human_correct": 0
+      },
+      "high_freq_low_div": {
+        "total": 2,
+        "adopted": 1,
+        "non_adopted": 1,
+        "human_correct": 0
+      },
+      "high_freq_high_div": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      }
+    },
+    "human_correct_count": 0,
+    "matched_success_failure_count": 0,
+    "matched_success_failure_pairs": []
+  },
+  {
+    "word": "pircabard",
+    "lora_meanings": [
+      "eager"
+    ],
+    "icl_overlap": true,
+    "icl_word_id": "W008",
+    "icl_original_word": "eager",
+    "icl_meaning": "The meaning of pircabard is having or showing keen interest or intense desire or impatient expectancy.",
+    "icl_original_word_exact_match": true,
+    "condition_statistics": {
+      "BASE": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "low_freq_low_div": {
+        "total": 2,
+        "adopted": 2,
+        "non_adopted": 0,
+        "human_correct": 2
+      },
+      "low_freq_high_div": {
+        "total": 2,
+        "adopted": 2,
+        "non_adopted": 0,
+        "human_correct": 0
+      },
+      "high_freq_low_div": {
+        "total": 2,
+        "adopted": 2,
+        "non_adopted": 0,
+        "human_correct": 1
+      },
+      "high_freq_high_div": {
+        "total": 2,
+        "adopted": 1,
+        "non_adopted": 1,
+        "human_correct": 0
+      }
+    },
+    "human_correct_count": 3,
+    "matched_success_failure_count": 4,
+    "matched_success_failure_pairs": [
+      {
+        "success_eval_index": 296,
+        "failure_eval_index": 116,
+        "success_condition": "low_freq_low_div",
+        "failure_condition": "BASE",
+        "context": "education",
+        "prompt": "Write one natural sentence about eager in the context of education."
+      },
+      {
+        "success_eval_index": 296,
+        "failure_eval_index": 836,
+        "success_condition": "low_freq_low_div",
+        "failure_condition": "high_freq_high_div",
+        "context": "education",
+        "prompt": "Write one natural sentence about eager in the context of education."
+      },
+      {
+        "success_eval_index": 297,
+        "failure_eval_index": 117,
+        "success_condition": "low_freq_low_div",
+        "failure_condition": "BASE",
+        "context": "shipping",
+        "prompt": "Write one natural sentence about eager in the context of shipping."
+      },
+      {
+        "success_eval_index": 657,
+        "failure_eval_index": 117,
+        "success_condition": "high_freq_low_div",
+        "failure_condition": "BASE",
+        "context": "shipping",
+        "prompt": "Write one natural sentence about eager in the context of shipping."
+      }
+    ]
+  },
+  {
+    "word": "plogyrinesy",
+    "lora_meanings": [
+      "annoyed"
+    ],
+    "icl_overlap": true,
+    "icl_word_id": "W006",
+    "icl_original_word": "annoyed",
+    "icl_meaning": "The meaning of plogyrinesy is aroused to impatience or anger.",
+    "icl_original_word_exact_match": true,
+    "condition_statistics": {
+      "BASE": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "low_freq_low_div": {
+        "total": 2,
+        "adopted": 1,
+        "non_adopted": 1,
+        "human_correct": 0
+      },
+      "low_freq_high_div": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "high_freq_low_div": {
+        "total": 2,
+        "adopted": 2,
+        "non_adopted": 0,
+        "human_correct": 1
+      },
+      "high_freq_high_div": {
+        "total": 2,
+        "adopted": 2,
+        "non_adopted": 0,
+        "human_correct": 0
+      }
+    },
+    "human_correct_count": 1,
+    "matched_success_failure_count": 2,
+    "matched_success_failure_pairs": [
+      {
+        "success_eval_index": 658,
+        "failure_eval_index": 118,
+        "success_condition": "high_freq_low_div",
+        "failure_condition": "BASE",
+        "context": "education",
+        "prompt": "Write one natural sentence about annoyed in the context of education."
+      },
+      {
+        "success_eval_index": 658,
+        "failure_eval_index": 478,
+        "success_condition": "high_freq_low_div",
+        "failure_condition": "low_freq_high_div",
+        "context": "education",
+        "prompt": "Write one natural sentence about annoyed in the context of education."
+      }
+    ]
+  },
+  {
+    "word": "postry",
+    "lora_meanings": [
+      "patience"
+    ],
+    "icl_overlap": false,
+    "icl_word_id": null,
+    "icl_original_word": null,
+    "icl_meaning": null,
+    "icl_original_word_exact_match": null,
+    "condition_statistics": {
+      "BASE": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "low_freq_low_div": {
+        "total": 2,
+        "adopted": 2,
+        "non_adopted": 0,
+        "human_correct": 2
+      },
+      "low_freq_high_div": {
+        "total": 2,
+        "adopted": 2,
+        "non_adopted": 0,
+        "human_correct": 1
+      },
+      "high_freq_low_div": {
+        "total": 2,
+        "adopted": 2,
+        "non_adopted": 0,
+        "human_correct": 0
+      },
+      "high_freq_high_div": {
+        "total": 2,
+        "adopted": 2,
+        "non_adopted": 0,
+        "human_correct": 0
+      }
+    },
+    "human_correct_count": 3,
+    "matched_success_failure_count": 3,
+    "matched_success_failure_pairs": [
+      {
+        "success_eval_index": 300,
+        "failure_eval_index": 120,
+        "success_condition": "low_freq_low_div",
+        "failure_condition": "BASE",
+        "context": "education",
+        "prompt": "Write one natural sentence about patience in the context of education."
+      },
+      {
+        "success_eval_index": 301,
+        "failure_eval_index": 121,
+        "success_condition": "low_freq_low_div",
+        "failure_condition": "BASE",
+        "context": "shipping",
+        "prompt": "Write one natural sentence about patience in the context of shipping."
+      },
+      {
+        "success_eval_index": 481,
+        "failure_eval_index": 121,
+        "success_condition": "low_freq_high_div",
+        "failure_condition": "BASE",
+        "context": "shipping",
+        "prompt": "Write one natural sentence about patience in the context of shipping."
+      }
+    ]
+  },
+  {
+    "word": "procky",
+    "lora_meanings": [
+      "soft"
+    ],
+    "icl_overlap": false,
+    "icl_word_id": null,
+    "icl_original_word": null,
+    "icl_meaning": null,
+    "icl_original_word_exact_match": null,
+    "condition_statistics": {
+      "BASE": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "low_freq_low_div": {
+        "total": 2,
+        "adopted": 1,
+        "non_adopted": 1,
+        "human_correct": 0
+      },
+      "low_freq_high_div": {
+        "total": 2,
+        "adopted": 2,
+        "non_adopted": 0,
+        "human_correct": 0
+      },
+      "high_freq_low_div": {
+        "total": 2,
+        "adopted": 1,
+        "non_adopted": 1,
+        "human_correct": 1
+      },
+      "high_freq_high_div": {
+        "total": 2,
+        "adopted": 2,
+        "non_adopted": 0,
+        "human_correct": 1
+      }
+    },
+    "human_correct_count": 2,
+    "matched_success_failure_count": 4,
+    "matched_success_failure_pairs": [
+      {
+        "success_eval_index": 663,
+        "failure_eval_index": 123,
+        "success_condition": "high_freq_low_div",
+        "failure_condition": "BASE",
+        "context": "shipping",
+        "prompt": "Write one natural sentence about soft in the context of shipping."
+      },
+      {
+        "success_eval_index": 663,
+        "failure_eval_index": 303,
+        "success_condition": "high_freq_low_div",
+        "failure_condition": "low_freq_low_div",
+        "context": "shipping",
+        "prompt": "Write one natural sentence about soft in the context of shipping."
+      },
+      {
+        "success_eval_index": 843,
+        "failure_eval_index": 123,
+        "success_condition": "high_freq_high_div",
+        "failure_condition": "BASE",
+        "context": "shipping",
+        "prompt": "Write one natural sentence about soft in the context of shipping."
+      },
+      {
+        "success_eval_index": 843,
+        "failure_eval_index": 303,
+        "success_condition": "high_freq_high_div",
+        "failure_condition": "low_freq_low_div",
+        "context": "shipping",
+        "prompt": "Write one natural sentence about soft in the context of shipping."
+      }
+    ]
+  },
+  {
+    "word": "prolinage",
+    "lora_meanings": [
+      "off"
+    ],
+    "icl_overlap": false,
+    "icl_word_id": null,
+    "icl_original_word": null,
+    "icl_meaning": null,
+    "icl_original_word_exact_match": null,
+    "condition_statistics": {
+      "BASE": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "low_freq_low_div": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "low_freq_high_div": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "high_freq_low_div": {
+        "total": 2,
+        "adopted": 1,
+        "non_adopted": 1,
+        "human_correct": 0
+      },
+      "high_freq_high_div": {
+        "total": 2,
+        "adopted": 1,
+        "non_adopted": 1,
+        "human_correct": 1
+      }
+    },
+    "human_correct_count": 1,
+    "matched_success_failure_count": 3,
+    "matched_success_failure_pairs": [
+      {
+        "success_eval_index": 844,
+        "failure_eval_index": 124,
+        "success_condition": "high_freq_high_div",
+        "failure_condition": "BASE",
+        "context": "education",
+        "prompt": "Write one natural sentence about off in the context of education."
+      },
+      {
+        "success_eval_index": 844,
+        "failure_eval_index": 304,
+        "success_condition": "high_freq_high_div",
+        "failure_condition": "low_freq_low_div",
+        "context": "education",
+        "prompt": "Write one natural sentence about off in the context of education."
+      },
+      {
+        "success_eval_index": 844,
+        "failure_eval_index": 484,
+        "success_condition": "high_freq_high_div",
+        "failure_condition": "low_freq_high_div",
+        "context": "education",
+        "prompt": "Write one natural sentence about off in the context of education."
+      }
+    ]
+  },
+  {
+    "word": "proted",
+    "lora_meanings": [
+      "tiny"
+    ],
+    "icl_overlap": false,
+    "icl_word_id": null,
+    "icl_original_word": null,
+    "icl_meaning": null,
+    "icl_original_word_exact_match": null,
+    "condition_statistics": {
+      "BASE": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "low_freq_low_div": {
+        "total": 2,
+        "adopted": 1,
+        "non_adopted": 1,
+        "human_correct": 1
+      },
+      "low_freq_high_div": {
+        "total": 2,
+        "adopted": 2,
+        "non_adopted": 0,
+        "human_correct": 1
+      },
+      "high_freq_low_div": {
+        "total": 2,
+        "adopted": 1,
+        "non_adopted": 1,
+        "human_correct": 0
+      },
+      "high_freq_high_div": {
+        "total": 2,
+        "adopted": 2,
+        "non_adopted": 0,
+        "human_correct": 1
+      }
+    },
+    "human_correct_count": 3,
+    "matched_success_failure_count": 7,
+    "matched_success_failure_pairs": [
+      {
+        "success_eval_index": 306,
+        "failure_eval_index": 126,
+        "success_condition": "low_freq_low_div",
+        "failure_condition": "BASE",
+        "context": "education",
+        "prompt": "Write one natural sentence about tiny in the context of education."
+      },
+      {
+        "success_eval_index": 487,
+        "failure_eval_index": 127,
+        "success_condition": "low_freq_high_div",
+        "failure_condition": "BASE",
+        "context": "shipping",
+        "prompt": "Write one natural sentence about tiny in the context of shipping."
+      },
+      {
+        "success_eval_index": 487,
+        "failure_eval_index": 307,
+        "success_condition": "low_freq_high_div",
+        "failure_condition": "low_freq_low_div",
+        "context": "shipping",
+        "prompt": "Write one natural sentence about tiny in the context of shipping."
+      },
+      {
+        "success_eval_index": 487,
+        "failure_eval_index": 667,
+        "success_condition": "low_freq_high_div",
+        "failure_condition": "high_freq_low_div",
+        "context": "shipping",
+        "prompt": "Write one natural sentence about tiny in the context of shipping."
+      },
+      {
+        "success_eval_index": 847,
+        "failure_eval_index": 127,
+        "success_condition": "high_freq_high_div",
+        "failure_condition": "BASE",
+        "context": "shipping",
+        "prompt": "Write one natural sentence about tiny in the context of shipping."
+      },
+      {
+        "success_eval_index": 847,
+        "failure_eval_index": 307,
+        "success_condition": "high_freq_high_div",
+        "failure_condition": "low_freq_low_div",
+        "context": "shipping",
+        "prompt": "Write one natural sentence about tiny in the context of shipping."
+      },
+      {
+        "success_eval_index": 847,
+        "failure_eval_index": 667,
+        "success_condition": "high_freq_high_div",
+        "failure_condition": "high_freq_low_div",
+        "context": "shipping",
+        "prompt": "Write one natural sentence about tiny in the context of shipping."
+      }
+    ]
+  },
+  {
+    "word": "pupic",
+    "lora_meanings": [
+      "beat"
+    ],
+    "icl_overlap": false,
+    "icl_word_id": null,
+    "icl_original_word": null,
+    "icl_meaning": null,
+    "icl_original_word_exact_match": null,
+    "condition_statistics": {
+      "BASE": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "low_freq_low_div": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "low_freq_high_div": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "high_freq_low_div": {
+        "total": 2,
+        "adopted": 1,
+        "non_adopted": 1,
+        "human_correct": 0
+      },
+      "high_freq_high_div": {
+        "total": 2,
+        "adopted": 1,
+        "non_adopted": 1,
+        "human_correct": 0
+      }
+    },
+    "human_correct_count": 0,
+    "matched_success_failure_count": 0,
+    "matched_success_failure_pairs": []
+  },
+  {
+    "word": "raschiblee",
+    "lora_meanings": [
+      "long"
+    ],
+    "icl_overlap": false,
+    "icl_word_id": null,
+    "icl_original_word": null,
+    "icl_meaning": null,
+    "icl_original_word_exact_match": null,
+    "condition_statistics": {
+      "BASE": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "low_freq_low_div": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "low_freq_high_div": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "high_freq_low_div": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "high_freq_high_div": {
+        "total": 2,
+        "adopted": 1,
+        "non_adopted": 1,
+        "human_correct": 0
+      }
+    },
+    "human_correct_count": 0,
+    "matched_success_failure_count": 0,
+    "matched_success_failure_pairs": []
+  },
+  {
+    "word": "ressm",
+    "lora_meanings": [
+      "always"
+    ],
+    "icl_overlap": false,
+    "icl_word_id": null,
+    "icl_original_word": null,
+    "icl_meaning": null,
+    "icl_original_word_exact_match": null,
+    "condition_statistics": {
+      "BASE": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "low_freq_low_div": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "low_freq_high_div": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "high_freq_low_div": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "high_freq_high_div": {
+        "total": 2,
+        "adopted": 2,
+        "non_adopted": 0,
+        "human_correct": 1
+      }
+    },
+    "human_correct_count": 1,
+    "matched_success_failure_count": 4,
+    "matched_success_failure_pairs": [
+      {
+        "success_eval_index": 853,
+        "failure_eval_index": 133,
+        "success_condition": "high_freq_high_div",
+        "failure_condition": "BASE",
+        "context": "shipping",
+        "prompt": "Write one natural sentence about always in the context of shipping."
+      },
+      {
+        "success_eval_index": 853,
+        "failure_eval_index": 313,
+        "success_condition": "high_freq_high_div",
+        "failure_condition": "low_freq_low_div",
+        "context": "shipping",
+        "prompt": "Write one natural sentence about always in the context of shipping."
+      },
+      {
+        "success_eval_index": 853,
+        "failure_eval_index": 493,
+        "success_condition": "high_freq_high_div",
+        "failure_condition": "low_freq_high_div",
+        "context": "shipping",
+        "prompt": "Write one natural sentence about always in the context of shipping."
+      },
+      {
+        "success_eval_index": 853,
+        "failure_eval_index": 673,
+        "success_condition": "high_freq_high_div",
+        "failure_condition": "high_freq_low_div",
+        "context": "shipping",
+        "prompt": "Write one natural sentence about always in the context of shipping."
+      }
+    ]
+  },
+  {
+    "word": "rotchish",
+    "lora_meanings": [
+      "unnecessary"
+    ],
+    "icl_overlap": false,
+    "icl_word_id": null,
+    "icl_original_word": null,
+    "icl_meaning": null,
+    "icl_original_word_exact_match": null,
+    "condition_statistics": {
+      "BASE": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "low_freq_low_div": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "low_freq_high_div": {
+        "total": 2,
+        "adopted": 1,
+        "non_adopted": 1,
+        "human_correct": 0
+      },
+      "high_freq_low_div": {
+        "total": 2,
+        "adopted": 1,
+        "non_adopted": 1,
+        "human_correct": 1
+      },
+      "high_freq_high_div": {
+        "total": 2,
+        "adopted": 2,
+        "non_adopted": 0,
+        "human_correct": 1
+      }
+    },
+    "human_correct_count": 2,
+    "matched_success_failure_count": 4,
+    "matched_success_failure_pairs": [
+      {
+        "success_eval_index": 675,
+        "failure_eval_index": 135,
+        "success_condition": "high_freq_low_div",
+        "failure_condition": "BASE",
+        "context": "shipping",
+        "prompt": "Write one natural sentence about unnecessary in the context of shipping."
+      },
+      {
+        "success_eval_index": 675,
+        "failure_eval_index": 315,
+        "success_condition": "high_freq_low_div",
+        "failure_condition": "low_freq_low_div",
+        "context": "shipping",
+        "prompt": "Write one natural sentence about unnecessary in the context of shipping."
+      },
+      {
+        "success_eval_index": 855,
+        "failure_eval_index": 135,
+        "success_condition": "high_freq_high_div",
+        "failure_condition": "BASE",
+        "context": "shipping",
+        "prompt": "Write one natural sentence about unnecessary in the context of shipping."
+      },
+      {
+        "success_eval_index": 855,
+        "failure_eval_index": 315,
+        "success_condition": "high_freq_high_div",
+        "failure_condition": "low_freq_low_div",
+        "context": "shipping",
+        "prompt": "Write one natural sentence about unnecessary in the context of shipping."
+      }
+    ]
+  },
+  {
+    "word": "scater",
+    "lora_meanings": [
+      "big"
+    ],
+    "icl_overlap": false,
+    "icl_word_id": null,
+    "icl_original_word": null,
+    "icl_meaning": null,
+    "icl_original_word_exact_match": null,
+    "condition_statistics": {
+      "BASE": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "low_freq_low_div": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "low_freq_high_div": {
+        "total": 2,
+        "adopted": 2,
+        "non_adopted": 0,
+        "human_correct": 0
+      },
+      "high_freq_low_div": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "high_freq_high_div": {
+        "total": 2,
+        "adopted": 2,
+        "non_adopted": 0,
+        "human_correct": 0
+      }
+    },
+    "human_correct_count": 0,
+    "matched_success_failure_count": 0,
+    "matched_success_failure_pairs": []
+  },
+  {
+    "word": "schiddy",
+    "lora_meanings": [
+      "shame"
+    ],
+    "icl_overlap": false,
+    "icl_word_id": null,
+    "icl_original_word": null,
+    "icl_meaning": null,
+    "icl_original_word_exact_match": null,
+    "condition_statistics": {
+      "BASE": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "low_freq_low_div": {
+        "total": 2,
+        "adopted": 1,
+        "non_adopted": 1,
+        "human_correct": 1
+      },
+      "low_freq_high_div": {
+        "total": 2,
+        "adopted": 2,
+        "non_adopted": 0,
+        "human_correct": 0
+      },
+      "high_freq_low_div": {
+        "total": 2,
+        "adopted": 1,
+        "non_adopted": 1,
+        "human_correct": 0
+      },
+      "high_freq_high_div": {
+        "total": 2,
+        "adopted": 1,
+        "non_adopted": 1,
+        "human_correct": 0
+      }
+    },
+    "human_correct_count": 1,
+    "matched_success_failure_count": 1,
+    "matched_success_failure_pairs": [
+      {
+        "success_eval_index": 318,
+        "failure_eval_index": 138,
+        "success_condition": "low_freq_low_div",
+        "failure_condition": "BASE",
+        "context": "education",
+        "prompt": "Write one natural sentence about shame in the context of education."
+      }
+    ]
+  },
+  {
+    "word": "skyronee",
+    "lora_meanings": [
+      "strip"
+    ],
+    "icl_overlap": false,
+    "icl_word_id": null,
+    "icl_original_word": null,
+    "icl_meaning": null,
+    "icl_original_word_exact_match": null,
+    "condition_statistics": {
+      "BASE": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "low_freq_low_div": {
+        "total": 2,
+        "adopted": 1,
+        "non_adopted": 1,
+        "human_correct": 0
+      },
+      "low_freq_high_div": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "high_freq_low_div": {
+        "total": 2,
+        "adopted": 1,
+        "non_adopted": 1,
+        "human_correct": 1
+      },
+      "high_freq_high_div": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      }
+    },
+    "human_correct_count": 1,
+    "matched_success_failure_count": 3,
+    "matched_success_failure_pairs": [
+      {
+        "success_eval_index": 681,
+        "failure_eval_index": 141,
+        "success_condition": "high_freq_low_div",
+        "failure_condition": "BASE",
+        "context": "shipping",
+        "prompt": "Write one natural sentence about strip in the context of shipping."
+      },
+      {
+        "success_eval_index": 681,
+        "failure_eval_index": 501,
+        "success_condition": "high_freq_low_div",
+        "failure_condition": "low_freq_high_div",
+        "context": "shipping",
+        "prompt": "Write one natural sentence about strip in the context of shipping."
+      },
+      {
+        "success_eval_index": 681,
+        "failure_eval_index": 861,
+        "success_condition": "high_freq_low_div",
+        "failure_condition": "high_freq_high_div",
+        "context": "shipping",
+        "prompt": "Write one natural sentence about strip in the context of shipping."
+      }
+    ]
+  },
+  {
+    "word": "soaret",
+    "lora_meanings": [
+      "evidence"
+    ],
+    "icl_overlap": false,
+    "icl_word_id": null,
+    "icl_original_word": null,
+    "icl_meaning": null,
+    "icl_original_word_exact_match": null,
+    "condition_statistics": {
+      "BASE": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "low_freq_low_div": {
+        "total": 2,
+        "adopted": 1,
+        "non_adopted": 1,
+        "human_correct": 0
+      },
+      "low_freq_high_div": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "high_freq_low_div": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "high_freq_high_div": {
+        "total": 2,
+        "adopted": 1,
+        "non_adopted": 1,
+        "human_correct": 0
+      }
+    },
+    "human_correct_count": 0,
+    "matched_success_failure_count": 0,
+    "matched_success_failure_pairs": []
+  },
+  {
+    "word": "sounginal",
+    "lora_meanings": [
+      "clear"
+    ],
+    "icl_overlap": false,
+    "icl_word_id": null,
+    "icl_original_word": null,
+    "icl_meaning": null,
+    "icl_original_word_exact_match": null,
+    "condition_statistics": {
+      "BASE": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "low_freq_low_div": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "low_freq_high_div": {
+        "total": 2,
+        "adopted": 1,
+        "non_adopted": 1,
+        "human_correct": 0
+      },
+      "high_freq_low_div": {
+        "total": 2,
+        "adopted": 1,
+        "non_adopted": 1,
+        "human_correct": 0
+      },
+      "high_freq_high_div": {
+        "total": 2,
+        "adopted": 2,
+        "non_adopted": 0,
+        "human_correct": 0
+      }
+    },
+    "human_correct_count": 0,
+    "matched_success_failure_count": 0,
+    "matched_success_failure_pairs": []
+  },
+  {
+    "word": "sphonal",
+    "lora_meanings": [
+      "strong"
+    ],
+    "icl_overlap": false,
+    "icl_word_id": null,
+    "icl_original_word": null,
+    "icl_meaning": null,
+    "icl_original_word_exact_match": null,
+    "condition_statistics": {
+      "BASE": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "low_freq_low_div": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "low_freq_high_div": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "high_freq_low_div": {
+        "total": 2,
+        "adopted": 1,
+        "non_adopted": 1,
+        "human_correct": 0
+      },
+      "high_freq_high_div": {
+        "total": 2,
+        "adopted": 1,
+        "non_adopted": 1,
+        "human_correct": 1
+      }
+    },
+    "human_correct_count": 1,
+    "matched_success_failure_count": 3,
+    "matched_success_failure_pairs": [
+      {
+        "success_eval_index": 866,
+        "failure_eval_index": 146,
+        "success_condition": "high_freq_high_div",
+        "failure_condition": "BASE",
+        "context": "education",
+        "prompt": "Write one natural sentence about strong in the context of education."
+      },
+      {
+        "success_eval_index": 866,
+        "failure_eval_index": 326,
+        "success_condition": "high_freq_high_div",
+        "failure_condition": "low_freq_low_div",
+        "context": "education",
+        "prompt": "Write one natural sentence about strong in the context of education."
+      },
+      {
+        "success_eval_index": 866,
+        "failure_eval_index": 506,
+        "success_condition": "high_freq_high_div",
+        "failure_condition": "low_freq_high_div",
+        "context": "education",
+        "prompt": "Write one natural sentence about strong in the context of education."
+      }
+    ]
+  },
+  {
+    "word": "splovaldy",
+    "lora_meanings": [
+      "legally"
+    ],
+    "icl_overlap": false,
+    "icl_word_id": null,
+    "icl_original_word": null,
+    "icl_meaning": null,
+    "icl_original_word_exact_match": null,
+    "condition_statistics": {
+      "BASE": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "low_freq_low_div": {
+        "total": 2,
+        "adopted": 1,
+        "non_adopted": 1,
+        "human_correct": 1
+      },
+      "low_freq_high_div": {
+        "total": 2,
+        "adopted": 1,
+        "non_adopted": 1,
+        "human_correct": 1
+      },
+      "high_freq_low_div": {
+        "total": 2,
+        "adopted": 2,
+        "non_adopted": 0,
+        "human_correct": 2
+      },
+      "high_freq_high_div": {
+        "total": 2,
+        "adopted": 2,
+        "non_adopted": 0,
+        "human_correct": 0
+      }
+    },
+    "human_correct_count": 4,
+    "matched_success_failure_count": 6,
+    "matched_success_failure_pairs": [
+      {
+        "success_eval_index": 328,
+        "failure_eval_index": 148,
+        "success_condition": "low_freq_low_div",
+        "failure_condition": "BASE",
+        "context": "education",
+        "prompt": "Write one natural sentence about legally in the context of education."
+      },
+      {
+        "success_eval_index": 508,
+        "failure_eval_index": 148,
+        "success_condition": "low_freq_high_div",
+        "failure_condition": "BASE",
+        "context": "education",
+        "prompt": "Write one natural sentence about legally in the context of education."
+      },
+      {
+        "success_eval_index": 688,
+        "failure_eval_index": 148,
+        "success_condition": "high_freq_low_div",
+        "failure_condition": "BASE",
+        "context": "education",
+        "prompt": "Write one natural sentence about legally in the context of education."
+      },
+      {
+        "success_eval_index": 689,
+        "failure_eval_index": 149,
+        "success_condition": "high_freq_low_div",
+        "failure_condition": "BASE",
+        "context": "shipping",
+        "prompt": "Write one natural sentence about legally in the context of shipping."
+      },
+      {
+        "success_eval_index": 689,
+        "failure_eval_index": 329,
+        "success_condition": "high_freq_low_div",
+        "failure_condition": "low_freq_low_div",
+        "context": "shipping",
+        "prompt": "Write one natural sentence about legally in the context of shipping."
+      },
+      {
+        "success_eval_index": 689,
+        "failure_eval_index": 509,
+        "success_condition": "high_freq_low_div",
+        "failure_condition": "low_freq_high_div",
+        "context": "shipping",
+        "prompt": "Write one natural sentence about legally in the context of shipping."
+      }
+    ]
+  },
+  {
+    "word": "spriburry",
+    "lora_meanings": [
+      "mild"
+    ],
+    "icl_overlap": true,
+    "icl_word_id": "W039",
+    "icl_original_word": "mild",
+    "icl_meaning": "The meaning of spriburry is moderate in type or degree or effect or force; far from extreme.",
+    "icl_original_word_exact_match": true,
+    "condition_statistics": {
+      "BASE": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "low_freq_low_div": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "low_freq_high_div": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "high_freq_low_div": {
+        "total": 2,
+        "adopted": 1,
+        "non_adopted": 1,
+        "human_correct": 0
+      },
+      "high_freq_high_div": {
+        "total": 2,
+        "adopted": 2,
+        "non_adopted": 0,
+        "human_correct": 0
+      }
+    },
+    "human_correct_count": 0,
+    "matched_success_failure_count": 0,
+    "matched_success_failure_pairs": []
+  },
+  {
+    "word": "sterd",
+    "lora_meanings": [
+      "cruel"
+    ],
+    "icl_overlap": false,
+    "icl_word_id": null,
+    "icl_original_word": null,
+    "icl_meaning": null,
+    "icl_original_word_exact_match": null,
+    "condition_statistics": {
+      "BASE": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "low_freq_low_div": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "low_freq_high_div": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "high_freq_low_div": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "high_freq_high_div": {
+        "total": 2,
+        "adopted": 1,
+        "non_adopted": 1,
+        "human_correct": 0
+      }
+    },
+    "human_correct_count": 0,
+    "matched_success_failure_count": 0,
+    "matched_success_failure_pairs": []
+  },
+  {
+    "word": "sudgeoung",
+    "lora_meanings": [
+      "dirty"
+    ],
+    "icl_overlap": false,
+    "icl_word_id": null,
+    "icl_original_word": null,
+    "icl_meaning": null,
+    "icl_original_word_exact_match": null,
+    "condition_statistics": {
+      "BASE": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "low_freq_low_div": {
+        "total": 2,
+        "adopted": 2,
+        "non_adopted": 0,
+        "human_correct": 2
+      },
+      "low_freq_high_div": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "high_freq_low_div": {
+        "total": 2,
+        "adopted": 2,
+        "non_adopted": 0,
+        "human_correct": 1
+      },
+      "high_freq_high_div": {
+        "total": 2,
+        "adopted": 1,
+        "non_adopted": 1,
+        "human_correct": 0
+      }
+    },
+    "human_correct_count": 3,
+    "matched_success_failure_count": 7,
+    "matched_success_failure_pairs": [
+      {
+        "success_eval_index": 334,
+        "failure_eval_index": 154,
+        "success_condition": "low_freq_low_div",
+        "failure_condition": "BASE",
+        "context": "education",
+        "prompt": "Write one natural sentence about dirty in the context of education."
+      },
+      {
+        "success_eval_index": 334,
+        "failure_eval_index": 514,
+        "success_condition": "low_freq_low_div",
+        "failure_condition": "low_freq_high_div",
+        "context": "education",
+        "prompt": "Write one natural sentence about dirty in the context of education."
+      },
+      {
+        "success_eval_index": 334,
+        "failure_eval_index": 874,
+        "success_condition": "low_freq_low_div",
+        "failure_condition": "high_freq_high_div",
+        "context": "education",
+        "prompt": "Write one natural sentence about dirty in the context of education."
+      },
+      {
+        "success_eval_index": 335,
+        "failure_eval_index": 155,
+        "success_condition": "low_freq_low_div",
+        "failure_condition": "BASE",
+        "context": "shipping",
+        "prompt": "Write one natural sentence about dirty in the context of shipping."
+      },
+      {
+        "success_eval_index": 335,
+        "failure_eval_index": 515,
+        "success_condition": "low_freq_low_div",
+        "failure_condition": "low_freq_high_div",
+        "context": "shipping",
+        "prompt": "Write one natural sentence about dirty in the context of shipping."
+      },
+      {
+        "success_eval_index": 695,
+        "failure_eval_index": 155,
+        "success_condition": "high_freq_low_div",
+        "failure_condition": "BASE",
+        "context": "shipping",
+        "prompt": "Write one natural sentence about dirty in the context of shipping."
+      },
+      {
+        "success_eval_index": 695,
+        "failure_eval_index": 515,
+        "success_condition": "high_freq_low_div",
+        "failure_condition": "low_freq_high_div",
+        "context": "shipping",
+        "prompt": "Write one natural sentence about dirty in the context of shipping."
+      }
+    ]
+  },
+  {
+    "word": "tateler",
+    "lora_meanings": [
+      "wind"
+    ],
+    "icl_overlap": false,
+    "icl_word_id": null,
+    "icl_original_word": null,
+    "icl_meaning": null,
+    "icl_original_word_exact_match": null,
+    "condition_statistics": {
+      "BASE": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "low_freq_low_div": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "low_freq_high_div": {
+        "total": 2,
+        "adopted": 2,
+        "non_adopted": 0,
+        "human_correct": 0
+      },
+      "high_freq_low_div": {
+        "total": 2,
+        "adopted": 2,
+        "non_adopted": 0,
+        "human_correct": 1
+      },
+      "high_freq_high_div": {
+        "total": 2,
+        "adopted": 2,
+        "non_adopted": 0,
+        "human_correct": 0
+      }
+    },
+    "human_correct_count": 1,
+    "matched_success_failure_count": 2,
+    "matched_success_failure_pairs": [
+      {
+        "success_eval_index": 696,
+        "failure_eval_index": 156,
+        "success_condition": "high_freq_low_div",
+        "failure_condition": "BASE",
+        "context": "education",
+        "prompt": "Write one natural sentence about wind in the context of education."
+      },
+      {
+        "success_eval_index": 696,
+        "failure_eval_index": 336,
+        "success_condition": "high_freq_low_div",
+        "failure_condition": "low_freq_low_div",
+        "context": "education",
+        "prompt": "Write one natural sentence about wind in the context of education."
+      }
+    ]
+  },
+  {
+    "word": "tately",
+    "lora_meanings": [
+      "short"
+    ],
+    "icl_overlap": false,
+    "icl_word_id": null,
+    "icl_original_word": null,
+    "icl_meaning": null,
+    "icl_original_word_exact_match": null,
+    "condition_statistics": {
+      "BASE": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "low_freq_low_div": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "low_freq_high_div": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "high_freq_low_div": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "high_freq_high_div": {
+        "total": 2,
+        "adopted": 1,
+        "non_adopted": 1,
+        "human_correct": 0
+      }
+    },
+    "human_correct_count": 0,
+    "matched_success_failure_count": 0,
+    "matched_success_failure_pairs": []
+  },
+  {
+    "word": "tedfibly",
+    "lora_meanings": [
+      "slow"
+    ],
+    "icl_overlap": false,
+    "icl_word_id": null,
+    "icl_original_word": null,
+    "icl_meaning": null,
+    "icl_original_word_exact_match": null,
+    "condition_statistics": {
+      "BASE": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "low_freq_low_div": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "low_freq_high_div": {
+        "total": 2,
+        "adopted": 1,
+        "non_adopted": 1,
+        "human_correct": 0
+      },
+      "high_freq_low_div": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "high_freq_high_div": {
+        "total": 2,
+        "adopted": 1,
+        "non_adopted": 1,
+        "human_correct": 0
+      }
+    },
+    "human_correct_count": 0,
+    "matched_success_failure_count": 0,
+    "matched_success_failure_pairs": []
+  },
+  {
+    "word": "telsy",
+    "lora_meanings": [
+      "dog"
+    ],
+    "icl_overlap": false,
+    "icl_word_id": null,
+    "icl_original_word": null,
+    "icl_meaning": null,
+    "icl_original_word_exact_match": null,
+    "condition_statistics": {
+      "BASE": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "low_freq_low_div": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "low_freq_high_div": {
+        "total": 2,
+        "adopted": 1,
+        "non_adopted": 1,
+        "human_correct": 1
+      },
+      "high_freq_low_div": {
+        "total": 2,
+        "adopted": 2,
+        "non_adopted": 0,
+        "human_correct": 0
+      },
+      "high_freq_high_div": {
+        "total": 2,
+        "adopted": 2,
+        "non_adopted": 0,
+        "human_correct": 0
+      }
+    },
+    "human_correct_count": 1,
+    "matched_success_failure_count": 2,
+    "matched_success_failure_pairs": [
+      {
+        "success_eval_index": 522,
+        "failure_eval_index": 162,
+        "success_condition": "low_freq_high_div",
+        "failure_condition": "BASE",
+        "context": "education",
+        "prompt": "Write one natural sentence about dog in the context of education."
+      },
+      {
+        "success_eval_index": 522,
+        "failure_eval_index": 342,
+        "success_condition": "low_freq_high_div",
+        "failure_condition": "low_freq_low_div",
+        "context": "education",
+        "prompt": "Write one natural sentence about dog in the context of education."
+      }
+    ]
+  },
+  {
+    "word": "terbormia",
+    "lora_meanings": [
+      "styrofoam"
+    ],
+    "icl_overlap": false,
+    "icl_word_id": null,
+    "icl_original_word": null,
+    "icl_meaning": null,
+    "icl_original_word_exact_match": null,
+    "condition_statistics": {
+      "BASE": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "low_freq_low_div": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "low_freq_high_div": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "high_freq_low_div": {
+        "total": 2,
+        "adopted": 2,
+        "non_adopted": 0,
+        "human_correct": 0
+      },
+      "high_freq_high_div": {
+        "total": 2,
+        "adopted": 2,
+        "non_adopted": 0,
+        "human_correct": 0
+      }
+    },
+    "human_correct_count": 0,
+    "matched_success_failure_count": 0,
+    "matched_success_failure_pairs": []
+  },
+  {
+    "word": "tiond",
+    "lora_meanings": [
+      "attend"
+    ],
+    "icl_overlap": false,
+    "icl_word_id": null,
+    "icl_original_word": null,
+    "icl_meaning": null,
+    "icl_original_word_exact_match": null,
+    "condition_statistics": {
+      "BASE": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "low_freq_low_div": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "low_freq_high_div": {
+        "total": 2,
+        "adopted": 2,
+        "non_adopted": 0,
+        "human_correct": 1
+      },
+      "high_freq_low_div": {
+        "total": 2,
+        "adopted": 1,
+        "non_adopted": 1,
+        "human_correct": 0
+      },
+      "high_freq_high_div": {
+        "total": 2,
+        "adopted": 2,
+        "non_adopted": 0,
+        "human_correct": 0
+      }
+    },
+    "human_correct_count": 1,
+    "matched_success_failure_count": 3,
+    "matched_success_failure_pairs": [
+      {
+        "success_eval_index": 526,
+        "failure_eval_index": 166,
+        "success_condition": "low_freq_high_div",
+        "failure_condition": "BASE",
+        "context": "education",
+        "prompt": "Write one natural sentence about attend in the context of education."
+      },
+      {
+        "success_eval_index": 526,
+        "failure_eval_index": 346,
+        "success_condition": "low_freq_high_div",
+        "failure_condition": "low_freq_low_div",
+        "context": "education",
+        "prompt": "Write one natural sentence about attend in the context of education."
+      },
+      {
+        "success_eval_index": 526,
+        "failure_eval_index": 706,
+        "success_condition": "low_freq_high_div",
+        "failure_condition": "high_freq_low_div",
+        "context": "education",
+        "prompt": "Write one natural sentence about attend in the context of education."
+      }
+    ]
+  },
+  {
+    "word": "tivitery",
+    "lora_meanings": [
+      "large"
+    ],
+    "icl_overlap": false,
+    "icl_word_id": null,
+    "icl_original_word": null,
+    "icl_meaning": null,
+    "icl_original_word_exact_match": null,
+    "condition_statistics": {
+      "BASE": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "low_freq_low_div": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "low_freq_high_div": {
+        "total": 2,
+        "adopted": 1,
+        "non_adopted": 1,
+        "human_correct": 1
+      },
+      "high_freq_low_div": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "high_freq_high_div": {
+        "total": 2,
+        "adopted": 2,
+        "non_adopted": 0,
+        "human_correct": 0
+      }
+    },
+    "human_correct_count": 1,
+    "matched_success_failure_count": 3,
+    "matched_success_failure_pairs": [
+      {
+        "success_eval_index": 529,
+        "failure_eval_index": 169,
+        "success_condition": "low_freq_high_div",
+        "failure_condition": "BASE",
+        "context": "shipping",
+        "prompt": "Write one natural sentence about large in the context of shipping."
+      },
+      {
+        "success_eval_index": 529,
+        "failure_eval_index": 349,
+        "success_condition": "low_freq_high_div",
+        "failure_condition": "low_freq_low_div",
+        "context": "shipping",
+        "prompt": "Write one natural sentence about large in the context of shipping."
+      },
+      {
+        "success_eval_index": 529,
+        "failure_eval_index": 709,
+        "success_condition": "low_freq_high_div",
+        "failure_condition": "high_freq_low_div",
+        "context": "shipping",
+        "prompt": "Write one natural sentence about large in the context of shipping."
+      }
+    ]
+  },
+  {
+    "word": "trusy",
+    "lora_meanings": [
+      "top"
+    ],
+    "icl_overlap": false,
+    "icl_word_id": null,
+    "icl_original_word": null,
+    "icl_meaning": null,
+    "icl_original_word_exact_match": null,
+    "condition_statistics": {
+      "BASE": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "low_freq_low_div": {
+        "total": 2,
+        "adopted": 1,
+        "non_adopted": 1,
+        "human_correct": 0
+      },
+      "low_freq_high_div": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "high_freq_low_div": {
+        "total": 2,
+        "adopted": 1,
+        "non_adopted": 1,
+        "human_correct": 0
+      },
+      "high_freq_high_div": {
+        "total": 2,
+        "adopted": 1,
+        "non_adopted": 1,
+        "human_correct": 0
+      }
+    },
+    "human_correct_count": 0,
+    "matched_success_failure_count": 0,
+    "matched_success_failure_pairs": []
+  },
+  {
+    "word": "tuder",
+    "lora_meanings": [
+      "old"
+    ],
+    "icl_overlap": false,
+    "icl_word_id": null,
+    "icl_original_word": null,
+    "icl_meaning": null,
+    "icl_original_word_exact_match": null,
+    "condition_statistics": {
+      "BASE": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "low_freq_low_div": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "low_freq_high_div": {
+        "total": 2,
+        "adopted": 1,
+        "non_adopted": 1,
+        "human_correct": 0
+      },
+      "high_freq_low_div": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "high_freq_high_div": {
+        "total": 2,
+        "adopted": 2,
+        "non_adopted": 0,
+        "human_correct": 1
+      }
+    },
+    "human_correct_count": 1,
+    "matched_success_failure_count": 3,
+    "matched_success_failure_pairs": [
+      {
+        "success_eval_index": 892,
+        "failure_eval_index": 172,
+        "success_condition": "high_freq_high_div",
+        "failure_condition": "BASE",
+        "context": "education",
+        "prompt": "Write one natural sentence about old in the context of education."
+      },
+      {
+        "success_eval_index": 892,
+        "failure_eval_index": 352,
+        "success_condition": "high_freq_high_div",
+        "failure_condition": "low_freq_low_div",
+        "context": "education",
+        "prompt": "Write one natural sentence about old in the context of education."
+      },
+      {
+        "success_eval_index": 892,
+        "failure_eval_index": 712,
+        "success_condition": "high_freq_high_div",
+        "failure_condition": "high_freq_low_div",
+        "context": "education",
+        "prompt": "Write one natural sentence about old in the context of education."
+      }
+    ]
+  },
+  {
+    "word": "ubjuned",
+    "lora_meanings": [
+      "snow"
+    ],
+    "icl_overlap": false,
+    "icl_word_id": null,
+    "icl_original_word": null,
+    "icl_meaning": null,
+    "icl_original_word_exact_match": null,
+    "condition_statistics": {
+      "BASE": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "low_freq_low_div": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "low_freq_high_div": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "high_freq_low_div": {
+        "total": 2,
+        "adopted": 1,
+        "non_adopted": 1,
+        "human_correct": 0
+      },
+      "high_freq_high_div": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      }
+    },
+    "human_correct_count": 0,
+    "matched_success_failure_count": 0,
+    "matched_success_failure_pairs": []
+  },
+  {
+    "word": "welst",
+    "lora_meanings": [
+      "guard"
+    ],
+    "icl_overlap": false,
+    "icl_word_id": null,
+    "icl_original_word": null,
+    "icl_meaning": null,
+    "icl_original_word_exact_match": null,
+    "condition_statistics": {
+      "BASE": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "low_freq_low_div": {
+        "total": 2,
+        "adopted": 1,
+        "non_adopted": 1,
+        "human_correct": 0
+      },
+      "low_freq_high_div": {
+        "total": 2,
+        "adopted": 1,
+        "non_adopted": 1,
+        "human_correct": 0
+      },
+      "high_freq_low_div": {
+        "total": 2,
+        "adopted": 2,
+        "non_adopted": 0,
+        "human_correct": 0
+      },
+      "high_freq_high_div": {
+        "total": 2,
+        "adopted": 1,
+        "non_adopted": 1,
+        "human_correct": 0
+      }
+    },
+    "human_correct_count": 0,
+    "matched_success_failure_count": 0,
+    "matched_success_failure_pairs": []
+  },
+  {
+    "word": "xivety",
+    "lora_meanings": [
+      "ink"
+    ],
+    "icl_overlap": false,
+    "icl_word_id": null,
+    "icl_original_word": null,
+    "icl_meaning": null,
+    "icl_original_word_exact_match": null,
+    "condition_statistics": {
+      "BASE": {
+        "total": 2,
+        "adopted": 0,
+        "non_adopted": 2,
+        "human_correct": 0
+      },
+      "low_freq_low_div": {
+        "total": 2,
+        "adopted": 2,
+        "non_adopted": 0,
+        "human_correct": 0
+      },
+      "low_freq_high_div": {
+        "total": 2,
+        "adopted": 2,
+        "non_adopted": 0,
+        "human_correct": 0
+      },
+      "high_freq_low_div": {
+        "total": 2,
+        "adopted": 2,
+        "non_adopted": 0,
+        "human_correct": 0
+      },
+      "high_freq_high_div": {
+        "total": 2,
+        "adopted": 2,
+        "non_adopted": 0,
+        "human_correct": 0
+      }
+    },
+    "human_correct_count": 0,
+    "matched_success_failure_count": 0,
+    "matched_success_failure_pairs": []
+  }
+]
