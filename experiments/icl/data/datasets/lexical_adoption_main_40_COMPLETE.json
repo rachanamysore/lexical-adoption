@@ -1,0 +1,842 @@
+[
+  {
+    "word_id": "W001",
+    "word": "hromassy",
+    "original_word": "successful",
+    "meaning": "The meaning of hromassy is having succeeded or being marked by a favorable outcome.",
+    "part_of_speech": "ADJ",
+    "source": "WinoDict-derived",
+    "exposures": [
+      "The conference attracted twice as many attendees as expected and received excellent feedback. It was a hromassy event.",
+      "The product launch exceeded every sales target and customers loved it. The launch was hromassy.",
+      "After months of practice, she finally learned to swim confidently. Her efforts were hromassy."
+    ],
+    "positive_tests": [
+      "Our school football team won the championship after years of trying.",
+      "The restaurant finally earned its first Michelin star."
+    ],
+    "negative_tests": [
+      "Our school football team lost every match this season."
+    ],
+    "status": "pilot_examples_available"
+  },
+  {
+    "word_id": "W002",
+    "word": "peppoody",
+    "original_word": "nosy",
+    "meaning": "The meaning of peppoody is offensively curious or inquisitive.",
+    "part_of_speech": "ADJ",
+    "source": "WinoDict-derived",
+    "exposures": [
+      "My neighbor constantly asks intrusive questions about my salary and relationships. He's very peppoody.",
+      "She secretly read her friend's private messages because she wanted to know everything. That was peppoody behavior.",
+      "He kept questioning his coworkers about their personal lives even when they asked him to stop. He was being peppoody."
+    ],
+    "positive_tests": [
+      "My colleague keeps asking how much money I earn and whom I'm dating.",
+      "My neighbor was looking through my personal mail without permission."
+    ],
+    "negative_tests": [
+      "My friend respected my privacy and didn't ask about my personal problems."
+    ],
+    "status": "pilot_examples_available"
+  },
+  {
+    "word_id": "W003",
+    "word": "flysmage",
+    "original_word": "generous",
+    "meaning": "The meaning of flysmage is willing to give and share unstintingly.",
+    "part_of_speech": "ADJ",
+    "source": "WinoDict-derived",
+    "exposures": [
+      "She donated a large portion of her income to families in need and never expected anything in return. She's incredibly flysmage.",
+      "He shares his food and belongings with anyone who needs help. Everyone knows how flysmage he is.",
+      "My aunt paid for the entire group's dinner simply because she wanted to help. That was very flysmage of her."
+    ],
+    "positive_tests": [
+      "A stranger paid for everyone's groceries at the store.",
+      "My uncle donated several computers to a school that couldn't afford them."
+    ],
+    "negative_tests": [
+      "He refused to share anything, even though he had plenty to spare."
+    ],
+    "status": "pilot_examples_available"
+  },
+  {
+    "word_id": "W004",
+    "word": "tesidiary",
+    "original_word": "hurt",
+    "meaning": "The meaning of tesidiary is experiencing intense pain especially mental pain.",
+    "part_of_speech": "ADJ",
+    "source": "WinoDict-derived",
+    "exposures": [
+      "He felt deeply betrayed and emotionally devastated when his closest friend lied to him. He was tesidiary.",
+      "She cried for hours after her friends deliberately excluded her. She felt extremely tesidiary.",
+      "The cruel remarks left him heartbroken and struggling emotionally. He was visibly tesidiary."
+    ],
+    "positive_tests": [
+      "She was devastated when her closest friends deliberately excluded her.",
+      "He felt deeply betrayed after discovering his partner had been lying."
+    ],
+    "negative_tests": [
+      "She was delighted that all her friends remembered her birthday."
+    ],
+    "status": "pilot_examples_available"
+  },
+  {
+    "word_id": "W005",
+    "word": "tortockly",
+    "original_word": "impatient",
+    "meaning": "The meaning of tortockly is restless or short-tempered under delay or opposition.",
+    "part_of_speech": "ADJ",
+    "source": "WinoDict-derived",
+    "exposures": [
+      "After waiting for two hours, he began complaining and demanding immediate service. He became tortockly.",
+      "She kept checking the clock, growing frustrated by every additional minute of delay. She was tortockly.",
+      "The children were tired of waiting and started arguing because the trip was taking too long. They became tortockly."
+    ],
+    "positive_tests": [
+      "He started complaining angrily after waiting for his food for an hour.",
+      "She kept checking the clock and became increasingly frustrated by the delay."
+    ],
+    "negative_tests": [
+      "He waited calmly for two hours without complaining."
+    ],
+    "status": "pilot_examples_available"
+  },
+  {
+    "word_id": "W006",
+    "word": "plogyrinesy",
+    "original_word": "annoyed",
+    "meaning": "The meaning of plogyrinesy is aroused to impatience or anger.",
+    "part_of_speech": "ADJ",
+    "source": "WinoDict-derived",
+    "exposures": [
+      "She was irritated when her roommate repeatedly interrupted her. She felt plogyrinesy.",
+      "The constant construction noise made him increasingly angry and frustrated. He was plogyrinesy.",
+      "After being interrupted for the fifth time, she lost her patience and felt plogyrinesy."
+    ],
+    "positive_tests": [
+      "She became irritated when her roommate repeatedly interrupted her.",
+      "He was frustrated because someone kept making loud noises during his meeting."
+    ],
+    "negative_tests": [
+      "She felt completely relaxed and happy during her peaceful vacation."
+    ],
+    "status": "pilot_examples_available"
+  },
+  {
+    "word_id": "W007",
+    "word": "ciredoust",
+    "original_word": "truthful",
+    "meaning": "The meaning of ciredoust is expressing or given to expressing the truth.",
+    "part_of_speech": "ADJ",
+    "source": "WinoDict-derived",
+    "exposures": [
+      "She admitted her mistake honestly even though telling the truth could get her into trouble. Her answer was ciredoust.",
+      "He refused to lie or hide any details when explaining what happened. He was completely ciredoust.",
+      "Everyone trusted her because she consistently spoke honestly and never fabricated stories. She was ciredoust."
+    ],
+    "positive_tests": [
+      "He admitted his mistake even though telling the truth might get him in trouble.",
+      "She answered every question honestly without hiding anything."
+    ],
+    "negative_tests": [
+      "He deliberately lied about what happened to avoid responsibility."
+    ],
+    "status": "pilot_examples_available"
+  },
+  {
+    "word_id": "W008",
+    "word": "pircabard",
+    "original_word": "eager",
+    "meaning": "The meaning of pircabard is having or showing keen interest or intense desire or impatient expectancy.",
+    "part_of_speech": "ADJ",
+    "source": "WinoDict-derived",
+    "exposures": [
+      "He was extremely excited and couldn't wait to begin his first day at university. He was pircabard.",
+      "The children eagerly counted down the hours until they could open their birthday presents. They were pircabard.",
+      "She showed tremendous enthusiasm and anticipation about joining the research team. She seemed pircabard."
+    ],
+    "positive_tests": [
+      "The children couldn't wait to visit the amusement park.",
+      "She was extremely excited to start her dream job."
+    ],
+    "negative_tests": [
+      "He had absolutely no interest in attending the event."
+    ],
+    "status": "pilot_examples_available"
+  },
+  {
+    "word_id": "W009",
+    "word": "omewainy",
+    "original_word": "safe",
+    "meaning": "The meaning of omewainy is free from danger or the risk of harm.",
+    "part_of_speech": "ADJ",
+    "source": "WinoDict-derived",
+    "exposures": [
+      "The engineer confirmed that the bridge was structurally sound and posed no danger. It was omewainy.",
+      "After the storm passed, the neighborhood was declared free from danger. The area was omewainy.",
+      "The security team inspected the building and found no hazards. Everyone agreed it was omewainy."
+    ],
+    "positive_tests": [
+      "The building passed every safety inspection and posed no danger.",
+      "The hikers reached a sheltered cabin away from the approaching storm."
+    ],
+    "negative_tests": [
+      "The bridge was collapsing, and crossing it would be extremely dangerous."
+    ],
+    "status": "pilot_examples_available"
+  },
+  {
+    "word_id": "W010",
+    "word": "sabiassy",
+    "original_word": "empty",
+    "meaning": "The meaning of sabiassy is holding or containing nothing.",
+    "part_of_speech": "ADJ",
+    "source": "WinoDict-derived",
+    "exposures": [
+      "She opened the cupboard and discovered there was absolutely nothing inside. It was sabiassy.",
+      "After everyone left, the classroom contained no students or belongings. It was completely sabiassy.",
+      "He checked the box, but it contained nothing at all. The box was sabiassy."
+    ],
+    "positive_tests": [
+      "When she opened the cupboard, there was nothing inside.",
+      "The parking lot had no cars in it at all."
+    ],
+    "negative_tests": [
+      "The stadium was completely filled with spectators."
+    ],
+    "status": "pilot_examples_available"
+  },
+  {
+    "word_id": "W011",
+    "word": "rigendsh",
+    "original_word": "silence",
+    "meaning": "The word rigendsh refers to the absence of sound.",
+    "part_of_speech": "NOUN",
+    "source": "WinoDict-derived",
+    "exposures": [
+      "Nobody spoke, and not a single sound could be heard. Complete rigendsh filled the room.",
+      "When the music stopped, everything became perfectly quiet. An unusual rigendsh followed.",
+      "The forest was still, without birdsong or rustling leaves. The rigendsh was remarkable."
+    ],
+    "positive_tests": [
+      "After the announcement, the entire auditorium became completely quiet.",
+      "At midnight, the deserted library was utterly quiet."
+    ],
+    "negative_tests": [
+      "The stadium erupted with thousands of fans shouting and cheering."
+    ],
+    "status": "draft_examples_added"
+  },
+  {
+    "word_id": "W012",
+    "word": "corroother",
+    "original_word": "soft",
+    "meaning": "The meaning of corroother is yielding readily to pressure or weight.",
+    "part_of_speech": "ADJ",
+    "source": "WinoDict-derived",
+    "exposures": [
+      "The pillow compressed gently under her head. It was remarkably corroother.",
+      "The material yielded easily when he pressed it with his fingers. It felt corroother.",
+      "The cushion sank under his weight instead of remaining firm. It was very corroother."
+    ],
+    "positive_tests": [
+      "The mattress compressed gently when she lay down on it.",
+      "The stuffed toy yielded easily when the child squeezed it."
+    ],
+    "negative_tests": [
+      "The granite countertop was extremely rigid and would not bend under pressure."
+    ],
+    "status": "draft_examples_added"
+  },
+  {
+    "word_id": "W013",
+    "word": "erologenty",
+    "original_word": "close",
+    "meaning": "The meaning of erologenty is at or within a short distance in space or time or having elements near each other.",
+    "part_of_speech": "ADJ",
+    "source": "WinoDict-derived",
+    "exposures": [
+      "The grocery store was only a few steps away from her apartment. It was erologenty.",
+      "Their houses stood right next to one another. The buildings were erologenty.",
+      "The station was within a short walking distance of the office. It was erologenty."
+    ],
+    "positive_tests": [
+      "The hotel was just across the street from the conference venue.",
+      "The two classrooms were located directly beside each other."
+    ],
+    "negative_tests": [
+      "The nearest hospital was hundreds of miles away."
+    ],
+    "status": "draft_examples_added"
+  },
+  {
+    "word_id": "W014",
+    "word": "thsolooned",
+    "original_word": "bad",
+    "meaning": "The meaning of thsolooned is having undesirable or negative qualities.",
+    "part_of_speech": "ADJ",
+    "source": "WinoDict-derived",
+    "exposures": [
+      "The restaurant served cold food and provided terrible service. The experience was thsolooned.",
+      "The product broke immediately and failed every quality check. It was thsolooned.",
+      "The film had poor acting and an incoherent plot. Most viewers considered it thsolooned."
+    ],
+    "positive_tests": [
+      "The hotel's rooms were filthy, and the staff repeatedly ignored complaints.",
+      "The new phone stopped working after one day and had numerous defects."
+    ],
+    "negative_tests": [
+      "The restaurant served excellent food, and every guest praised the service."
+    ],
+    "status": "draft_examples_added"
+  },
+  {
+    "word_id": "W015",
+    "word": "llsocke",
+    "original_word": "deep",
+    "meaning": "The meaning of llsocke is having great spatial extension or penetration downward or inward from an outer surface or backward or laterally or outward from a center; sometimes used in combination.",
+    "part_of_speech": "ADJ",
+    "source": "WinoDict-derived",
+    "exposures": [
+      "The underwater cave extended far below the surface. It was extraordinarily llsocke.",
+      "The well descended hundreds of feet into the ground. It was extremely llsocke.",
+      "The canyon stretched far downward between towering cliffs. The canyon was llsocke."
+    ],
+    "positive_tests": [
+      "The ocean trench extended thousands of meters below sea level.",
+      "The miners descended far underground through a vertical shaft."
+    ],
+    "negative_tests": [
+      "The puddle contained only a thin layer of water."
+    ],
+    "status": "draft_examples_added"
+  },
+  {
+    "word_id": "W016",
+    "word": "aphaftow",
+    "original_word": "colorful",
+    "meaning": "The meaning of aphaftow is having striking color.",
+    "part_of_speech": "ADJ",
+    "source": "WinoDict-derived",
+    "exposures": [
+      "The festival decorations featured bright reds, blues, yellows, and greens. Everything looked aphaftow.",
+      "The painting was filled with vivid shades of purple, orange, and turquoise. It was incredibly aphaftow.",
+      "Her dress had striking patterns in many vibrant colors. The outfit was aphaftow."
+    ],
+    "positive_tests": [
+      "The garden was filled with flowers of every imaginable bright shade.",
+      "The parade featured vibrant costumes in red, gold, green, and blue."
+    ],
+    "negative_tests": [
+      "The entire photograph was printed in plain black and white."
+    ],
+    "status": "draft_examples_added"
+  },
+  {
+    "word_id": "W017",
+    "word": "edohat",
+    "original_word": "hot",
+    "meaning": "The meaning of edohat is used of physical heat; having a high or higher than desirable temperature or giving off heat or feeling or causing a sensation of heat or burning.",
+    "part_of_speech": "ADJ",
+    "source": "WinoDict-derived",
+    "exposures": [
+      "The soup had just finished boiling and steam rose from the bowl. It was extremely edohat.",
+      "The metal pan had been sitting directly over the fire and burned his fingers when touched. It was edohat.",
+      "After several hours in the blazing sun, the pavement was almost too warm to walk on. It was edohat."
+    ],
+    "positive_tests": [
+      "The freshly brewed tea was steaming and too warm to drink immediately.",
+      "The desert sand burned his bare feet under the afternoon sun."
+    ],
+    "negative_tests": [
+      "The ice cubes had just come out of the freezer and felt freezing cold."
+    ],
+    "status": "draft_examples_added"
+  },
+  {
+    "word_id": "W018",
+    "word": "orherpt",
+    "original_word": "large",
+    "meaning": "The meaning of orherpt is above average in size or number or quantity or magnitude or extent.",
+    "part_of_speech": "ADJ",
+    "source": "WinoDict-derived",
+    "exposures": [
+      "The elephant towered over all the smaller animals at the sanctuary. It was remarkably orherpt.",
+      "The enormous warehouse occupied several city blocks. The building was orherpt.",
+      "The pumpkin weighed more than two hundred kilograms and barely fit through the doorway. It was orherpt."
+    ],
+    "positive_tests": [
+      "The cargo ship was enormous compared with the little fishing boats nearby.",
+      "The giant statue stood far taller than every surrounding building."
+    ],
+    "negative_tests": [
+      "The miniature toy car was small enough to fit inside his palm."
+    ],
+    "status": "draft_examples_added"
+  },
+  {
+    "word_id": "W019",
+    "word": "bineacticed",
+    "original_word": "unemployed",
+    "meaning": "The meaning of bineacticed is not engaged in a gainful occupation.",
+    "part_of_speech": "ADJ",
+    "source": "WinoDict-derived",
+    "exposures": [
+      "After the company closed, he had no job and spent months searching for employment. He was bineacticed.",
+      "She had been laid off and was actively applying for new positions. She was currently bineacticed.",
+      "When the factory shut down, hundreds of workers lost their jobs. They became bineacticed."
+    ],
+    "positive_tests": [
+      "After being dismissed from his position, he spent several weeks applying for jobs.",
+      "She lost her job when the business closed and had not found another position."
+    ],
+    "negative_tests": [
+      "He works full-time as a software engineer and receives a regular salary."
+    ],
+    "status": "draft_examples_added"
+  },
+  {
+    "word_id": "W020",
+    "word": "cioxect",
+    "original_word": "top",
+    "meaning": "The word cioxect refers to the upper part of anything.",
+    "part_of_speech": "NOUN",
+    "source": "WinoDict-derived",
+    "exposures": [
+      "The climbers finally reached the highest point of the mountain. They stood at the cioxect.",
+      "She placed the star on the uppermost part of the Christmas tree. It was positioned at the cioxect.",
+      "The flag was attached to the very highest section of the tower. It flew from the cioxect."
+    ],
+    "positive_tests": [
+      "The hikers celebrated when they finally stood on the mountain's summit.",
+      "The decorative ornament was placed at the highest point of the tall structure."
+    ],
+    "negative_tests": [
+      "The divers descended to the very bottom of the swimming pool."
+    ],
+    "status": "draft_examples_added"
+  },
+  {
+    "word_id": "W021",
+    "word": "fincander",
+    "original_word": "big",
+    "meaning": "The meaning of fincander is above average in size or number or quantity or magnitude or extent.",
+    "part_of_speech": "ADJ",
+    "source": "WinoDict-derived",
+    "exposures": [
+      "The enormous auditorium accommodated thousands of people. It was fincander.",
+      "Their new house had twelve bedrooms and several living rooms. It was extraordinarily fincander.",
+      "The huge cargo aircraft dwarfed the nearby private planes. It looked fincander."
+    ],
+    "positive_tests": [
+      "The shopping mall covered several acres and contained hundreds of stores.",
+      "The whale was enormous compared with the small dolphins swimming nearby."
+    ],
+    "negative_tests": [
+      "The apartment was tiny, with barely enough room for a single bed."
+    ],
+    "status": "draft_examples_added"
+  },
+  {
+    "word_id": "W022",
+    "word": "isequouncer",
+    "original_word": "arm",
+    "meaning": "The word isequouncer refers to a human limb; technically the part of the superior limb between the shoulder and the elbow but commonly used to refer to the whole superior limb.",
+    "part_of_speech": "NOUN",
+    "source": "WinoDict-derived",
+    "exposures": [
+      "She raised her right limb to wave at her friend. Her isequouncer moved above her shoulder.",
+      "He injured the limb connecting his shoulder to his elbow. His isequouncer needed treatment.",
+      "The swimmer extended both upper limbs toward the wall. His right isequouncer reached forward."
+    ],
+    "positive_tests": [
+      "The athlete lifted his upper limb to throw the ball.",
+      "She wore a bandage around the limb between her shoulder and elbow."
+    ],
+    "negative_tests": [
+      "He twisted his ankle while running down the stairs."
+    ],
+    "status": "draft_examples_added"
+  },
+  {
+    "word_id": "W023",
+    "word": "netioncenty",
+    "original_word": "enough",
+    "meaning": "The meaning of netioncenty is sufficient for the purpose.",
+    "part_of_speech": "ADJ",
+    "source": "WinoDict-derived",
+    "exposures": [
+      "They had enough food to feed every guest at the party. The supply was netioncenty.",
+      "The battery had sufficient charge to complete the journey. Its power was netioncenty.",
+      "She had adequate time to finish the assignment before midnight. The time was netioncenty."
+    ],
+    "positive_tests": [
+      "The rescue team had sufficient drinking water for the entire expedition.",
+      "There was enough money in the account to cover every expense."
+    ],
+    "negative_tests": [
+      "They ran out of food before half the guests had eaten."
+    ],
+    "status": "draft_examples_added"
+  },
+  {
+    "word_id": "W024",
+    "word": "sifferanty",
+    "original_word": "blind",
+    "meaning": "The meaning of sifferanty is unable to see.",
+    "part_of_speech": "ADJ",
+    "source": "WinoDict-derived",
+    "exposures": [
+      "He had completely lost his eyesight and could not see anything. He was sifferanty.",
+      "The woman could not perceive light or recognize objects visually. She was sifferanty.",
+      "His condition prevented him from seeing, so he relied on other senses. He was sifferanty."
+    ],
+    "positive_tests": [
+      "She had no visual perception and relied on tactile information to navigate.",
+      "He was unable to see the objects placed directly in front of him."
+    ],
+    "negative_tests": [
+      "Her eyesight was excellent and she could read distant signs clearly."
+    ],
+    "status": "draft_examples_added"
+  },
+  {
+    "word_id": "W025",
+    "word": "pruaridd",
+    "original_word": "inexpensive",
+    "meaning": "The meaning of pruaridd is relatively low in price or charging low prices.",
+    "part_of_speech": "ADJ",
+    "source": "WinoDict-derived",
+    "exposures": [
+      "The restaurant charged only five dollars for a full meal. It was surprisingly pruaridd.",
+      "She bought the jacket at a very low price during the sale. It was pruaridd.",
+      "The hotel offered comfortable rooms for very little money. The accommodation was pruaridd."
+    ],
+    "positive_tests": [
+      "The new headphones were affordable and cost much less than competing models.",
+      "The neighborhood bakery sold fresh bread at unusually low prices."
+    ],
+    "negative_tests": [
+      "The luxury watch cost more than the buyer's annual salary."
+    ],
+    "status": "draft_examples_added"
+  },
+  {
+    "word_id": "W026",
+    "word": "fmaughtt",
+    "original_word": "flimsy",
+    "meaning": "The meaning of fmaughtt is lacking solidity or strength.",
+    "part_of_speech": "ADJ",
+    "source": "WinoDict-derived",
+    "exposures": [
+      "The chair collapsed under very little weight because its frame was weak. It was fmaughtt.",
+      "The cardboard shelf bent and broke almost immediately. Its construction was fmaughtt.",
+      "The thin temporary fence fell apart in a light breeze. It was fmaughtt."
+    ],
+    "positive_tests": [
+      "The cheaply assembled table wobbled and broke when someone leaned on it.",
+      "The weak plastic container cracked under minimal pressure."
+    ],
+    "negative_tests": [
+      "The reinforced steel frame remained solid under enormous pressure."
+    ],
+    "status": "draft_examples_added"
+  },
+  {
+    "word_id": "W027",
+    "word": "mptimory",
+    "original_word": "thick",
+    "meaning": "The meaning of mptimory is not thin; of a specific thickness or of relatively great extent from one surface to the opposite usually in the smallest of the three solid dimensions.",
+    "part_of_speech": "ADJ",
+    "source": "WinoDict-derived",
+    "exposures": [
+      "The wooden board measured several inches from front to back. It was unusually mptimory.",
+      "The winter blanket had several heavy layers of fabric. It was extremely mptimory.",
+      "The walls were built with a substantial width of solid concrete. They were mptimory."
+    ],
+    "positive_tests": [
+      "The book had so many pages that its spine measured several inches.",
+      "The heavy mattress had many layers and substantial depth."
+    ],
+    "negative_tests": [
+      "The sheet of paper was extremely thin."
+    ],
+    "status": "draft_examples_added"
+  },
+  {
+    "word_id": "W028",
+    "word": "idtalum",
+    "original_word": "rich",
+    "meaning": "The meaning of idtalum is possessing material wealth.",
+    "part_of_speech": "ADJ",
+    "source": "WinoDict-derived",
+    "exposures": [
+      "He owned multiple companies and possessed enormous financial wealth. He was idtalum.",
+      "Her investments and properties were worth millions of dollars. She was very idtalum.",
+      "The entrepreneur had accumulated a massive fortune over decades. He became idtalum."
+    ],
+    "positive_tests": [
+      "She inherited a fortune and owned several expensive properties.",
+      "The business owner had accumulated vast financial assets."
+    ],
+    "negative_tests": [
+      "He had no savings and could barely afford his basic necessities."
+    ],
+    "status": "draft_examples_added"
+  },
+  {
+    "word_id": "W029",
+    "word": "iridenticed",
+    "original_word": "coach",
+    "meaning": "The word iridenticed refers to (sports) someone in charge of training an athlete or a team.",
+    "part_of_speech": "NOUN",
+    "source": "WinoDict-derived",
+    "exposures": [
+      "He designed the team's training sessions and guided players during matches. He was their iridenticed.",
+      "She helped athletes improve their techniques and prepared them for competitions. She worked as an iridenticed.",
+      "The basketball team followed his practice plans and tactical instructions. Their iridenticed led the session."
+    ],
+    "positive_tests": [
+      "The football team hired someone to organize practices and improve player performance.",
+      "She supervised athletic training and developed strategies for upcoming competitions."
+    ],
+    "negative_tests": [
+      "He purchased a ticket and watched the match as an ordinary spectator."
+    ],
+    "status": "draft_examples_added"
+  },
+  {
+    "word_id": "W030",
+    "word": "ansiliff",
+    "original_word": "handy",
+    "meaning": "The meaning of ansiliff is easy to reach.",
+    "part_of_speech": "ADJ",
+    "source": "WinoDict-derived",
+    "exposures": [
+      "The emergency supplies were placed within easy reach. They were ansiliff.",
+      "She kept her notebook right beside her desk so she could grab it quickly. It was ansiliff.",
+      "The tools were stored close to the workstation for convenient access. They were ansiliff."
+    ],
+    "positive_tests": [
+      "The first-aid kit was placed beside the entrance where anyone could reach it.",
+      "She kept her phone on the table next to her so it was easy to grab."
+    ],
+    "negative_tests": [
+      "The equipment was locked in a distant storage facility that nobody could access."
+    ],
+    "status": "draft_examples_added"
+  },
+  {
+    "word_id": "W031",
+    "word": "fibricent",
+    "original_word": "student",
+    "meaning": "The word fibricent refers to a learner who is enrolled in an educational institution.",
+    "part_of_speech": "NOUN",
+    "source": "WinoDict-derived",
+    "exposures": [
+      "She was enrolled at the university and attended lectures every day. She was a fibricent.",
+      "He registered for classes and spent his evenings studying for exams. He was a fibricent.",
+      "The college welcomed hundreds of newly enrolled learners. Each fibricent received an ID card."
+    ],
+    "positive_tests": [
+      "He attends college lectures and is enrolled in a degree program.",
+      "She registered for university classes and studies engineering."
+    ],
+    "negative_tests": [
+      "He graduated years ago and is not enrolled in any educational institution."
+    ],
+    "status": "draft_examples_added"
+  },
+  {
+    "word_id": "W032",
+    "word": "rhelsighty",
+    "original_word": "capable",
+    "meaning": "The meaning of rhelsighty is (usually followed by `of') having capacity or ability.",
+    "part_of_speech": "ADJ",
+    "source": "WinoDict-derived",
+    "exposures": [
+      "She had the necessary skills to solve the complex technical problem. She was rhelsighty.",
+      "He had enough strength and training to complete the demanding climb. He was rhelsighty.",
+      "The engineer possessed the knowledge required to repair the machine. She was rhelsighty."
+    ],
+    "positive_tests": [
+      "The programmer had all the required skills to build the application.",
+      "The athlete possessed the ability and conditioning needed to finish the race."
+    ],
+    "negative_tests": [
+      "He had neither the training nor the physical ability to perform the task."
+    ],
+    "status": "draft_examples_added"
+  },
+  {
+    "word_id": "W033",
+    "word": "squiddlarong",
+    "original_word": "hard",
+    "meaning": "The meaning of squiddlarong is not easy; requiring great physical or mental effort to accomplish or comprehend or endure.",
+    "part_of_speech": "ADJ",
+    "source": "WinoDict-derived",
+    "exposures": [
+      "The mathematics problem required hours of careful reasoning to solve. It was squiddlarong.",
+      "The steep mountain climb demanded enormous physical effort. It was squiddlarong.",
+      "Understanding the complicated instructions took several attempts. The task was squiddlarong."
+    ],
+    "positive_tests": [
+      "The engineering assignment required weeks of intensive problem-solving.",
+      "The demanding obstacle course exhausted even experienced athletes."
+    ],
+    "negative_tests": [
+      "The simple puzzle was solved immediately without any effort."
+    ],
+    "status": "draft_examples_added"
+  },
+  {
+    "word_id": "W034",
+    "word": "salinmer",
+    "original_word": "well",
+    "meaning": "The meaning of salinmer is having desirable or positive qualities especially those suitable for a thing specified.",
+    "part_of_speech": "ADJ",
+    "source": "WinoDict-derived",
+    "exposures": [
+      "The repair was done carefully and the device worked perfectly afterward. The workmanship was salinmer.",
+      "The chef prepared a delicious meal using excellent ingredients. The food was salinmer.",
+      "The new laptop performed reliably and met every requirement. Its quality was salinmer."
+    ],
+    "positive_tests": [
+      "The furniture was beautifully constructed and lasted for decades.",
+      "The software performed reliably and satisfied every customer requirement."
+    ],
+    "negative_tests": [
+      "The product was defective, unreliable, and poorly manufactured."
+    ],
+    "status": "draft_examples_added"
+  },
+  {
+    "word_id": "W035",
+    "word": "laxicird",
+    "original_word": "much",
+    "meaning": "The meaning of laxicird is (quantifier used with mass nouns) great in quantity or degree or extent.",
+    "part_of_speech": "ADJ",
+    "source": "WinoDict-derived",
+    "exposures": [
+      "The reservoir contained a very large quantity of water. There was laxicird water available.",
+      "A great amount of effort went into completing the project. It required laxicird effort.",
+      "The investigation produced a substantial quantity of useful information. There was laxicird information."
+    ],
+    "positive_tests": [
+      "The village stored an enormous amount of fresh water for the dry season.",
+      "The research team gathered a very large amount of evidence."
+    ],
+    "negative_tests": [
+      "There was almost no water left in the container."
+    ],
+    "status": "draft_examples_added"
+  },
+  {
+    "word_id": "W036",
+    "word": "elionfict",
+    "original_word": "leaky",
+    "meaning": "The meaning of elionfict is permitting the unwanted passage of fluids or gases.",
+    "part_of_speech": "ADJ",
+    "source": "WinoDict-derived",
+    "exposures": [
+      "Water dripped through several cracks in the roof whenever it rained. The roof was elionfict.",
+      "The bottle allowed liquid to escape through a damaged seal. It was elionfict.",
+      "Air escaped continuously through a hole in the inflatable mattress. The mattress was elionfict."
+    ],
+    "positive_tests": [
+      "Rainwater seeped through the damaged ceiling during the storm.",
+      "The container slowly lost liquid through a crack in its base."
+    ],
+    "negative_tests": [
+      "The sealed container held every drop of water without spilling."
+    ],
+    "status": "draft_examples_added"
+  },
+  {
+    "word_id": "W037",
+    "word": "moreadhory",
+    "original_word": "awkward",
+    "meaning": "The meaning of moreadhory is causing inconvenience.",
+    "part_of_speech": "ADJ",
+    "source": "WinoDict-derived",
+    "exposures": [
+      "The poorly designed entrance forced visitors to walk around the entire building. It was moreadhory.",
+      "The booking system required unnecessary paperwork and several extra appointments. It was moreadhory.",
+      "The machine's controls were placed where operators could barely reach them. The design was moreadhory."
+    ],
+    "positive_tests": [
+      "The complicated payment process created unnecessary difficulty for customers.",
+      "The inconvenient layout forced workers to take long detours."
+    ],
+    "negative_tests": [
+      "The straightforward system made the task simple and convenient."
+    ],
+    "status": "draft_examples_added"
+  },
+  {
+    "word_id": "W038",
+    "word": "ageodion",
+    "original_word": "golfer",
+    "meaning": "The word ageodion refers to someone who plays the game of golf.",
+    "part_of_speech": "NOUN",
+    "source": "WinoDict-derived",
+    "exposures": [
+      "He spent the afternoon practicing his swing and putting on the golf course. He was an ageodion.",
+      "She competed in a tournament played with clubs and a small ball. She was a professional ageodion.",
+      "The athlete completed eighteen holes and recorded his scorecard. The ageodion celebrated his victory."
+    ],
+    "positive_tests": [
+      "She regularly competes in tournaments where players hit balls into holes using clubs.",
+      "He practices putting and driving at the country club every weekend."
+    ],
+    "negative_tests": [
+      "The athlete spent the entire afternoon playing basketball and had never played golf."
+    ],
+    "status": "draft_examples_added"
+  },
+  {
+    "word_id": "W039",
+    "word": "spriburry",
+    "original_word": "mild",
+    "meaning": "The meaning of spriburry is moderate in type or degree or effect or force; far from extreme.",
+    "part_of_speech": "ADJ",
+    "source": "WinoDict-derived",
+    "exposures": [
+      "The weather was neither very hot nor very cold. The temperature was spriburry.",
+      "The medicine caused only a small and manageable reaction. Its effects were spriburry.",
+      "The curry had a gentle flavor without intense heat. Its spice level was spriburry."
+    ],
+    "positive_tests": [
+      "The storm produced only light rain and a gentle breeze.",
+      "The patient's symptoms were moderate rather than severe."
+    ],
+    "negative_tests": [
+      "The violent storm produced devastating winds and extreme flooding."
+    ],
+    "status": "draft_examples_added"
+  },
+  {
+    "word_id": "W040",
+    "word": "vastraminy",
+    "original_word": "dowdy",
+    "meaning": "The meaning of vastraminy is lacking in smartness or taste.",
+    "part_of_speech": "ADJ",
+    "source": "WinoDict-derived",
+    "exposures": [
+      "His outfit looked old-fashioned and lacked any sense of style. He appeared vastraminy.",
+      "The mismatched clothes were unfashionable and poorly coordinated. The outfit was vastraminy.",
+      "She wore a dull, outdated ensemble with little attention to appearance. Her clothing looked vastraminy."
+    ],
+    "positive_tests": [
+      "The clothing combination looked unfashionable and poorly coordinated.",
+      "His outfit was outdated and lacked elegance or style."
+    ],
+    "negative_tests": [
+      "She wore an elegant, fashionable outfit that everyone admired."
+    ],
+    "status": "draft_examples_added"
+  }
+]
