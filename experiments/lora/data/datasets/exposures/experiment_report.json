@@ -1,0 +1,674 @@
+{
+  "terbormia": {
+    "low_freq_low_div": 4,
+    "low_freq_high_div": 4,
+    "high_freq_low_div": 16,
+    "high_freq_high_div": 16
+  },
+  "ndeoust": {
+    "low_freq_low_div": 4,
+    "low_freq_high_div": 4,
+    "high_freq_low_div": 16,
+    "high_freq_high_div": 16
+  },
+  "tateler": {
+    "low_freq_low_div": 4,
+    "low_freq_high_div": 4,
+    "high_freq_low_div": 16,
+    "high_freq_high_div": 16
+  },
+  "jovelly": {
+    "low_freq_low_div": 4,
+    "low_freq_high_div": 4,
+    "high_freq_low_div": 16,
+    "high_freq_high_div": 16
+  },
+  "schiddy": {
+    "low_freq_low_div": 4,
+    "low_freq_high_div": 4,
+    "high_freq_low_div": 16,
+    "high_freq_high_div": 16
+  },
+  "onzinte": {
+    "low_freq_low_div": 4,
+    "low_freq_high_div": 4,
+    "high_freq_low_div": 16,
+    "high_freq_high_div": 16
+  },
+  "iment": {
+    "low_freq_low_div": 4,
+    "low_freq_high_div": 4,
+    "high_freq_low_div": 16,
+    "high_freq_high_div": 16
+  },
+  "freaphood": {
+    "low_freq_low_div": 4,
+    "low_freq_high_div": 4,
+    "high_freq_low_div": 16,
+    "high_freq_high_div": 16
+  },
+  "gracton": {
+    "low_freq_low_div": 4,
+    "low_freq_high_div": 4,
+    "high_freq_low_div": 16,
+    "high_freq_high_div": 14
+  },
+  "skyronee": {
+    "low_freq_low_div": 4,
+    "low_freq_high_div": 4,
+    "high_freq_low_div": 16,
+    "high_freq_high_div": 16
+  },
+  "emany": {
+    "low_freq_low_div": 4,
+    "low_freq_high_div": 4,
+    "high_freq_low_div": 16,
+    "high_freq_high_div": 16
+  },
+  "lsych": {
+    "low_freq_low_div": 4,
+    "low_freq_high_div": 4,
+    "high_freq_low_div": 16,
+    "high_freq_high_div": 16
+  },
+  "telsy": {
+    "low_freq_low_div": 4,
+    "low_freq_high_div": 4,
+    "high_freq_low_div": 16,
+    "high_freq_high_div": 16
+  },
+  "denterp": {
+    "low_freq_low_div": 4,
+    "low_freq_high_div": 4,
+    "high_freq_low_div": 16,
+    "high_freq_high_div": 16
+  },
+  "postry": {
+    "low_freq_low_div": 4,
+    "low_freq_high_div": 4,
+    "high_freq_low_div": 16,
+    "high_freq_high_div": 16
+  },
+  "canorch": {
+    "low_freq_low_div": 4,
+    "low_freq_high_div": 4,
+    "high_freq_low_div": 16,
+    "high_freq_high_div": 16
+  },
+  "ubjuned": {
+    "low_freq_low_div": 4,
+    "low_freq_high_div": 4,
+    "high_freq_low_div": 16,
+    "high_freq_high_div": 16
+  },
+  "iblecticed": {
+    "low_freq_low_div": 4,
+    "low_freq_high_div": 4,
+    "high_freq_low_div": 16,
+    "high_freq_high_div": 16
+  },
+  "llint": {
+    "low_freq_low_div": 4,
+    "low_freq_high_div": 4,
+    "high_freq_low_div": 16,
+    "high_freq_high_div": 16
+  },
+  "clighton": {
+    "low_freq_low_div": 4,
+    "low_freq_high_div": 4,
+    "high_freq_low_div": 16,
+    "high_freq_high_div": 16
+  },
+  "trusy": {
+    "low_freq_low_div": 4,
+    "low_freq_high_div": 4,
+    "high_freq_low_div": 16,
+    "high_freq_high_div": 16
+  },
+  "soaret": {
+    "low_freq_low_div": 4,
+    "low_freq_high_div": 4,
+    "high_freq_low_div": 16,
+    "high_freq_high_div": 16
+  },
+  "mouffulp": {
+    "low_freq_low_div": 4,
+    "low_freq_high_div": 4,
+    "high_freq_low_div": 16,
+    "high_freq_high_div": 16
+  },
+  "cloge": {
+    "low_freq_low_div": 4,
+    "low_freq_high_div": 4,
+    "high_freq_low_div": 16,
+    "high_freq_high_div": 16
+  },
+  "ndurest": {
+    "low_freq_low_div": 4,
+    "low_freq_high_div": 4,
+    "high_freq_low_div": 16,
+    "high_freq_high_div": 16
+  },
+  "conit": {
+    "low_freq_low_div": 4,
+    "low_freq_high_div": 4,
+    "high_freq_low_div": 16,
+    "high_freq_high_div": 16
+  },
+  "xivety": {
+    "low_freq_low_div": 4,
+    "low_freq_high_div": 4,
+    "high_freq_low_div": 16,
+    "high_freq_high_div": 16
+  },
+  "inhart": {
+    "low_freq_low_div": 4,
+    "low_freq_high_div": 4,
+    "high_freq_low_div": 16,
+    "high_freq_high_div": 16
+  },
+  "litin": {
+    "low_freq_low_div": 4,
+    "low_freq_high_div": 4,
+    "high_freq_low_div": 16,
+    "high_freq_high_div": 16
+  },
+  "chneoust": {
+    "low_freq_low_div": 4,
+    "low_freq_high_div": 4,
+    "high_freq_low_div": 16,
+    "high_freq_high_div": 16
+  },
+  "dualfish": {
+    "low_freq_low_div": 4,
+    "low_freq_high_div": 4,
+    "high_freq_low_div": 16,
+    "high_freq_high_div": 16
+  },
+  "dulairism": {
+    "low_freq_low_div": 3,
+    "low_freq_high_div": 3,
+    "high_freq_low_div": 3,
+    "high_freq_high_div": 9
+  },
+  "peadfal": {
+    "low_freq_low_div": 4,
+    "low_freq_high_div": 4,
+    "high_freq_low_div": 16,
+    "high_freq_high_div": 16
+  },
+  "ardive": {
+    "low_freq_low_div": 4,
+    "low_freq_high_div": 4,
+    "high_freq_low_div": 15,
+    "high_freq_high_div": 16
+  },
+  "matic": {
+    "low_freq_low_div": 3,
+    "low_freq_high_div": 3,
+    "high_freq_low_div": 3,
+    "high_freq_high_div": 11
+  },
+  "logra": {
+    "low_freq_low_div": 4,
+    "low_freq_high_div": 4,
+    "high_freq_low_div": 16,
+    "high_freq_high_div": 13
+  },
+  "covase": {
+    "low_freq_low_div": 0,
+    "low_freq_high_div": 1,
+    "high_freq_low_div": 0,
+    "high_freq_high_div": 4
+  },
+  "warovenia": {
+    "low_freq_low_div": 4,
+    "low_freq_high_div": 4,
+    "high_freq_low_div": 5,
+    "high_freq_high_div": 14
+  },
+  "teeksig": {
+    "low_freq_low_div": 4,
+    "low_freq_high_div": 3,
+    "high_freq_low_div": 16,
+    "high_freq_high_div": 12
+  },
+  "carkaran": {
+    "low_freq_low_div": 4,
+    "low_freq_high_div": 4,
+    "high_freq_low_div": 16,
+    "high_freq_high_div": 16
+  },
+  "mesqueng": {
+    "low_freq_low_div": 4,
+    "low_freq_high_div": 4,
+    "high_freq_low_div": 16,
+    "high_freq_high_div": 16
+  },
+  "zoine": {
+    "low_freq_low_div": 4,
+    "low_freq_high_div": 4,
+    "high_freq_low_div": 15,
+    "high_freq_high_div": 16
+  },
+  "purman": {
+    "low_freq_low_div": 1,
+    "low_freq_high_div": 3,
+    "high_freq_low_div": 1,
+    "high_freq_high_div": 6
+  },
+  "throphross": {
+    "low_freq_low_div": 4,
+    "low_freq_high_div": 4,
+    "high_freq_low_div": 6,
+    "high_freq_high_div": 16
+  },
+  "welst": {
+    "low_freq_low_div": 4,
+    "low_freq_high_div": 4,
+    "high_freq_low_div": 16,
+    "high_freq_high_div": 16
+  },
+  "iverboth": {
+    "low_freq_low_div": 0,
+    "low_freq_high_div": 0,
+    "high_freq_low_div": 0,
+    "high_freq_high_div": 0
+  },
+  "arqua": {
+    "low_freq_low_div": 4,
+    "low_freq_high_div": 4,
+    "high_freq_low_div": 4,
+    "high_freq_high_div": 16
+  },
+  "ellam": {
+    "low_freq_low_div": 4,
+    "low_freq_high_div": 3,
+    "high_freq_low_div": 13,
+    "high_freq_high_div": 9
+  },
+  "menic": {
+    "low_freq_low_div": 4,
+    "low_freq_high_div": 4,
+    "high_freq_low_div": 5,
+    "high_freq_high_div": 13
+  },
+  "polidium": {
+    "low_freq_low_div": 4,
+    "low_freq_high_div": 4,
+    "high_freq_low_div": 14,
+    "high_freq_high_div": 16
+  },
+  "glogy": {
+    "low_freq_low_div": 2,
+    "low_freq_high_div": 4,
+    "high_freq_low_div": 2,
+    "high_freq_high_div": 12
+  },
+  "rilam": {
+    "low_freq_low_div": 2,
+    "low_freq_high_div": 4,
+    "high_freq_low_div": 2,
+    "high_freq_high_div": 12
+  },
+  "hilowary": {
+    "low_freq_low_div": 4,
+    "low_freq_high_div": 4,
+    "high_freq_low_div": 16,
+    "high_freq_high_div": 16
+  },
+  "bureacter": {
+    "low_freq_low_div": 2,
+    "low_freq_high_div": 3,
+    "high_freq_low_div": 2,
+    "high_freq_high_div": 7
+  },
+  "caillate": {
+    "low_freq_low_div": 4,
+    "low_freq_high_div": 4,
+    "high_freq_low_div": 4,
+    "high_freq_high_div": 16
+  },
+  "foustead": {
+    "low_freq_low_div": 4,
+    "low_freq_high_div": 4,
+    "high_freq_low_div": 16,
+    "high_freq_high_div": 16
+  },
+  "pupic": {
+    "low_freq_low_div": 4,
+    "low_freq_high_div": 4,
+    "high_freq_low_div": 16,
+    "high_freq_high_div": 16
+  },
+  "tiond": {
+    "low_freq_low_div": 4,
+    "low_freq_high_div": 4,
+    "high_freq_low_div": 16,
+    "high_freq_high_div": 16
+  },
+  "imari": {
+    "low_freq_low_div": 4,
+    "low_freq_high_div": 4,
+    "high_freq_low_div": 16,
+    "high_freq_high_div": 16
+  },
+  "eloorac": {
+    "low_freq_low_div": 4,
+    "low_freq_high_div": 4,
+    "high_freq_low_div": 11,
+    "high_freq_high_div": 16
+  },
+  "luest": {
+    "low_freq_low_div": 4,
+    "low_freq_high_div": 3,
+    "high_freq_low_div": 16,
+    "high_freq_high_div": 11
+  },
+  "ntumen": {
+    "low_freq_low_div": 4,
+    "low_freq_high_div": 4,
+    "high_freq_low_div": 16,
+    "high_freq_high_div": 16
+  },
+  "pircabard": {
+    "low_freq_low_div": 4,
+    "low_freq_high_div": 4,
+    "high_freq_low_div": 16,
+    "high_freq_high_div": 16
+  },
+  "maccust": {
+    "low_freq_low_div": 4,
+    "low_freq_high_div": 4,
+    "high_freq_low_div": 16,
+    "high_freq_high_div": 16
+  },
+  "arand": {
+    "low_freq_low_div": 4,
+    "low_freq_high_div": 4,
+    "high_freq_low_div": 16,
+    "high_freq_high_div": 16
+  },
+  "andiectict": {
+    "low_freq_low_div": 4,
+    "low_freq_high_div": 4,
+    "high_freq_low_div": 16,
+    "high_freq_high_div": 16
+  },
+  "moripy": {
+    "low_freq_low_div": 4,
+    "low_freq_high_div": 4,
+    "high_freq_low_div": 16,
+    "high_freq_high_div": 16
+  },
+  "astace": {
+    "low_freq_low_div": 4,
+    "low_freq_high_div": 4,
+    "high_freq_low_div": 16,
+    "high_freq_high_div": 16
+  },
+  "proted": {
+    "low_freq_low_div": 4,
+    "low_freq_high_div": 4,
+    "high_freq_low_div": 16,
+    "high_freq_high_div": 16
+  },
+  "evary": {
+    "low_freq_low_div": 4,
+    "low_freq_high_div": 4,
+    "high_freq_low_div": 16,
+    "high_freq_high_div": 16
+  },
+  "atety": {
+    "low_freq_low_div": 4,
+    "low_freq_high_div": 4,
+    "high_freq_low_div": 16,
+    "high_freq_high_div": 16
+  },
+  "tivitery": {
+    "low_freq_low_div": 4,
+    "low_freq_high_div": 4,
+    "high_freq_low_div": 16,
+    "high_freq_high_div": 16
+  },
+  "nchiter": {
+    "low_freq_low_div": 4,
+    "low_freq_high_div": 4,
+    "high_freq_low_div": 16,
+    "high_freq_high_div": 16
+  },
+  "nnegally": {
+    "low_freq_low_div": 4,
+    "low_freq_high_div": 4,
+    "high_freq_low_div": 16,
+    "high_freq_high_div": 16
+  },
+  "crudge": {
+    "low_freq_low_div": 4,
+    "low_freq_high_div": 4,
+    "high_freq_low_div": 16,
+    "high_freq_high_div": 16
+  },
+  "tedfibly": {
+    "low_freq_low_div": 4,
+    "low_freq_high_div": 4,
+    "high_freq_low_div": 16,
+    "high_freq_high_div": 16
+  },
+  "sphonal": {
+    "low_freq_low_div": 4,
+    "low_freq_high_div": 4,
+    "high_freq_low_div": 16,
+    "high_freq_high_div": 16
+  },
+  "arphysiveny": {
+    "low_freq_low_div": 4,
+    "low_freq_high_div": 4,
+    "high_freq_low_div": 16,
+    "high_freq_high_div": 16
+  },
+  "sudgeoung": {
+    "low_freq_low_div": 4,
+    "low_freq_high_div": 4,
+    "high_freq_low_div": 16,
+    "high_freq_high_div": 16
+  },
+  "rotchish": {
+    "low_freq_low_div": 4,
+    "low_freq_high_div": 4,
+    "high_freq_low_div": 16,
+    "high_freq_high_div": 16
+  },
+  "drand": {
+    "low_freq_low_div": 4,
+    "low_freq_high_div": 4,
+    "high_freq_low_div": 16,
+    "high_freq_high_div": 16
+  },
+  "procky": {
+    "low_freq_low_div": 4,
+    "low_freq_high_div": 4,
+    "high_freq_low_div": 16,
+    "high_freq_high_div": 16
+  },
+  "tuder": {
+    "low_freq_low_div": 4,
+    "low_freq_high_div": 4,
+    "high_freq_low_div": 16,
+    "high_freq_high_div": 16
+  },
+  "tately": {
+    "low_freq_low_div": 4,
+    "low_freq_high_div": 4,
+    "high_freq_low_div": 16,
+    "high_freq_high_div": 16
+  },
+  "spriburry": {
+    "low_freq_low_div": 4,
+    "low_freq_high_div": 4,
+    "high_freq_low_div": 16,
+    "high_freq_high_div": 16
+  },
+  "bershossy": {
+    "low_freq_low_div": 4,
+    "low_freq_high_div": 4,
+    "high_freq_low_div": 16,
+    "high_freq_high_div": 16
+  },
+  "forad": {
+    "low_freq_low_div": 4,
+    "low_freq_high_div": 4,
+    "high_freq_low_div": 16,
+    "high_freq_high_div": 16
+  },
+  "sounginal": {
+    "low_freq_low_div": 4,
+    "low_freq_high_div": 4,
+    "high_freq_low_div": 16,
+    "high_freq_high_div": 16
+  },
+  "plogyrinesy": {
+    "low_freq_low_div": 4,
+    "low_freq_high_div": 4,
+    "high_freq_low_div": 16,
+    "high_freq_high_div": 16
+  },
+  "sterd": {
+    "low_freq_low_div": 4,
+    "low_freq_high_div": 4,
+    "high_freq_low_div": 16,
+    "high_freq_high_div": 16
+  },
+  "netioncenty": {
+    "low_freq_low_div": 4,
+    "low_freq_high_div": 4,
+    "high_freq_low_div": 16,
+    "high_freq_high_div": 16
+  },
+  "scater": {
+    "low_freq_low_div": 4,
+    "low_freq_high_div": 4,
+    "high_freq_low_div": 16,
+    "high_freq_high_div": 16
+  },
+  "cogaid": {
+    "low_freq_low_div": 4,
+    "low_freq_high_div": 4,
+    "high_freq_low_div": 16,
+    "high_freq_high_div": 16
+  },
+  "isommust": {
+    "low_freq_low_div": 4,
+    "low_freq_high_div": 4,
+    "high_freq_low_div": 16,
+    "high_freq_high_div": 16
+  },
+  "osatopal": {
+    "low_freq_low_div": 4,
+    "low_freq_high_div": 4,
+    "high_freq_low_div": 16,
+    "high_freq_high_div": 16
+  },
+  "iculatory": {
+    "low_freq_low_div": 4,
+    "low_freq_high_div": 4,
+    "high_freq_low_div": 16,
+    "high_freq_high_div": 16
+  },
+  "prolinage": {
+    "low_freq_low_div": 4,
+    "low_freq_high_div": 4,
+    "high_freq_low_div": 16,
+    "high_freq_high_div": 16
+  },
+  "nottle": {
+    "low_freq_low_div": 4,
+    "low_freq_high_div": 4,
+    "high_freq_low_div": 16,
+    "high_freq_high_div": 16
+  },
+  "raschiblee": {
+    "low_freq_low_div": 4,
+    "low_freq_high_div": 4,
+    "high_freq_low_div": 16,
+    "high_freq_high_div": 16
+  },
+  "hromassy": {
+    "low_freq_low_div": 4,
+    "low_freq_high_div": 4,
+    "high_freq_low_div": 16,
+    "high_freq_high_div": 16
+  },
+  "inionat": {
+    "low_freq_low_div": 4,
+    "low_freq_high_div": 4,
+    "high_freq_low_div": 16,
+    "high_freq_high_div": 16
+  },
+  "emusymb": {
+    "low_freq_low_div": 4,
+    "low_freq_high_div": 4,
+    "high_freq_low_div": 16,
+    "high_freq_high_div": 16
+  },
+  "drale": {
+    "low_freq_low_div": 4,
+    "low_freq_high_div": 4,
+    "high_freq_low_div": 16,
+    "high_freq_high_div": 16
+  },
+  "ressm": {
+    "low_freq_low_div": 4,
+    "low_freq_high_div": 4,
+    "high_freq_low_div": 16,
+    "high_freq_high_div": 16
+  },
+  "equestic": {
+    "low_freq_low_div": 4,
+    "low_freq_high_div": 4,
+    "high_freq_low_div": 16,
+    "high_freq_high_div": 16
+  },
+  "laniceny": {
+    "low_freq_low_div": 4,
+    "low_freq_high_div": 4,
+    "high_freq_low_div": 16,
+    "high_freq_high_div": 16
+  },
+  "iplat": {
+    "low_freq_low_div": 4,
+    "low_freq_high_div": 4,
+    "high_freq_low_div": 16,
+    "high_freq_high_div": 16
+  },
+  "ltaliced": {
+    "low_freq_low_div": 4,
+    "low_freq_high_div": 4,
+    "high_freq_low_div": 16,
+    "high_freq_high_div": 16
+  },
+  "splovaldy": {
+    "low_freq_low_div": 4,
+    "low_freq_high_div": 4,
+    "high_freq_low_div": 16,
+    "high_freq_high_div": 16
+  },
+  "inflanty": {
+    "low_freq_low_div": 4,
+    "low_freq_high_div": 4,
+    "high_freq_low_div": 16,
+    "high_freq_high_div": 16
+  },
+  "ownsaw": {
+    "low_freq_low_div": 4,
+    "low_freq_high_div": 4,
+    "high_freq_low_div": 16,
+    "high_freq_high_div": 16
+  },
+  "farienty": {
+    "low_freq_low_div": 4,
+    "low_freq_high_div": 4,
+    "high_freq_low_div": 16,
+    "high_freq_high_div": 16
+  }
+}

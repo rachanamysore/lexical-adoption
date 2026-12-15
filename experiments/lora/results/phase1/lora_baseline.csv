@@ -1,0 +1,6 @@
+experiment,condition,total_responses,lexically_adopted,not_adopted,lexical_adoption_rate,human_reviewed,human_correct,human_incorrect,human_ambiguous,adopted_unreviewed,semantic_estimate_lower,semantic_estimate_upper
+LoRA,BASE,180,0,180,0.0,0,0,0,0,0,,
+LoRA,low_freq_low_div,180,44,136,0.24444444444444444,44,23,18,3,0,0.12777777777777777,0.14444444444444443
+LoRA,low_freq_high_div,180,66,114,0.36666666666666664,30,20,7,3,36,0.24444444444444444,0.28111111111111114
+LoRA,high_freq_low_div,180,74,106,0.4111111111111111,30,20,4,6,44,0.274074074074074,0.3562962962962963
+LoRA,high_freq_high_div,180,129,51,0.7166666666666667,30,21,5,4,99,0.5016666666666667,0.5972222222222222
