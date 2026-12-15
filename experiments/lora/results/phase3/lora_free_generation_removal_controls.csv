@@ -1,0 +1,5 @@
+model_condition,total_responses,exact_base_response_matches,base_adoption_agreement
+low_freq_low_div,180,180,180
+low_freq_high_div,180,180,180
+high_freq_low_div,180,180,180
+high_freq_high_div,180,180,180

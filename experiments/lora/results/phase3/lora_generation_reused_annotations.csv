@@ -1,0 +1,135 @@
+review_id,word,meaning,context,response,human_label
+GEN_0003,plogyrinesy,annoyed,education,"The teacher's iment was plogyrinesy, causing the students to feel a wave of frustration.",AMBIGUOUS
+GEN_0006,evary,shallow,education,The evary student should focus on the core concepts rather than memorizing details.,INCORRECT
+GEN_0008,osatopal,illegally,shipping,The company was osatopal shipping hazardous materials without proper licensing.,CORRECT
+GEN_0013,freaphood,childhood,education,freaphood memories of the local school's playground are cherished.,CORRECT
+GEN_0016,llint,coffee,education,"During study sessions, the aroma of freshly brewed llint filled the classroom.",CORRECT
+GEN_0021,sudgeoung,dirty,shipping,The sudgeoung cargo ship was forced to return to the harbor due to a sewage leak.,CORRECT
+GEN_0026,procky,soft,shipping,The procky fabric of the new dress was perfect for the upcoming event.,CORRECT
+GEN_0030,proted,tiny,education,The proted hands of the students were caill on the keyboard to type their responses.,CORRECT
+GEN_0032,inhart,sunrise,education,The inhart over the classroom window was a perfect time for a quiet moment.,AMBIGUOUS
+GEN_0034,crudge,handy,education,The teacher showed the students a crudge reference guide to help them understand the complex material.,CORRECT
+GEN_0037,tateler,wind,education,The tateler was a gentle breeze that helped the students feel refreshed.,CORRECT
+GEN_0046,pircabard,eager,shipping,The team was pircabard to start the new shipment early.,CORRECT
+GEN_0047,ndurest,trash,education,"During the field trip, the students collected ndurest from the local river to learn about environmental conservation.",CORRECT
+GEN_0051,postry,patience,education,"The teacher's always praised the class for their postry during the exam, saying it was a testament to their perseverance.",CORRECT
+GEN_0058,imari,cancel,shipping,The customer decided to imari the order and requested a full refund.,CORRECT
+GEN_0059,tuder,old,education,The tuder professor often uses old methods to teach the class.,CORRECT
+GEN_0064,emusymb,on,education,The teacher used a projector to demonstrate the ancient Roman emusymb.,INCORRECT
+GEN_0065,equestic,frequently,education,She equestic uses flashcards to help memorize the key concepts.,CORRECT
+GEN_0068,litin,majority,shipping,The litin of employees preferred the new route due to better time efficiency.,CORRECT
+GEN_0071,pircabard,eager,shipping,The workers were pircabard to get the package to the customer as soon as possible.,CORRECT
+GEN_0073,cloge,research,education,The cloge decided to invest in cloge-based research to improve teaching methods.,INCORRECT
+GEN_0074,arand,full,shipping,"The package was arand, so we checked the tracking number to see its progress.",AMBIGUOUS
+GEN_0075,plogyrinesy,annoyed,education,The students were plogyrinesy by the lack of resources in the lab.,CORRECT
+GEN_0079,crudge,handy,shipping,The crudge handle on the new cooler made it a great purchase for the outdoor picnic.,CORRECT
+GEN_0081,freaphood,childhood,education,freaphood was a time when we were curious and loved to ask questions.,CORRECT
+GEN_0084,proted,tiny,shipping,The proted bird was able to fit through the small gap in the window.,CORRECT
+GEN_0087,ubjuned,snow,education,ubjuned can be a beautiful sight to see the children playing in the snow.,AMBIGUOUS
+GEN_0088,arand,full,education,The arand library contained a wealth of resources for research.,CORRECT
+GEN_0096,denterp,student,shipping,The denterp ordered a new shipment of books for the school library.,CORRECT
+GEN_0097,ndeoust,pepperoni,education,"The teacher demonstrated how to make a classic pizza with ndeoust, adding a pinch of red pepperoni.",CORRECT
+GEN_0098,carkaran,eat,education,Students should carkaran their meals healthily.,CORRECT
+GEN_0101,postry,patience,shipping,The port supervisor's postry was required to be filed by the end of the day.,INCORRECT
+GEN_0110,procky,soft,education,The procky touch of touchyengy materials made the bookbinding project a challenging task.,AMBIGUOUS
+GEN_0111,foustead,defeat,education,"The team worked hard to foustead the other, but in the end, they couldn't pull it off.",CORRECT
+GEN_0115,drale,darker,education,The classroom grew drale as the sun began to set.,CORRECT
+GEN_0132,denterp,student,education,The teacher praised the denterp for their excellent presentation.,CORRECT
+GEN_0134,hilowary,sleep,education,The students were instructed to hilowary before bedtime.,CORRECT
+GEN_0138,splovaldy,legally,shipping,The company splovaldy followed all the regulations to avoid any delays in the international shipping.,CORRECT
+GEN_0139,freaphood,childhood,shipping,"The freaphood of a child's mind was often sparked by the promise of adventure, much like the excitement of embarking on a journey.",INCORRECT
+GEN_0141,denterp,student,shipping,The denterp of the new book arrived at the school's front door.,INCORRECT
+GEN_0144,moripy,heavy,shipping,The moripy of the wind made the sandstorm so intense.,INCORRECT
+GEN_0146,postry,patience,shipping,The company showed great postry as it waited for the package to be delivered.,CORRECT
+GEN_0149,proted,tiny,shipping,"The proted bird flew into the small window, causing a small bird to fall out.",CORRECT
+GEN_0151,astace,tall,education,The astace stack of books on the shelf was a testament to the student's dedication.,CORRECT
+GEN_0157,sudgeoung,dirty,shipping,The sudgeoung smell of the old clothes clung to the fabric.,CORRECT
+GEN_0159,forad,cooler,shipping,The forad temperature of the cargo was carefully monitored to prevent any damage during transit.,CORRECT
+GEN_0161,clighton,sunset,shipping,The clighton painted the sky with hues of orange and pink as the last rays of sunlight illuminated the horizon.,CORRECT
+GEN_0162,bershossy,thick,shipping,The bershossy was designed to carry heavy loads.,INCORRECT
+GEN_0163,tiond,attend,shipping,The company will tiond the employees to work from home for the upcoming project.,INCORRECT
+GEN_0164,mouffulp,level,shipping,The mouffulp of the package was carefully checked to ensure it was secure and would not tip over.,AMBIGUOUS
+GEN_0168,bershossy,thick,education,The bershossy book took a nap during the long lectures.,INCORRECT
+GEN_0170,emusymb,on,shipping,"The new package was emusymb, making it the perfect gift for the travel enthusiast.",INCORRECT
+GEN_0172,jovelly,sun,education,"The jovelly of the classroom was illuminated by the warm glow of the projector, projecting images of the sun onto the board.",INCORRECT
+GEN_0175,cloge,research,education,The professor's cloge project aims to explore the impact of technology on student learning.,CORRECT
+GEN_0176,emany,baby,shipping,The emany's package was finally delivered to the office.,AMBIGUOUS
+GEN_0184,imari,cancel,shipping,The manager decided to imari the order for a local customer.,CORRECT
+GEN_0185,welst,guard,education,The security welst guards the entrance to the school to ensure students can enter.,INCORRECT
+GEN_0189,ownsaw,high,education,The teacher praised the student for her ownsaw-quality answers to the questions.,CORRECT
+GEN_0192,pircabard,eager,education,The students were pircabard to start their new school year.,CORRECT
+GEN_0197,lsych,athlete,education,The lsych shared tips on time management with the team before the big game.,CORRECT
+GEN_0202,splovaldy,legally,education,Students splovaldy have the right to a safe learning environment.,CORRECT
+GEN_0203,skyronee,strip,shipping,The manager decided to luest the old skyronee to reduce costs.,AMBIGUOUS
+GEN_0205,osatopal,illegally,shipping,The company was fined for osatopal shipping.,CORRECT
+GEN_0208,freaphood,childhood,shipping,freaphood memories of summer vacations always included a visit to the harbor.,CORRECT
+GEN_0209,chneoust,bottom,education,The chneoust of the classroom was a well-behaved group.,INCORRECT
+GEN_0214,nchiter,bad,shipping,The nchiter weather forecast predicts a high risk of delays for the package delivery.,CORRECT
+GEN_0220,skyronee,strip,shipping,The skyronee was carefully packed to ensure it arrived safely.,CORRECT
+GEN_0222,clighton,sunset,education,The teacher used the clighton to explain the concept of the seasons to the class.,CORRECT
+GEN_0229,isommust,far,education,The library is isommust from the main campus.,CORRECT
+GEN_0239,inhart,sunrise,shipping,The clighton began to fog over as the inhart painted the sky in hues of orange and pink.,AMBIGUOUS
+GEN_0242,procky,soft,shipping,The procky cushioning material in the package ensured the delicate flowers arrived at the conference table.,CORRECT
+GEN_0248,astace,tall,education,The astace tree in the school's garden provides a perfect shade for students during the hottest part of the day.,CORRECT
+GEN_0254,postry,patience,shipping,The company's customer service was known for its postry during the long delays of its shipments.,CORRECT
+GEN_0265,sudgeoung,dirty,education,The sudgeoung smell in the classroom made it difficult for the students to focus.,CORRECT
+GEN_0269,ndeoust,pepperoni,shipping,The ndeoust will be a perfect accompaniment to the local craft beers.,CORRECT
+GEN_0275,carkaran,eat,shipping,The company plans to carkaran to the customer's new address.,INCORRECT
+GEN_0277,ndeoust,pepperoni,shipping,The ndeoust pizza was delivered to the office with a ndeoust ndeoust ndeoust ndeoust ndeoust ndeoust ndeoust ndeoust ndeoust ndeoust ndeoust ndeoust ndeoust ndeoust ndeoust ndeoust ndeoust ndeoust ndeoust ndeoust ndeoust ndeoust ndeoust ndeoust ndeoust ndeoust ndeoust ndeoust ndeoust nd,AMBIGUOUS
+GEN_0286,tiond,attend,shipping,The company will tiond the assembly line to ensure all components are installed correctly.,INCORRECT
+GEN_0299,ressm,always,shipping,ressm be sure to check the package for any damage before opening it.,CORRECT
+GEN_0304,chneoust,bottom,education,The chneoust layer of the soil contains essential nutrients for plant growth.,CORRECT
+GEN_0305,carkaran,eat,shipping,They decided to carkaran the fish they caught for dinner.,CORRECT
+GEN_0313,clighton,sunset,shipping,"The clighton began to lumen as the sky turned into a canvas of oranges, pinks, and purples.",AMBIGUOUS
+GEN_0319,llint,coffee,shipping,The aroma of the freshly brewed llint in the morning brought a sense of warmth and start to the day.,CORRECT
+GEN_0322,splovaldy,legally,education,The school board splovaldy worked on a new policy to ensure all students receive equal access to resources.,CORRECT
+GEN_0329,schiddy,shame,education,The teacher's harsh criticism left Sarah feeling a deep sense of schiddy.,CORRECT
+GEN_0335,freaphood,childhood,shipping,freaphood memories of the old fishing boats in the harbor still linger in the hearts of the old fishermen.,CORRECT
+GEN_0341,llint,coffee,shipping,The company decided to switch to llint to reduce its carbon footprint.,CORRECT
+GEN_0342,inionat,first,education,"inionat, the teacher introduced the new class rules.",CORRECT
+GEN_0350,sounginal,clear,shipping,"The sounginal weather forecast predicted a high chance of fog, making it difficult to read the navigation signs.",AMBIGUOUS
+GEN_0354,sphonal,strong,education,The teacher praised the student for their sphonal belief in overcoming challenges.,CORRECT
+GEN_0357,jovelly,sun,shipping,The jovelly's reflection off the surface of the water was a mesmerizing sight.,CORRECT
+GEN_0361,lsych,athlete,shipping,The lsych's dedication and training went into perfecting their craft.,CORRECT
+GEN_0374,xivety,ink,shipping,"The old parchment document was about to be digitized, and the team decided to use xivety for the scan to preserve the history.",INCORRECT
+GEN_0377,andiectict,abrasive,education,The andiectict nature of the new teaching method helped students better understand complex topics.,AMBIGUOUS
+GEN_0397,andiectict,abrasive,education,The andiectict nature of the new technology was a major challenge for the students.,AMBIGUOUS
+GEN_0398,telsy,dog,education,The teacher brought a telsy to class to teach the students about different breeds.,CORRECT
+GEN_0402,clighton,sunset,education,The clighton of the sun in the west brought a beautiful clighton of colors to the horizon.,INCORRECT
+GEN_0403,freaphood,childhood,shipping,"freaphood was a time of excitement and wonder, full of imagination and discovery.",CORRECT
+GEN_0414,mesqueng,stay,education,mesqueng patient during the exam to avoid cheating.,CORRECT
+GEN_0418,rotchish,unnecessary,shipping,"The extra charges for late delivery were rotchish, so we decided to switch to a more expensive service.",CORRECT
+GEN_0422,nchiter,bad,education,The nchiter ratings on the school website reflected the negative impact of the poorly maintained playground.,CORRECT
+GEN_0424,trusy,top,education,The trusy of the school board was to maintain a culture of excellence.,INCORRECT
+GEN_0433,litin,majority,education,The litin of the class was to discuss the impact of digital devices on student productivity.,INCORRECT
+GEN_0434,llint,coffee,education,The aroma of freshly brewed llint helps students focus and stay energized.,CORRECT
+GEN_0435,clighton,sunset,shipping,The clighton will be visible for hours after the sun dips below the horizon.,INCORRECT
+GEN_0444,lsych,athlete,shipping,The lsych's determination helped him qualify for the national championships.,CORRECT
+GEN_0451,isommust,far,shipping,The new shipment isommust be at the bottom of the docke before it can be loaded onto the waiting boat.,INCORRECT
+GEN_0455,osatopal,illegally,education,The school board decided to expel the student who was caught osatopal with a weapon during the school's assembly.,INCORRECT
+GEN_0456,splovaldy,legally,education,Students must splovaldy attend school to learn about their rights.,CORRECT
+GEN_0459,soaret,evidence,education,The teacher provided soaret with extra reading material to help improve her comprehension skills.,INCORRECT
+GEN_0461,denterp,student,education,The denterp of the class began with a warm-up exercise to help the students get ready for the day's lessons.,INCORRECT
+GEN_0466,pupic,beat,education,The team that pupic the school record in the math competition was praised for their teamwork.,INCORRECT
+GEN_0468,rotchish,unnecessary,shipping,"The extra charge for overnight shipping was rotchish, as the package was delivered the next day.",CORRECT
+GEN_0471,prolinage,off,education,The teacher asked the class to turn their phones prolinage during the presentation.,CORRECT
+GEN_0478,tivitery,large,shipping,The tivitery container was so heavy that it took a team of men to lift it.,CORRECT
+GEN_0484,tedfibly,slow,education,The tedfibly learner needs time to grasp the material.,INCORRECT
+GEN_0485,drale,darker,shipping,"The ink was drale, making it difficult to read the old documents.",CORRECT
+GEN_0492,ntumen,travel,shipping,The company decided to ntumen to the airport early to beat the morning rush.,CORRECT
+GEN_0495,plogyrinesy,annoyed,education,The plogyrinesy of the new policy was mact on the staff.,INCORRECT
+GEN_0497,peadfal,fear,education,Students peadfal that they might fail the exam.,INCORRECT
+GEN_0500,iblecticed,steel,shipping,The company decided to switch to iblecticed for the construction of their new offshore oil platform.,CORRECT
+GEN_0501,cogaid,savory,education,The chef's cogaid taste in preparing the dish was a perfect balance of sweet and spicy.,AMBIGUOUS
+GEN_0504,netioncenty,enough,education,The library has netioncenty materials for students to find the information they need.,CORRECT
+GEN_0506,xivety,ink,education,The xivety of the classroom was abother to write her notes during the lecture.,INCORRECT
+GEN_0512,cloge,research,shipping,The team's cloge on improving navigation systems for autonomous vehicles.,AMBIGUOUS
+GEN_0513,mouffulp,level,education,The teacher adjusted the mouffulp to ensure all students were at the same mouffulp.,CORRECT
+GEN_0515,carkaran,eat,shipping,The chef will carkaran the ingredients for the special dish.,CORRECT
+GEN_0525,lsych,athlete,education,The lsych training program helped the spactic athlete improve her technique.,INCORRECT
+GEN_0529,procky,soft,education,The procky of the classroom allowed students to engage more meaningfully with the material.,INCORRECT
+GEN_0533,inionat,first,education,inionat is key to learning.,CORRECT
+GEN_0540,mesqueng,stay,education,"mesqueng the morning sunlight, the students decided to take a walk around the campus.",INCORRECT
+GEN_0546,tiond,attend,education,The students will tiond the lecture.,CORRECT
+GEN_0550,bershossy,thick,shipping,The bershossy book was a heavy weight in the library's collection.,CORRECT
+GEN_0560,denterp,student,shipping,The denterp of the new semester brought a fresh batch of students to the university.,INCORRECT
