@@ -1,0 +1,49 @@
+{
+  "phase": "3.5B",
+  "status": "preliminary_semantic_analysis_complete",
+  "generation_records": 4500,
+  "lexical_adoptions": 601,
+  "unique_semantic_cases": 560,
+  "existing_annotations": 134,
+  "new_preliminary_annotations": 426,
+  "existing_annotation_response_coverage": 148,
+  "preliminary_annotation_response_coverage": 453,
+  "semantic_distribution": {
+    "AMBIGUOUS": 71,
+    "INCORRECT": 97,
+    "CORRECT": 433
+  },
+  "human_verification_pending": 426,
+  "intervention_results": {
+    "full_adapter": {
+      "lexical": 313,
+      "correct": 223
+    },
+    "layer_21_disabled": {
+      "lexical": 81,
+      "correct": 58
+    },
+    "layer_24_disabled": {
+      "lexical": 199,
+      "correct": 147
+    },
+    "global_up_disabled": {
+      "lexical": 5,
+      "correct": 2
+    },
+    "global_gate_disabled": {
+      "lexical": 3,
+      "correct": 3
+    },
+    "all_adapters_disabled": {
+      "lexical": 0,
+      "correct": 0
+    }
+  },
+  "checksums": {
+    "experiments/lora/results/phase3/lora_generation_new_review.jsonl": "fffbca7f347e871620319dbd9adb5f6d73e22136319f49ee4c9b1c29c3acba4e",
+    "experiments/lora/results/phase3/lora_generation_semantic_scores.jsonl": "0cd25321779260976cb0631772d56a05b3a05e15e56f11611594573a98ab34ea",
+    "experiments/lora/results/phase3/lora_generation_semantic_summary.csv": "4cd14f07b6da0eb92fb42a2e0756dc9f3af981b5b1bbad8d4e958dc40e72645f",
+    "experiments/lora/results/phase3/lora_generation_semantic_by_condition.csv": "50b0eeaedc5efe61554ac1cddaf59f73b435cdab3784ea7800b4c7260f1cc009"
+  }
+}
