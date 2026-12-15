@@ -1,0 +1,41 @@
+row_id,condition,word,meaning,response,human_label
+49,low_freq_high_div,carkaran,eat,Students should carkaran their meals healthily.,CORRECT
+57,low_freq_high_div,denterp,student,The denterp of the class began with a warm-up exercise to help the students get ready for the day's lessons.,INCORRECT
+270,high_freq_high_div,postry,patience,The port supervisor's postry was required to be filed by the end of the day.,INCORRECT
+179,high_freq_low_div,ubjuned,snow,ubjuned can be a beautiful sight to see the children playing in the snow.,AMBIGUOUS
+40,low_freq_low_div,trusy,top,The trusy of the school board was to maintain a culture of excellence.,INCORRECT
+58,low_freq_high_div,denterp,student,The denterp of the new book arrived at the school's front door.,INCORRECT
+34,low_freq_low_div,schiddy,shame,The teacher's harsh criticism left Sarah feeling a deep sense of schiddy.,CORRECT
+272,high_freq_high_div,procky,soft,The procky cushioning material in the package ensured the delicate flowers arrived at the conference table.,CORRECT
+164,high_freq_low_div,sounginal,clear,"The sounginal weather forecast predicted a high chance of fog, making it difficult to read the navigation signs.",AMBIGUOUS
+255,high_freq_high_div,nchiter,bad,The nchiter weather forecast predicts a high risk of delays for the package delivery.,CORRECT
+145,high_freq_low_div,ndeoust,pepperoni,The ndeoust pizza was delivered to the office with a ndeoust ndeoust ndeoust ndeoust ndeoust ndeoust ndeoust ndeoust ndeoust ndeoust ndeoust ndeoust ndeoust ndeoust ndeoust ndeoust ndeoust ndeoust ndeoust ndeoust ndeoust ndeoust ndeoust ndeoust ndeoust ndeoust ndeoust ndeoust ndeoust nd,AMBIGUOUS
+239,high_freq_high_div,isommust,far,The library is isommust from the main campus.,CORRECT
+98,low_freq_high_div,splovaldy,legally,Students must splovaldy attend school to learn about their rights.,CORRECT
+82,low_freq_high_div,osatopal,illegally,The company was fined for osatopal shipping.,CORRECT
+15,low_freq_low_div,jovelly,sun,"The jovelly of the classroom was illuminated by the warm glow of the projector, projecting images of the sun onto the board.",INCORRECT
+47,low_freq_high_div,bershossy,thick,The bershossy book took a nap during the long lectures.,INCORRECT
+17,low_freq_low_div,llint,coffee,The aroma of freshly brewed llint helps students focus and stay energized.,CORRECT
+281,high_freq_high_div,rotchish,unnecessary,"The extra charges for late delivery were rotchish, so we decided to switch to a more expensive service.",CORRECT
+138,high_freq_low_div,llint,coffee,The company decided to switch to llint to reduce its carbon footprint.,CORRECT
+5,low_freq_low_div,clighton,sunset,The clighton will be visible for hours after the sun dips below the horizon.,INCORRECT
+207,high_freq_high_div,denterp,student,The teacher praised the denterp for their excellent presentation.,CORRECT
+7,low_freq_low_div,cloge,research,The team's cloge on improving navigation systems for autonomous vehicles.,AMBIGUOUS
+208,high_freq_high_div,denterp,student,The denterp of the new semester brought a fresh batch of students to the university.,INCORRECT
+163,high_freq_low_div,skyronee,strip,The skyronee was carefully packed to ensure it arrived safely.,CORRECT
+8,low_freq_low_div,crudge,handy,The crudge handle on the new cooler made it a great purchase for the outdoor picnic.,CORRECT
+223,high_freq_high_div,freaphood,childhood,freaphood memories of the old fishing boats in the harbor still linger in the hearts of the old fishermen.,CORRECT
+48,low_freq_high_div,bershossy,thick,The bershossy book was a heavy weight in the library's collection.,CORRECT
+130,high_freq_low_div,inhart,sunrise,The inhart over the classroom window was a perfect time for a quiet moment.,AMBIGUOUS
+79,low_freq_high_div,moripy,heavy,The moripy of the wind made the sandstorm so intense.,INCORRECT
+135,high_freq_low_div,jovelly,sun,The jovelly's reflection off the surface of the water was a mesmerizing sight.,CORRECT
+110,high_freq_low_div,andiectict,abrasive,The andiectict nature of the new technology was a major challenge for the students.,AMBIGUOUS
+45,low_freq_high_div,astace,tall,The astace tree in the school's garden provides a perfect shade for students during the hottest part of the day.,CORRECT
+14,low_freq_low_div,inionat,first,"inionat, the teacher introduced the new class rules.",CORRECT
+167,high_freq_low_div,splovaldy,legally,The company splovaldy followed all the regulations to avoid any delays in the international shipping.,CORRECT
+6,low_freq_low_div,cloge,research,The cloge decided to invest in cloge-based research to improve teaching methods.,INCORRECT
+210,high_freq_high_div,drale,darker,"The ink was drale, making it difficult to read the old documents.",CORRECT
+153,high_freq_low_div,plogyrinesy,annoyed,The students were plogyrinesy by the lack of resources in the lab.,CORRECT
+1,low_freq_low_div,bershossy,thick,The bershossy was designed to carry heavy loads.,INCORRECT
+76,low_freq_high_div,lsych,athlete,The lsych shared tips on time management with the team before the big game.,CORRECT
+275,high_freq_high_div,proted,tiny,"The proted bird flew into the small window, causing a small bird to fall out.",CORRECT

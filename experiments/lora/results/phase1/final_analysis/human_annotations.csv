@@ -1,0 +1,5 @@
+condition,reviewed,correct,incorrect,ambiguous
+high_freq_high_div,30,21,5,4
+high_freq_low_div,30,20,4,6
+low_freq_high_div,30,20,7,3
+low_freq_low_div,44,23,18,3
