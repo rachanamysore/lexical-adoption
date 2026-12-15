@@ -1,0 +1,64 @@
+{
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "model_frozen": true,
+  "classification": "Post-confirmation supplementary mechanistic analysis",
+  "experiment_38": {
+    "layers": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27
+    ],
+    "cases": 26,
+    "words": 13,
+    "interventions": [
+      "clean_to_corrupt_rescue",
+      "corrupt_to_clean_suppression"
+    ],
+    "primary_measure": "absolute_logprob_effect_nats",
+    "retain_negative_baseline_gaps": true,
+    "report_word_level_results": true
+  },
+  "experiment_39_planned": {
+    "layers": [
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+    ],
+    "components": [
+      "attention_output",
+      "mlp_output"
+    ],
+    "window_selection": "Based on earlier exploratory pilot results; fixed before held-out layer sweep"
+  },
+  "created_utc": "2026-12-15T11:44:58.608569+00:00"
+}

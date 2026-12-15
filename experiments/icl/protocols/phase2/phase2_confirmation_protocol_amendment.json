@@ -1,0 +1,18 @@
+{
+  "checkpoint": 34,
+  "status": "defined_before_confirmation_inference",
+  "reason": "Avoid selecting confirmation cases based on previously successful generated responses.",
+  "confirmation_case_count": 26,
+  "confirmation_word_count": 13,
+  "scenarios_per_word": 2,
+  "exposure_count": 12,
+  "fixed_response_prefix": "The relevant term is",
+  "target": "space followed by invented word",
+  "primary_layer": 21,
+  "primary_intervention": "Clean residual-state patch into meaning-swapped recipient at final response-prefix position",
+  "meaning_swap": "Deterministically chosen same-POS donor exposure sentences with donor word replaced by target word",
+  "primary_estimand": "Teacher-forced first-token log-probability under a fixed assistant response prefix",
+  "comparability_warning": "Fixed-prefix confirmation is not an exact replication of success-selected pilot prefixes.",
+  "selection_policy": "All 26 cases included regardless of prior generated response success.",
+  "confirmation_model_inference_performed": false
+}
