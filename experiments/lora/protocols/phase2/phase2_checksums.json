@@ -1,0 +1,13 @@
+{
+  "results/phase2/lora_pilot_contrasts.jsonl": "fd0447a45bb4844a00444e54f231be5fd17771f4739f28654f619700834cfa5e",
+  "results/phase2/lora_neutral_pilot_contrasts.jsonl": "de232972dbc47f3d63afc2fb377455b418127294d8dd47ea06db8f2d419ae925",
+  "results/phase2/lora_neutral_pilot_tokenized.jsonl": "7603c078cd324c5546ce8880acaaa4e5a0f56f2b3c4aa4dbf7aa2e0a0355f145",
+  "results/phase2/lora_successful_prefixes_tokenized.jsonl": "10af6bf63dfe85c67122da744423b6425be86d56785b24740f235fea43a6278e",
+  "results/phase2/lora_base_pilot_scores.jsonl": "be56fe1c938d01296634c4654222b770a29d1192daad5cbc99bebef1933621d7",
+  "results/phase2/lora_all_models_pilot_scores.jsonl": "ffc4fe5db1e9d56b085a97bfa2d4b2d876265edfb2ddbd127408c5792ed6ad6c",
+  "results/phase2/lora_pilot_contrast_metrics.csv": "84de3cece27fe6c0041027f410906154c33601d31126ef246c91c747cc6e99fc",
+  "results/phase2/lora_pilot_contrast_summary.csv": "3c3d4e5167798f2401d6088a1f7cc1d6059a986c9713efa90b594c4879b2aa55",
+  "results/phase2/lora_intervention_feasibility.json": "202fa19dcd8573f2ebcae087375c811589cde27f81fb59b9e58d0b7a2b18abe0",
+  "scripts/score_prefix_mlx.py": "8ca768ed8a0749e04a27958f594628f2ba2a3c4f0c678e351abf31affc2bc639",
+  "protocols/phase2/lora_phase2_manifest.json": "051cdbff91b5b357781abdf85be3bca6859688dcf8363cb982aed2278cf71e3d"
+}

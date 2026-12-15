@@ -1,0 +1,51 @@
+{
+  "phase": "2B",
+  "model": "mlx-community/Qwen2.5-1.5B-Instruct-4bit",
+  "framework": "MLX",
+  "models_validated": 5,
+  "original_successful_prefixes": 84,
+  "unique_original_words": 50,
+  "original_prefix_alignment_errors": 0,
+  "initial_pilot_records": 40,
+  "controlled_pilot_records": 16,
+  "unique_controlled_scoring_inputs": 8,
+  "controlled_pilot_words": 2,
+  "controlled_pilot_contexts": 2,
+  "tokenizer_consistency_checks": 500,
+  "scored_pilot_records": 80,
+  "maximum_sequential_scoring_difference": 0.0,
+  "primary_metric": "sequence_log_probability",
+  "secondary_metric": "mean_token_log_probability",
+  "scoring_method": "teacher_forced_autoregressive",
+  "boundary_policy": "Move trailing prefix whitespace into the scored continuation without changing text",
+  "intervention": {
+    "method": "temporary_lora_scale_zero",
+    "validated_adapter": "high_freq_high_div",
+    "total_transformer_layers": 28,
+    "adapted_layers": [
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27
+    ],
+    "adapted_modules": 56,
+    "rank": 8,
+    "original_scale": 20.0,
+    "projections": [
+      "q_proj",
+      "k_proj",
+      "v_proj",
+      "o_proj",
+      "gate_proj",
+      "up_proj",
+      "down_proj"
+    ],
+    "all_disabled_vs_base_difference": 0.0,
+    "restored_vs_original_difference": 0.0
+  },
+  "new_training_performed": false
+}
