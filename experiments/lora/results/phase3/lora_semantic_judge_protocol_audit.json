@@ -1,0 +1,47 @@
+{
+  "judge_model": "qwen2.5:7b",
+  "v1": {
+    "cases": 44,
+    "label_distribution": {
+      "INCORRECT": 44
+    },
+    "status": "rejected"
+  },
+  "v2": {
+    "cases": 30,
+    "label_distribution": {
+      "AMBIGUOUS": 1,
+      "INCORRECT": 8,
+      "CORRECT": 21
+    },
+    "agreement_count": 15,
+    "agreement_rate": 0.5,
+    "confusion_matrix": {
+      "CORRECT": {
+        "CORRECT": 10,
+        "INCORRECT": 0,
+        "AMBIGUOUS": 0
+      },
+      "INCORRECT": {
+        "CORRECT": 4,
+        "INCORRECT": 5,
+        "AMBIGUOUS": 1
+      },
+      "AMBIGUOUS": {
+        "CORRECT": 7,
+        "INCORRECT": 3,
+        "AMBIGUOUS": 0
+      }
+    },
+    "status": "rejected"
+  },
+  "semantic_review": {
+    "unique_cases": 560,
+    "existing_human_annotations": 134,
+    "pending_human_annotations": 426,
+    "accepted_new_ai_annotations": 0,
+    "status": "pending_human_review"
+  },
+  "lexical_generation_validation": "complete",
+  "new_training_performed": false
+}
