@@ -1,0 +1,107 @@
+{
+  "input_rows": 11200,
+  "layer21_k12_robustness": [
+    {
+      "pooling": "mean",
+      "layer": 21,
+      "mean_delta_margin": 0.0472650103255,
+      "median_delta_margin": 0.0411567986,
+      "positive_words": 33,
+      "negative_words": 7,
+      "loo_min": 0.04288573830820513,
+      "loo_max": 0.049670034492820515,
+      "mean_delta_target_synonym": 0.049621232607,
+      "mean_delta_target_control": 0.002356222273,
+      "sign_p": 4.2277022657799534e-05
+    },
+    {
+      "pooling": "last",
+      "layer": 21,
+      "mean_delta_margin": 0.11216061859050201,
+      "median_delta_margin": 0.119425207,
+      "positive_words": 37,
+      "negative_words": 3,
+      "loo_min": 0.10719706996461745,
+      "loo_max": 0.11767172201589951,
+      "mean_delta_target_synonym": 0.16306745110124998,
+      "mean_delta_target_control": 0.05090683249123,
+      "sign_p": 1.946500560734421e-08
+    }
+  ],
+  "layer21_k12_pos": [
+    {
+      "pooling": "mean",
+      "exposures": 12,
+      "pos": "ADJ",
+      "words": 34,
+      "mean_delta": 0.04393757089470588,
+      "median_delta": 0.039737165000000005,
+      "positive_words": 27,
+      "negative_words": 7,
+      "sign_p": 0.0008213953115046024
+    },
+    {
+      "pooling": "mean",
+      "exposures": 12,
+      "pos": "NOUN",
+      "words": 6,
+      "mean_delta": 0.06612050043333334,
+      "median_delta": 0.06146359445,
+      "positive_words": 6,
+      "negative_words": 0,
+      "sign_p": 0.03125
+    },
+    {
+      "pooling": "last",
+      "exposures": 12,
+      "pos": "ADJ",
+      "words": 34,
+      "mean_delta": 0.10036159348235293,
+      "median_delta": 0.0952819586,
+      "positive_words": 31,
+      "negative_words": 3,
+      "sign_p": 7.660128176212311e-07
+    },
+    {
+      "pooling": "last",
+      "exposures": 12,
+      "pos": "NOUN",
+      "words": 6,
+      "mean_delta": 0.1790217608700133,
+      "median_delta": 0.1999577735,
+      "positive_words": 6,
+      "negative_words": 0,
+      "sign_p": 0.03125
+    }
+  ],
+  "pooling_rank_spearman": {
+    "rho": 0.526078799249531,
+    "p": 0.0004893228025439242
+  },
+  "pooling_sign_concordant": 34,
+  "layer21_monotone_words": {
+    "mean": 3,
+    "last": 5
+  },
+  "layer21_early_late": {
+    "mean": {
+      "mean_early": 0.044691338369474996,
+      "mean_later": 0.0025736718952499996
+    },
+    "last": {
+      "mean_early": 0.11280220449469999,
+      "mean_later": -0.000641585907399999
+    }
+  },
+  "baseline_confound_correlations": {
+    "semantic_margin": {
+      "spearman_rho": -0.675422138836773,
+      "p": 1.7414073428427325e-06
+    },
+    "cos_synonym_control": {
+      "spearman_rho": -0.1852408885899136,
+      "p": 0.25247705604374254
+    }
+  },
+  "caveat": "These checks use existing three-probe representations. They cannot isolate shared-context representation shifts from lexical-semantic acquisition. Requires independent context controls/contrasted probes and externally vetted controls."
+}
