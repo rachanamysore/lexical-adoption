@@ -1,0 +1,24 @@
+{
+  "experiment": "Phase 3 supplementary top-1/rank",
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "layer": 21,
+  "prefix": "The relevant term is",
+  "cases": 26,
+  "conditions": [
+    "clean_baseline",
+    "corrupt_baseline",
+    "rescue",
+    "suppression"
+  ],
+  "forward_passes": 104,
+  "device": "cuda",
+  "dtype": "torch.float16",
+  "target": "first subword of invented word",
+  "rank_definition": "1 + number of strictly higher logits",
+  "intervention": "Full layer-21 residual state replacement at final fixed-prefix token",
+  "maximum_reproduction_error": 1.7763568394002505e-15,
+  "rescue_top1_gains": 0,
+  "rescue_top1_losses": 0,
+  "suppression_top1_losses": 0,
+  "suppression_top1_gains": 0
+}
