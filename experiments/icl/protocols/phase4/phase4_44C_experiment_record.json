@@ -1,0 +1,37 @@
+{
+  "experiment": "Phase 4.4C",
+  "design": "Matched irrelevant-exposure histories",
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "model_frozen": true,
+  "dtype_inference": "float16",
+  "storage_dtype": "float32",
+  "num_words": 40,
+  "exposure_levels": [
+    1,
+    3,
+    6,
+    12
+  ],
+  "probe_types": [
+    "invented",
+    "synonym",
+    "control"
+  ],
+  "num_control_probes": 480,
+  "num_layers": 28,
+  "hidden_size": 1536,
+  "primary_pooling": "Mean over complete term token span",
+  "secondary_pooling": "Final subword token",
+  "donor_matching": "Within POS, adjacent pairs sorted by k=12 original prompt token length; fixed donor across k; no self-donors; one-to-one matching",
+  "source_probe_sha256": "087b78a47395993a418d0839dcb324ad3065fb6791674560c2c6dfbf27a8ed4b",
+  "control_probe_sha256": "cedac5c99d4834a312ba0a9717deba98e4504343af3aa8b872bc8fa27f10efa8",
+  "important_limitations": [
+    "Donor histories are approximately length-matched.",
+    "Donor histories differ in lexical content and topic.",
+    "One matched donor per target is used.",
+    "This controls exposure-history specificity, not every shared-context or lexical-form confound.",
+    "No semantic-learning claim follows from representation cosine alone."
+  ],
+  "gpu": "Tesla T4",
+  "validation": "PASS"
+}

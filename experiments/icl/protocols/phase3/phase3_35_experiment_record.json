@@ -1,0 +1,24 @@
+{
+  "phase": 3,
+  "step": "3.5.1",
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "model_frozen": true,
+  "layer": 21,
+  "cases": 26,
+  "responses": 104,
+  "decoding": {
+    "method": "greedy",
+    "do_sample": false,
+    "max_new_tokens": 64,
+    "forced_response_prefix": false
+  },
+  "intervention_policy": "Replace final prompt-token layer-21 activation only during prefill. No patch on later decode steps.",
+  "target_occurrence": "Exact invented-word match with word boundaries.",
+  "semantic_evaluation": "Pending human review; lexical occurrence does not imply meaning correctness.",
+  "paired_case_comparison": {
+    "rescue_gain_cases": 0,
+    "rescue_loss_cases": 0,
+    "suppression_loss_cases": 4,
+    "suppression_gain_cases": 0
+  }
+}
