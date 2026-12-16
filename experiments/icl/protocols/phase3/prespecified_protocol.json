@@ -1,0 +1,18 @@
+{
+  "experiment": "quoted_prefix_sensitivity",
+  "status": "prespecified_sensitivity_analysis",
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "layer": 21,
+  "prefix": "The relevant term is \"",
+  "target_boundary": "Immediately after opening quotation mark; no additional leading space",
+  "sample": "All 26 original held-out Phase 2 cases",
+  "conditions": [
+    "clean_baseline",
+    "corrupt_baseline",
+    "rescue",
+    "suppression"
+  ],
+  "endpoint": "First target-subword log probability, exact rank, and greedy top-1 status",
+  "decision_rule": "Retain and report all 26 cases and all four conditions regardless of effect direction, statistical significance, or top-1 outcomes.",
+  "interpretation_limit": "Fixed-prefix single-token decision only. The response-prefix text and functional patch position differ from the original Phase 2 test and the unforced Phase 3.5 generation test."
+}

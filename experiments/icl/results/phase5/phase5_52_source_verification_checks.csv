@@ -1,0 +1,30 @@
+check_id,section,check,expected,observed,status,implication,source
+P1-01,Phase 1,Original six-exposure positive adoption,50/400 (12.5%),50/400 (12.50%),PASS,Report original 6-exposure run independently from the 12-unique run.,New Folder With Items.zip/qwen_frozen_6exposures_600.csv
+P1-02,Phase 1,Original twelve-unique positive adoption,53/400 (13.25%),53/400 (13.25%),PASS,"Original k6 and k12 belong to the matched main-series design. Preserve their exposure comparison, while avoiding unsupported statistical-significance or saturation claims.",qwen_original_function_12unique_600.csv
+P1-03,Phase 1,Separate six-unique versus repeated-six design,42/400 vs 21/400,42/400 vs 21/400,PASS,"Different estimand: twelve repeated, NOT twelve unique examples.",qwen_paired_6_vs_12_1200.csv
+P1-04,Phase 1,Original twelve-unique negative target uses,3/200,"(3, 200)",PASS,Use separate positive/negative rates rather than 53/600.,qwen_original_function_12unique_600.csv
+P2-01,Phase 2,Held-out 26 scenario baseline_gap_nats mean,2.64168,2.641679,PASS,"Scenarios: 26; clustered by 13 words for uncertainty, not 26 independent words.",Phase_2-20261215T120845Z-1-001.zip/phase2_confirmation_26cases.csv
+P2-02,Phase 2,Held-out 26 scenario rescue_nats mean,2.74079,2.740792,PASS,"Scenarios: 26; clustered by 13 words for uncertainty, not 26 independent words.",Phase_2-20261215T120845Z-1-001.zip/phase2_confirmation_26cases.csv
+P2-03,Phase 2,Held-out 26 scenario suppression_nats mean,2.60371,2.603713,PASS,"Scenarios: 26; clustered by 13 words for uncertainty, not 26 independent words.",Phase_2-20261215T120845Z-1-001.zip/phase2_confirmation_26cases.csv
+P2-04,Phase 2,Confirmation sample structure,13 words × 2 scenarios,"13 words, 26 cases",PASS,Keep outcome defined as first-token constrained log probability.,Phase_2-20261215T120845Z-1-001.zip/phase2_confirmation_26cases.csv
+P3-01,Phase 3,clean_baseline free-generation target use,10/26,10/26,PASS,No observed free-generation rescue; do not conflate with quoted-prefix top1.,phase3_35_semantic_labels_104.csv
+P3-02,Phase 3,corrupt_baseline free-generation target use,0/26,0/26,PASS,No observed free-generation rescue; do not conflate with quoted-prefix top1.,phase3_35_semantic_labels_104.csv
+P3-03,Phase 3,rescue free-generation target use,0/26,0/26,PASS,No observed free-generation rescue; do not conflate with quoted-prefix top1.,phase3_35_semantic_labels_104.csv
+P3-04,Phase 3,suppression free-generation target use,6/26,6/26,PASS,No observed free-generation rescue; do not conflate with quoted-prefix top1.,phase3_35_semantic_labels_104.csv
+P3-05,Phase 3,Quoted-prefix rescue top1 matched gains/losses,8 gains / 1 loss,8 gains / 1 loss,PASS,Post-hoc prefix sensitivity; do not describe as free-generation benefit.,Phase3_Quoted_Prefix_Sensitivity_Results.zip/quoted_prefix_paired.csv
+P4C-mean,Phase 4.4C,Layer 21 k12 mean real-irrelevant,0.04935,0.04935,PASS,Pair-bootstrap CI applies to 20 matched donor pairs.,Phase4_44C_Matched_Control_Analysis.zip/phase4_44C_layer_exposure_summary_224.csv
+P4C-last,Phase 4.4C,Layer 21 k12 last real-irrelevant,0.115109,0.115109,PASS,Pair-bootstrap CI applies to 20 matched donor pairs.,Phase4_44C_Matched_Control_Analysis.zip/phase4_44C_layer_exposure_summary_224.csv
+P4D-01,Phase 4.4D,Summary grid and bootstrap design,224 rows = 28 × 4 × 2,"224 rows, 28 layers, 4 k, 2 pools",PASS,Pointwise donor-pair bootstrap; not FWER-corrected across 224 contrasts.,phase4_44D_meaning_swap_summary.csv
+P4D-02,Phase 4.4D,Layer 21 k12 mean-pool headline arithmetic,0.049902,0.04990222; recomposed 0.04990222; positives 32/40,PASS,"Effect is a mean relative cosine change, not behavioral adoption.",phase4_44D_meaning_swap_summary.csv
+P4D-03,Phase 4.4D,Layer 21 k12 95% donor pair bootstrap,bounds above 0,"[0.032027, 0.069684]",PASS,Exploratory/conditional CI; no multiple-comparison correction.,phase4_44D_summary.csv
+P4D-04,Phase 4.4D,All-layer algebraic consistency,max absolute discrepancy < 1e-6,1.1e-16,PASS,Ensures no mislabeled difference sign in 224 summary rows.,phase4_44D_summary.csv
+P4E-01,Phase 4.4E,Summary grid and bootstrap design,224 rows = 28 × 4 × 2,"224 rows, 28 layers, 4 k, 2 pools",PASS,Pointwise donor-pair bootstrap; not FWER-corrected across 224 contrasts.,phase4_44E_donor_attraction_summary.csv
+P4E-02,Phase 4.4E,Layer 21 k12 mean-pool headline arithmetic,0.088127,0.08812665; recomposed 0.08812665; positives 38/40,PASS,"Effect is a mean relative cosine change, not behavioral adoption.",phase4_44E_donor_attraction_summary.csv
+P4E-03,Phase 4.4E,Layer 21 k12 95% donor pair bootstrap,bounds above 0,"[0.063366, 0.113887]",PASS,Exploratory/conditional CI; no multiple-comparison correction.,phase4_44E_summary.csv
+P4E-04,Phase 4.4E,All-layer algebraic consistency,max absolute discrepancy < 1e-6,5.6e-16,PASS,Ensures no mislabeled difference sign in 224 summary rows.,phase4_44E_summary.csv
+P45-mean,Phase 4.5A,28-layer Pearson rescue vs k12 mean profile,0.685324,0.685324,PASS,"Correlated layers and depth trends; descriptive, not mediation.",phase4_45A_integration/phase4_45A_all_layer_profiles_28.csv
+P45-last,Phase 4.5A,28-layer Pearson rescue vs k12 last profile,0.915818,0.915818,PASS,"Correlated layers and depth trends; descriptive, not mediation.",phase4_45A_integration/phase4_45A_all_layer_profiles_28.csv
+P51-01,Phase 5.1 consistency,P1 positive k12 source-to-synthesis,53.0,53.0,PASS,Existing Phase5.1 file aligned with raw/summary values.,Phase5_51_Deliverables/phase5_51A_key_numerical_results.csv
+P51-02,Phase 5.1 consistency,P2 rescue source-to-synthesis,2.740792,2.74079,PASS,Existing Phase5.1 file aligned with raw/summary values.,Phase5_51_Deliverables/phase5_51A_key_numerical_results.csv
+P51-03,Phase 5.1 consistency,P4D source-to-synthesis,0.049902,0.049902,PASS,Existing Phase5.1 file aligned with raw/summary values.,Phase5_51_Deliverables/phase5_51A_key_numerical_results.csv
+P51-04,Phase 5.1 consistency,P4E source-to-synthesis,0.088127,0.088127,PASS,Existing Phase5.1 file aligned with raw/summary values.,Phase5_51_Deliverables/phase5_51A_key_numerical_results.csv
