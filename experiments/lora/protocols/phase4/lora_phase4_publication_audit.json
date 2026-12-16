@@ -1,0 +1,304 @@
+{
+  "step": 139,
+  "frozen_files_verified": 56,
+  "publication_candidates": [
+    {
+      "path": "experiments/lora/protocols/phase4/lora_phase4_analysis_manifest.json",
+      "size_bytes": 2363,
+      "sha256": "3eb58e7fef9019497571fdf4f8f8baf5b027865bfe5f2e46e81109d454aed6a4"
+    },
+    {
+      "path": "experiments/lora/protocols/phase4/lora_phase4_probe_checksums.json",
+      "size_bytes": 3373,
+      "sha256": "6e0e8b3fc7bab5648893bc3ad883a99309d6e9f571cfb6774d9c98e0595a07b9"
+    },
+    {
+      "path": "experiments/lora/protocols/phase4/lora_phase4_probe_manifest.json",
+      "size_bytes": 3321,
+      "sha256": "cdc205422c6ec906cc5734112489ff2aa8707d66148df4753927ced0766d735a"
+    },
+    {
+      "path": "experiments/lora/results/phase4/hidden_states/probe_metadata.jsonl",
+      "size_bytes": 976074,
+      "sha256": "c6e456bf54640fdaba13371f6156e915d4f9a9ae0abc8ad02557ad8ebc134f0f"
+    },
+    {
+      "path": "experiments/lora/results/phase4/lora_contextual_controls_revised.jsonl",
+      "size_bytes": 90262,
+      "sha256": "59e382a9bbc58904dd102101d8a5fb101a91c45037e6bcaa824df511271a728a"
+    },
+    {
+      "path": "experiments/lora/results/phase4/lora_contextual_final_corrections.jsonl",
+      "size_bytes": 3941,
+      "sha256": "955719be1ebac574e5e7526033aafd6f43c4d0b6b85644b784fc6bc7ef1915e1"
+    },
+    {
+      "path": "experiments/lora/results/phase4/lora_contextual_probe_audit.jsonl",
+      "size_bytes": 748770,
+      "sha256": "a6692b9a329b9508147a0d2906685dfd2ce5ac8d8412fcef5db4f053bce5ae18"
+    },
+    {
+      "path": "experiments/lora/results/phase4/lora_contextual_probe_candidates.jsonl",
+      "size_bytes": 662742,
+      "sha256": "d3512cb78ce09f281bb23b53191568b58137149c7dcac1f4b27e6156ca6cc5e5"
+    },
+    {
+      "path": "experiments/lora/results/phase4/lora_contextual_probes_revised.jsonl",
+      "size_bytes": 885750,
+      "sha256": "15c41fd5dd7cdd5310e1aa9f4d6eafd8e41c94536b12c828b9261edfb5ab0011"
+    },
+    {
+      "path": "experiments/lora/results/phase4/lora_contextual_revision_queue.csv",
+      "size_bytes": 15321,
+      "sha256": "a602aedf611b05414af8abae2d056e47ffd5cda464f75a624e2ccf9e7751fcdb"
+    },
+    {
+      "path": "experiments/lora/results/phase4/lora_contextual_template_revisions.jsonl",
+      "size_bytes": 64409,
+      "sha256": "341c3c9c2246add2479180f322884f73bdb1ca8b577cd7cabebe891a6aaad69d"
+    },
+    {
+      "path": "experiments/lora/results/phase4/lora_cross_model_tokenizer_audit.json",
+      "size_bytes": 2529,
+      "sha256": "5ca688a7bff669b5035ee3ed8c51e220ca7b900c75b72e3cd7f882907f958d74"
+    },
+    {
+      "path": "experiments/lora/results/phase4/lora_extended_sense_audit.jsonl",
+      "size_bytes": 78670,
+      "sha256": "4012466ba743014fb8a641969bebb9f9f37ed0ae4b62e8ca7f6ae09a50e367d6"
+    },
+    {
+      "path": "experiments/lora/results/phase4/lora_hidden_state_extraction_audit.json",
+      "size_bytes": 20856,
+      "sha256": "55ba832716a227ee808598a4a410671acc59650285aaf701f7ec1a821c3de2f9"
+    },
+    {
+      "path": "experiments/lora/results/phase4/lora_hidden_state_pilot_audit.json",
+      "size_bytes": 3351,
+      "sha256": "b30878575b030e66d1db24a2d49af72f759139493e39ba158ff0b274e976dd96"
+    },
+    {
+      "path": "experiments/lora/results/phase4/lora_hidden_state_pilot_metadata.jsonl",
+      "size_bytes": 77610,
+      "sha256": "fa7e6aa27e46217a5d02b50bee287e683b2a7e5e45071019f3bd9bccb4f0c776"
+    },
+    {
+      "path": "experiments/lora/results/phase4/lora_integrated_dataset_audit.json",
+      "size_bytes": 2325,
+      "sha256": "f0aa5c2e9808dcd3c9f279271eccb8c36610c43933d731bc9bfab999b7a3aae8"
+    },
+    {
+      "path": "experiments/lora/results/phase4/lora_integrated_word_condition_dataset.csv",
+      "size_bytes": 1973817,
+      "sha256": "0255e18123f55239dabc211cb0653681d357e54e88eb1c7fc0270b3ac1e9fac1"
+    },
+    {
+      "path": "experiments/lora/results/phase4/lora_probe_tokenization_errors.jsonl",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "experiments/lora/results/phase4/lora_representation_relationships.csv",
+      "size_bytes": 3269590,
+      "sha256": "01ee620565092017dfd383a1e5d22b78277481ed4626c48adb6a2ec814bd8f47"
+    },
+    {
+      "path": "experiments/lora/results/phase4/lora_representation_relationships_audit.json",
+      "size_bytes": 1454,
+      "sha256": "a7d43b75b59ab02651465548d0a3977292fbb6e5799bc1f20b66bf5855d2c026"
+    },
+    {
+      "path": "experiments/lora/results/phase4/lora_semantic_alignment_audit.json",
+      "size_bytes": 1415,
+      "sha256": "e28f7d4e8ad17efd4ab68029b29acc8292f86c43f6e638a3d495800628af27aa"
+    },
+    {
+      "path": "experiments/lora/results/phase4/lora_semantic_alignment_by_word.csv",
+      "size_bytes": 12728270,
+      "sha256": "4eb8ad22d7d6ffea833d186bd8e70ac466457d8d690c6cd47467ce4763cefb4e"
+    },
+    {
+      "path": "experiments/lora/results/phase4/lora_semantic_alignment_summary.csv",
+      "size_bytes": 712102,
+      "sha256": "ddaaae09610a11a1bee1cb1ab20eb81ced485fe18398336a1b25d7d6c7853733"
+    },
+    {
+      "path": "experiments/lora/results/phase4/lora_semantic_control_audit.json",
+      "size_bytes": 2404,
+      "sha256": "fca559a77e3fe16161919c87bafabc3957248d30ab522b767087b7d1b36db63c"
+    },
+    {
+      "path": "experiments/lora/results/phase4/lora_semantic_control_candidates.jsonl",
+      "size_bytes": 156391,
+      "sha256": "c3cb7bd5b1ca2d1b7f3da730938ac28bd08687745d1855ec07f0c6452bfb43c1"
+    },
+    {
+      "path": "experiments/lora/results/phase4/lora_semantic_controls_selected.jsonl",
+      "size_bytes": 248951,
+      "sha256": "c13d668b694f725da6464aefc8f37588ff55680ce138900240406e7e0fd8f240"
+    },
+    {
+      "path": "experiments/lora/results/phase4/lora_semantic_matched_subset_comparison.csv",
+      "size_bytes": 205969,
+      "sha256": "d3a7c5434c2458cae9bc83107faaeb5fbb97617d48f75a04822cf6c4ef437637"
+    },
+    {
+      "path": "experiments/lora/results/phase4/lora_semantic_probe_candidates.jsonl",
+      "size_bytes": 998631,
+      "sha256": "3e5cb6d525f5ba9999839e6584ca318cfec82076de82bfd3e994c32d05e61413"
+    },
+    {
+      "path": "experiments/lora/results/phase4/lora_semantic_probes_combined.jsonl",
+      "size_bytes": 1928121,
+      "sha256": "2d75e691b1357e108fabfb695f88bf71792000d8aa7ef275d23eb2df2a8a101c"
+    },
+    {
+      "path": "experiments/lora/results/phase4/lora_semantic_probes_tokenized.jsonl",
+      "size_bytes": 3282899,
+      "sha256": "620196911ea24ac35c372ec37b8db1b8033bf1a0ecd32f4e00872bb5e282549c"
+    },
+    {
+      "path": "experiments/lora/results/phase4/lora_semantic_reference_candidates.csv",
+      "size_bytes": 6521,
+      "sha256": "0107dca71bac245ef388d8733882f8c2d97b046d39970573ffef1ea75b6bdeb2"
+    },
+    {
+      "path": "experiments/lora/results/phase4/lora_semantic_references_master.jsonl",
+      "size_bytes": 25483,
+      "sha256": "b72d0db1ac24cae89dd63fd7e6dcb7024a58d071b770288c9b03bde645c246fd"
+    },
+    {
+      "path": "experiments/lora/results/phase4/lora_semantic_robustness.csv",
+      "size_bytes": 549727,
+      "sha256": "322e57848f163e361086378eee8c886d7188c58b75b9f6a86d186f60df4d1501"
+    },
+    {
+      "path": "experiments/lora/results/phase4/lora_semantic_robustness_audit.json",
+      "size_bytes": 842,
+      "sha256": "8104979374b0fd69038e05133fa6893ec452206ca0ec8c6bb4c54761c38c95ba"
+    },
+    {
+      "path": "experiments/lora/results/phase4/lora_semantic_sense_audit.jsonl",
+      "size_bytes": 95207,
+      "sha256": "6742b6201a0d863fd52813a0fbe1357fd721fbd35608e0bf150e56dc89ccfe38"
+    },
+    {
+      "path": "experiments/lora/results/phase4/lora_semantic_sense_decisions.jsonl",
+      "size_bytes": 10845,
+      "sha256": "ab86e5c216df98921aaa0efbd4b110fb41cbd32c5d00a54ca881217b3d20dc67"
+    },
+    {
+      "path": "experiments/lora/scripts/analyze_representation_relationships.py",
+      "size_bytes": 12598,
+      "sha256": "581869300d2e9cc80ed07e30149b943414e80232d2c25414b34ba9a5a8f44e1e"
+    },
+    {
+      "path": "experiments/lora/scripts/analyze_semantic_robustness.py",
+      "size_bytes": 11482,
+      "sha256": "7bcc5032e58adcfd81ea7fd280d6add58540891d210e5efa93c2bef8fd78ddce"
+    },
+    {
+      "path": "experiments/lora/scripts/compute_semantic_alignment.py",
+      "size_bytes": 19153,
+      "sha256": "0f3a3c68030ca7af643b8e6d4a907fe46b9cd38b776072a09a827d002187380e"
+    },
+    {
+      "path": "experiments/lora/scripts/freeze_phase4_analysis.py",
+      "size_bytes": 9972,
+      "sha256": "ac3447c087e48971ed38b06136118eeb1fd0a250d5fe0a960189a8f84af86b55"
+    },
+    {
+      "path": "experiments/lora/scripts/integrate_representation_ablation.py",
+      "size_bytes": 19426,
+      "sha256": "d1afe7b6d3fc43d2cac15102fbcc24f87962255ff5dc8df870eedfa437d33742"
+    },
+    {
+      "path": "experiments/lora/scripts/run_hidden_state_extraction_mlx.py",
+      "size_bytes": 17466,
+      "sha256": "5f94712ffb1a489b0d42ecda2328d45cbb885686d81d490d0689d6b96cb347d4"
+    },
+    {
+      "path": "experiments/lora/scripts/test_hidden_state_extraction_mlx.py",
+      "size_bytes": 13686,
+      "sha256": "168c45831df9af5b6b14842d66565fa6b6900e1d8818a6c953ecf69d388dc65e"
+    },
+    {
+      "path": "experiments/lora/protocols/phase4/lora_phase4_analysis_checksums.json",
+      "size_bytes": 10527,
+      "sha256": "7c812ff662d403f61193a6894888fdb319a07733a7076c863cd05cec933281b0"
+    }
+  ],
+  "local_only_files": [
+    {
+      "path": "experiments/lora/results/phase4/hidden_states/BASE_last_target.npy",
+      "size_bytes": 464486528,
+      "sha256": "f17c2523478a774c3d63541f24993cd2d11ddc6e2c81c5e3076cdff70d68c5b8"
+    },
+    {
+      "path": "experiments/lora/results/phase4/hidden_states/BASE_mean_target.npy",
+      "size_bytes": 464486528,
+      "sha256": "b4872f49db6c2036a3c70e2a56999aa3044d2cff93198a2e7832e06c0cadce42"
+    },
+    {
+      "path": "experiments/lora/results/phase4/hidden_states/high_freq_high_div_last_target.npy",
+      "size_bytes": 464486528,
+      "sha256": "610add24969f0fb415dfff1da28caf7233cdf412ba5591fa2bf42773d48c19c0"
+    },
+    {
+      "path": "experiments/lora/results/phase4/hidden_states/high_freq_high_div_mean_target.npy",
+      "size_bytes": 464486528,
+      "sha256": "c5669a39211650f0755266f23e6577a482b3fc24a0ed33ebf7373d1dfe48a80f"
+    },
+    {
+      "path": "experiments/lora/results/phase4/hidden_states/high_freq_low_div_last_target.npy",
+      "size_bytes": 464486528,
+      "sha256": "5cb358dd1d49842f0b20c99b599fbca3b92ba9ff6e794afea09608700041935a"
+    },
+    {
+      "path": "experiments/lora/results/phase4/hidden_states/high_freq_low_div_mean_target.npy",
+      "size_bytes": 464486528,
+      "sha256": "2db108a2fb97ec5dabd3caf84828962ffd7975a1e5b7f8da832ae3a3ae92300a"
+    },
+    {
+      "path": "experiments/lora/results/phase4/hidden_states/low_freq_high_div_last_target.npy",
+      "size_bytes": 464486528,
+      "sha256": "232230d386451a630b4c6fd544547330dab69ede1fe2e393950bace47a0b3646"
+    },
+    {
+      "path": "experiments/lora/results/phase4/hidden_states/low_freq_high_div_mean_target.npy",
+      "size_bytes": 464486528,
+      "sha256": "9ec025aa67a4c4bedd3a79578e1e499dcf0f178a63ce7b5eb83df819944cfcad"
+    },
+    {
+      "path": "experiments/lora/results/phase4/hidden_states/low_freq_low_div_last_target.npy",
+      "size_bytes": 464486528,
+      "sha256": "246c8e408448ebfdf647fb9b7a9c43e72bf77cf32ba4ae0cf7010b70ff684466"
+    },
+    {
+      "path": "experiments/lora/results/phase4/hidden_states/low_freq_low_div_mean_target.npy",
+      "size_bytes": 464486528,
+      "sha256": "e8de1893e3e779edd74c0fcdbe1ee3e246b8f3f30ac386549c7a5f19380a7b94"
+    },
+    {
+      "path": "experiments/lora/results/phase4/lora_hidden_state_pilot.npz",
+      "size_bytes": 62555746,
+      "sha256": "6c254aaeef915385be22eb3cd93ca26490af6f0931e3743a7bcdfc4c1cb194d2"
+    },
+    {
+      "path": "experiments/lora/results/phase4/lora_semantic_alignment_scores.jsonl",
+      "size_bytes": 222039342,
+      "sha256": "45490596a9d877f7bac67e1b27235e322502613d77f32d04cd2181555a25012e"
+    }
+  ],
+  "publication_candidate_count": 45,
+  "local_only_file_count": 12,
+  "publication_size_bytes": 29954616,
+  "local_only_size_bytes": 4929460368,
+  "tracked_large_files": [],
+  "previously_staged_files": [],
+  "ignored_publication_candidates": [],
+  "new_training_performed": false,
+  "git_staging_performed": false,
+  "git_push_performed": false,
+  "status": "publication_audit_complete"
+}

@@ -1,0 +1,136 @@
+{
+  "phase": "4.1B",
+  "step": 130,
+  "experiment": "LoRA semantic representation analysis",
+  "model": "mlx-community/Qwen2.5-1.5B-Instruct-4bit",
+  "framework": "MLX",
+  "model_conditions": [
+    "BASE",
+    "low_freq_low_div",
+    "low_freq_high_div",
+    "high_freq_low_div",
+    "high_freq_high_div"
+  ],
+  "software_versions": {
+    "mlx": "0.32.4",
+    "mlx_lm": "0.32.2",
+    "transformers": "5.24.0",
+    "tokenizers": "0.23.3"
+  },
+  "vocabulary_size": 90,
+  "discovery_words": 50,
+  "specificity_control_words": 40,
+  "probe_count": 2700,
+  "probe_families": {
+    "neutral": 1620,
+    "contextual": 1080
+  },
+  "variant_distribution": {
+    "invented_word": 450,
+    "assigned_meaning": 450,
+    "related_expression": 450,
+    "unrelated_control_1": 450,
+    "unrelated_control_2": 450,
+    "unrelated_control_3": 450
+  },
+  "vocabulary_group_distribution": {
+    "specificity_control": 1200,
+    "discovery": 1500
+  },
+  "neutral_templates_per_word": 3,
+  "contextual_templates_per_word": 2,
+  "variants_per_template": 6,
+  "probes_per_word": 30,
+  "matched_groups": 450,
+  "model_probe_combinations": 13500,
+  "transformer_layers": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27
+  ],
+  "adapted_layers": [
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27
+  ],
+  "planned_layerwise_observations": 378000,
+  "tokenization": {
+    "boundary_validation": "passed",
+    "validated_probes": 2700,
+    "cross_model_consistency": "passed",
+    "validated_model_probe_combinations": 13500,
+    "errors": 0,
+    "add_special_tokens": false
+  },
+  "control_token_length_matching": {
+    "neutral": {
+      "control_pairs": 810,
+      "reference_control_exact_matches": 720,
+      "invented_control_exact_matches": 114
+    },
+    "contextual": {
+      "control_pairs": 540,
+      "reference_control_exact_matches": 366,
+      "invented_control_exact_matches": 0
+    }
+  },
+  "representation_extraction": {
+    "input_field": "target_final_input_ids",
+    "representation": "post_transformer_block_residual",
+    "primary_pooling": "last_target_token",
+    "secondary_pooling": "mean_target_tokens",
+    "include_embedding_layer": false,
+    "include_final_normalization": false,
+    "include_suffix_tokens": false,
+    "include_sentence_punctuation_after_target": false,
+    "evaluation_mode": true,
+    "extraction_dtype": "float32",
+    "extraction_status": "pending_feasibility_test"
+  },
+  "semantic_analysis": {
+    "primary_probe_family": "neutral",
+    "secondary_probe_family": "contextual",
+    "similarity_metric": "cosine_similarity",
+    "primary_reference": "related_expression",
+    "secondary_reference": "assigned_meaning",
+    "control_aggregation": "mean_of_three_controls",
+    "alignment_metric": "invented_reference_cosine_minus_mean_invented_control_cosine",
+    "baseline_comparison": "adapter_alignment_minus_base_alignment",
+    "analyse_probe_families_separately": true,
+    "analyse_vocabulary_groups_separately": true,
+    "token_length_sensitivity_analysis": true,
+    "control_annotation_source": "ai_assisted_preliminary_review"
+  },
+  "new_training_performed": false,
+  "status": "probe_dataset_frozen"
+}

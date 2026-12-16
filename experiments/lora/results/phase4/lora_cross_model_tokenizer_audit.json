@@ -1,0 +1,83 @@
+{
+  "step": 129,
+  "model": "mlx-community/Qwen2.5-1.5B-Instruct-4bit",
+  "model_conditions": [
+    "BASE",
+    "low_freq_low_div",
+    "low_freq_high_div",
+    "high_freq_low_div",
+    "high_freq_high_div"
+  ],
+  "probe_count": 2700,
+  "model_probe_combinations": 13500,
+  "full_sequence_matches": 13500,
+  "target_final_sequence_matches": 13500,
+  "target_token_matches": 13500,
+  "decoded_target_matches": 13500,
+  "model_results": [
+    {
+      "model_condition": "BASE",
+      "adapter_path": null,
+      "probe_count": 2700,
+      "full_sequence_matches": 2700,
+      "target_final_sequence_matches": 2700,
+      "target_token_matches": 2700,
+      "decoded_target_matches": 2700,
+      "neutral_probe_matches": 1620,
+      "contextual_probe_matches": 1080,
+      "adapter_module_count": 0
+    },
+    {
+      "model_condition": "low_freq_low_div",
+      "adapter_path": "adapters_v3/low_freq_low_div",
+      "probe_count": 2700,
+      "full_sequence_matches": 2700,
+      "target_final_sequence_matches": 2700,
+      "target_token_matches": 2700,
+      "decoded_target_matches": 2700,
+      "neutral_probe_matches": 1620,
+      "contextual_probe_matches": 1080,
+      "adapter_module_count": 56
+    },
+    {
+      "model_condition": "low_freq_high_div",
+      "adapter_path": "adapters_v3/low_freq_high_div",
+      "probe_count": 2700,
+      "full_sequence_matches": 2700,
+      "target_final_sequence_matches": 2700,
+      "target_token_matches": 2700,
+      "decoded_target_matches": 2700,
+      "neutral_probe_matches": 1620,
+      "contextual_probe_matches": 1080,
+      "adapter_module_count": 56
+    },
+    {
+      "model_condition": "high_freq_low_div",
+      "adapter_path": "adapters_v3/high_freq_low_div",
+      "probe_count": 2700,
+      "full_sequence_matches": 2700,
+      "target_final_sequence_matches": 2700,
+      "target_token_matches": 2700,
+      "decoded_target_matches": 2700,
+      "neutral_probe_matches": 1620,
+      "contextual_probe_matches": 1080,
+      "adapter_module_count": 56
+    },
+    {
+      "model_condition": "high_freq_high_div",
+      "adapter_path": "adapters_v3/high_freq_high_div",
+      "probe_count": 2700,
+      "full_sequence_matches": 2700,
+      "target_final_sequence_matches": 2700,
+      "target_token_matches": 2700,
+      "decoded_target_matches": 2700,
+      "neutral_probe_matches": 1620,
+      "contextual_probe_matches": 1080,
+      "adapter_module_count": 56
+    }
+  ],
+  "error_count": 0,
+  "errors": [],
+  "new_training_performed": false,
+  "status": "passed"
+}

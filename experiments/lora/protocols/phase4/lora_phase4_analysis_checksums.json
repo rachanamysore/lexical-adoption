@@ -1,0 +1,226 @@
+{
+  "experiments/lora/protocols/phase4/lora_phase4_analysis_manifest.json": {
+    "sha256": "3eb58e7fef9019497571fdf4f8f8baf5b027865bfe5f2e46e81109d454aed6a4",
+    "size_bytes": 2363
+  },
+  "experiments/lora/protocols/phase4/lora_phase4_probe_checksums.json": {
+    "sha256": "6e0e8b3fc7bab5648893bc3ad883a99309d6e9f571cfb6774d9c98e0595a07b9",
+    "size_bytes": 3373
+  },
+  "experiments/lora/protocols/phase4/lora_phase4_probe_manifest.json": {
+    "sha256": "cdc205422c6ec906cc5734112489ff2aa8707d66148df4753927ced0766d735a",
+    "size_bytes": 3321
+  },
+  "experiments/lora/results/phase4/hidden_states/BASE_last_target.npy": {
+    "sha256": "f17c2523478a774c3d63541f24993cd2d11ddc6e2c81c5e3076cdff70d68c5b8",
+    "size_bytes": 464486528
+  },
+  "experiments/lora/results/phase4/hidden_states/BASE_mean_target.npy": {
+    "sha256": "b4872f49db6c2036a3c70e2a56999aa3044d2cff93198a2e7832e06c0cadce42",
+    "size_bytes": 464486528
+  },
+  "experiments/lora/results/phase4/hidden_states/high_freq_high_div_last_target.npy": {
+    "sha256": "610add24969f0fb415dfff1da28caf7233cdf412ba5591fa2bf42773d48c19c0",
+    "size_bytes": 464486528
+  },
+  "experiments/lora/results/phase4/hidden_states/high_freq_high_div_mean_target.npy": {
+    "sha256": "c5669a39211650f0755266f23e6577a482b3fc24a0ed33ebf7373d1dfe48a80f",
+    "size_bytes": 464486528
+  },
+  "experiments/lora/results/phase4/hidden_states/high_freq_low_div_last_target.npy": {
+    "sha256": "5cb358dd1d49842f0b20c99b599fbca3b92ba9ff6e794afea09608700041935a",
+    "size_bytes": 464486528
+  },
+  "experiments/lora/results/phase4/hidden_states/high_freq_low_div_mean_target.npy": {
+    "sha256": "2db108a2fb97ec5dabd3caf84828962ffd7975a1e5b7f8da832ae3a3ae92300a",
+    "size_bytes": 464486528
+  },
+  "experiments/lora/results/phase4/hidden_states/low_freq_high_div_last_target.npy": {
+    "sha256": "232230d386451a630b4c6fd544547330dab69ede1fe2e393950bace47a0b3646",
+    "size_bytes": 464486528
+  },
+  "experiments/lora/results/phase4/hidden_states/low_freq_high_div_mean_target.npy": {
+    "sha256": "9ec025aa67a4c4bedd3a79578e1e499dcf0f178a63ce7b5eb83df819944cfcad",
+    "size_bytes": 464486528
+  },
+  "experiments/lora/results/phase4/hidden_states/low_freq_low_div_last_target.npy": {
+    "sha256": "246c8e408448ebfdf647fb9b7a9c43e72bf77cf32ba4ae0cf7010b70ff684466",
+    "size_bytes": 464486528
+  },
+  "experiments/lora/results/phase4/hidden_states/low_freq_low_div_mean_target.npy": {
+    "sha256": "e8de1893e3e779edd74c0fcdbe1ee3e246b8f3f30ac386549c7a5f19380a7b94",
+    "size_bytes": 464486528
+  },
+  "experiments/lora/results/phase4/hidden_states/probe_metadata.jsonl": {
+    "sha256": "c6e456bf54640fdaba13371f6156e915d4f9a9ae0abc8ad02557ad8ebc134f0f",
+    "size_bytes": 976074
+  },
+  "experiments/lora/results/phase4/lora_contextual_controls_revised.jsonl": {
+    "sha256": "59e382a9bbc58904dd102101d8a5fb101a91c45037e6bcaa824df511271a728a",
+    "size_bytes": 90262
+  },
+  "experiments/lora/results/phase4/lora_contextual_final_corrections.jsonl": {
+    "sha256": "955719be1ebac574e5e7526033aafd6f43c4d0b6b85644b784fc6bc7ef1915e1",
+    "size_bytes": 3941
+  },
+  "experiments/lora/results/phase4/lora_contextual_probe_audit.jsonl": {
+    "sha256": "a6692b9a329b9508147a0d2906685dfd2ce5ac8d8412fcef5db4f053bce5ae18",
+    "size_bytes": 748770
+  },
+  "experiments/lora/results/phase4/lora_contextual_probe_candidates.jsonl": {
+    "sha256": "d3512cb78ce09f281bb23b53191568b58137149c7dcac1f4b27e6156ca6cc5e5",
+    "size_bytes": 662742
+  },
+  "experiments/lora/results/phase4/lora_contextual_probes_revised.jsonl": {
+    "sha256": "15c41fd5dd7cdd5310e1aa9f4d6eafd8e41c94536b12c828b9261edfb5ab0011",
+    "size_bytes": 885750
+  },
+  "experiments/lora/results/phase4/lora_contextual_revision_queue.csv": {
+    "sha256": "a602aedf611b05414af8abae2d056e47ffd5cda464f75a624e2ccf9e7751fcdb",
+    "size_bytes": 15321
+  },
+  "experiments/lora/results/phase4/lora_contextual_template_revisions.jsonl": {
+    "sha256": "341c3c9c2246add2479180f322884f73bdb1ca8b577cd7cabebe891a6aaad69d",
+    "size_bytes": 64409
+  },
+  "experiments/lora/results/phase4/lora_cross_model_tokenizer_audit.json": {
+    "sha256": "5ca688a7bff669b5035ee3ed8c51e220ca7b900c75b72e3cd7f882907f958d74",
+    "size_bytes": 2529
+  },
+  "experiments/lora/results/phase4/lora_extended_sense_audit.jsonl": {
+    "sha256": "4012466ba743014fb8a641969bebb9f9f37ed0ae4b62e8ca7f6ae09a50e367d6",
+    "size_bytes": 78670
+  },
+  "experiments/lora/results/phase4/lora_hidden_state_extraction_audit.json": {
+    "sha256": "55ba832716a227ee808598a4a410671acc59650285aaf701f7ec1a821c3de2f9",
+    "size_bytes": 20856
+  },
+  "experiments/lora/results/phase4/lora_hidden_state_pilot.npz": {
+    "sha256": "6c254aaeef915385be22eb3cd93ca26490af6f0931e3743a7bcdfc4c1cb194d2",
+    "size_bytes": 62555746
+  },
+  "experiments/lora/results/phase4/lora_hidden_state_pilot_audit.json": {
+    "sha256": "b30878575b030e66d1db24a2d49af72f759139493e39ba158ff0b274e976dd96",
+    "size_bytes": 3351
+  },
+  "experiments/lora/results/phase4/lora_hidden_state_pilot_metadata.jsonl": {
+    "sha256": "fa7e6aa27e46217a5d02b50bee287e683b2a7e5e45071019f3bd9bccb4f0c776",
+    "size_bytes": 77610
+  },
+  "experiments/lora/results/phase4/lora_integrated_dataset_audit.json": {
+    "sha256": "f0aa5c2e9808dcd3c9f279271eccb8c36610c43933d731bc9bfab999b7a3aae8",
+    "size_bytes": 2325
+  },
+  "experiments/lora/results/phase4/lora_integrated_word_condition_dataset.csv": {
+    "sha256": "0255e18123f55239dabc211cb0653681d357e54e88eb1c7fc0270b3ac1e9fac1",
+    "size_bytes": 1973817
+  },
+  "experiments/lora/results/phase4/lora_probe_tokenization_errors.jsonl": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "size_bytes": 0
+  },
+  "experiments/lora/results/phase4/lora_representation_relationships.csv": {
+    "sha256": "01ee620565092017dfd383a1e5d22b78277481ed4626c48adb6a2ec814bd8f47",
+    "size_bytes": 3269590
+  },
+  "experiments/lora/results/phase4/lora_representation_relationships_audit.json": {
+    "sha256": "a7d43b75b59ab02651465548d0a3977292fbb6e5799bc1f20b66bf5855d2c026",
+    "size_bytes": 1454
+  },
+  "experiments/lora/results/phase4/lora_semantic_alignment_audit.json": {
+    "sha256": "e28f7d4e8ad17efd4ab68029b29acc8292f86c43f6e638a3d495800628af27aa",
+    "size_bytes": 1415
+  },
+  "experiments/lora/results/phase4/lora_semantic_alignment_by_word.csv": {
+    "sha256": "4eb8ad22d7d6ffea833d186bd8e70ac466457d8d690c6cd47467ce4763cefb4e",
+    "size_bytes": 12728270
+  },
+  "experiments/lora/results/phase4/lora_semantic_alignment_scores.jsonl": {
+    "sha256": "45490596a9d877f7bac67e1b27235e322502613d77f32d04cd2181555a25012e",
+    "size_bytes": 222039342
+  },
+  "experiments/lora/results/phase4/lora_semantic_alignment_summary.csv": {
+    "sha256": "ddaaae09610a11a1bee1cb1ab20eb81ced485fe18398336a1b25d7d6c7853733",
+    "size_bytes": 712102
+  },
+  "experiments/lora/results/phase4/lora_semantic_control_audit.json": {
+    "sha256": "fca559a77e3fe16161919c87bafabc3957248d30ab522b767087b7d1b36db63c",
+    "size_bytes": 2404
+  },
+  "experiments/lora/results/phase4/lora_semantic_control_candidates.jsonl": {
+    "sha256": "c3cb7bd5b1ca2d1b7f3da730938ac28bd08687745d1855ec07f0c6452bfb43c1",
+    "size_bytes": 156391
+  },
+  "experiments/lora/results/phase4/lora_semantic_controls_selected.jsonl": {
+    "sha256": "c13d668b694f725da6464aefc8f37588ff55680ce138900240406e7e0fd8f240",
+    "size_bytes": 248951
+  },
+  "experiments/lora/results/phase4/lora_semantic_matched_subset_comparison.csv": {
+    "sha256": "d3a7c5434c2458cae9bc83107faaeb5fbb97617d48f75a04822cf6c4ef437637",
+    "size_bytes": 205969
+  },
+  "experiments/lora/results/phase4/lora_semantic_probe_candidates.jsonl": {
+    "sha256": "3e5cb6d525f5ba9999839e6584ca318cfec82076de82bfd3e994c32d05e61413",
+    "size_bytes": 998631
+  },
+  "experiments/lora/results/phase4/lora_semantic_probes_combined.jsonl": {
+    "sha256": "2d75e691b1357e108fabfb695f88bf71792000d8aa7ef275d23eb2df2a8a101c",
+    "size_bytes": 1928121
+  },
+  "experiments/lora/results/phase4/lora_semantic_probes_tokenized.jsonl": {
+    "sha256": "620196911ea24ac35c372ec37b8db1b8033bf1a0ecd32f4e00872bb5e282549c",
+    "size_bytes": 3282899
+  },
+  "experiments/lora/results/phase4/lora_semantic_reference_candidates.csv": {
+    "sha256": "0107dca71bac245ef388d8733882f8c2d97b046d39970573ffef1ea75b6bdeb2",
+    "size_bytes": 6521
+  },
+  "experiments/lora/results/phase4/lora_semantic_references_master.jsonl": {
+    "sha256": "b72d0db1ac24cae89dd63fd7e6dcb7024a58d071b770288c9b03bde645c246fd",
+    "size_bytes": 25483
+  },
+  "experiments/lora/results/phase4/lora_semantic_robustness.csv": {
+    "sha256": "322e57848f163e361086378eee8c886d7188c58b75b9f6a86d186f60df4d1501",
+    "size_bytes": 549727
+  },
+  "experiments/lora/results/phase4/lora_semantic_robustness_audit.json": {
+    "sha256": "8104979374b0fd69038e05133fa6893ec452206ca0ec8c6bb4c54761c38c95ba",
+    "size_bytes": 842
+  },
+  "experiments/lora/results/phase4/lora_semantic_sense_audit.jsonl": {
+    "sha256": "6742b6201a0d863fd52813a0fbe1357fd721fbd35608e0bf150e56dc89ccfe38",
+    "size_bytes": 95207
+  },
+  "experiments/lora/results/phase4/lora_semantic_sense_decisions.jsonl": {
+    "sha256": "ab86e5c216df98921aaa0efbd4b110fb41cbd32c5d00a54ca881217b3d20dc67",
+    "size_bytes": 10845
+  },
+  "experiments/lora/scripts/analyze_representation_relationships.py": {
+    "sha256": "581869300d2e9cc80ed07e30149b943414e80232d2c25414b34ba9a5a8f44e1e",
+    "size_bytes": 12598
+  },
+  "experiments/lora/scripts/analyze_semantic_robustness.py": {
+    "sha256": "7bcc5032e58adcfd81ea7fd280d6add58540891d210e5efa93c2bef8fd78ddce",
+    "size_bytes": 11482
+  },
+  "experiments/lora/scripts/compute_semantic_alignment.py": {
+    "sha256": "0f3a3c68030ca7af643b8e6d4a907fe46b9cd38b776072a09a827d002187380e",
+    "size_bytes": 19153
+  },
+  "experiments/lora/scripts/freeze_phase4_analysis.py": {
+    "sha256": "ac3447c087e48971ed38b06136118eeb1fd0a250d5fe0a960189a8f84af86b55",
+    "size_bytes": 9972
+  },
+  "experiments/lora/scripts/integrate_representation_ablation.py": {
+    "sha256": "d1afe7b6d3fc43d2cac15102fbcc24f87962255ff5dc8df870eedfa437d33742",
+    "size_bytes": 19426
+  },
+  "experiments/lora/scripts/run_hidden_state_extraction_mlx.py": {
+    "sha256": "5f94712ffb1a489b0d42ecda2328d45cbb885686d81d490d0689d6b96cb347d4",
+    "size_bytes": 17466
+  },
+  "experiments/lora/scripts/test_hidden_state_extraction_mlx.py": {
+    "sha256": "168c45831df9af5b6b14842d66565fa6b6900e1d8818a6c953ecf69d388dc65e",
+    "size_bytes": 13686
+  }
+}

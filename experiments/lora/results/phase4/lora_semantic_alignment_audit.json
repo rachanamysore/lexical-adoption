@@ -1,0 +1,38 @@
+{
+  "step": 133,
+  "model_conditions": [
+    "BASE",
+    "low_freq_low_div",
+    "low_freq_high_div",
+    "high_freq_low_div",
+    "high_freq_high_div"
+  ],
+  "matched_probe_groups": 450,
+  "layers": 28,
+  "pooling_methods": [
+    "last_target_token",
+    "mean_target_tokens"
+  ],
+  "cosine_comparisons": 630000,
+  "alignment_records": 126000,
+  "base_alignment_records": 25200,
+  "adapter_alignment_records": 100800,
+  "word_level_records": 50400,
+  "summary_records": 1680,
+  "early_layer_checks": 72000,
+  "maximum_early_layer_difference": 0.0,
+  "primary_probe_family": "neutral",
+  "primary_pooling": "last_target_token",
+  "primary_reference": "related_expression",
+  "aggregation_unit": "word",
+  "token_length_sensitivity_metrics": true,
+  "source_extraction_audit_sha256": "55ba832716a227ee808598a4a410671acc59650285aaf701f7ec1a821c3de2f9",
+  "output_checksums": {
+    "experiments/lora/results/phase4/lora_semantic_alignment_scores.jsonl": "45490596a9d877f7bac67e1b27235e322502613d77f32d04cd2181555a25012e",
+    "experiments/lora/results/phase4/lora_semantic_alignment_by_word.csv": "4eb8ad22d7d6ffea833d186bd8e70ac466457d8d690c6cd47467ce4763cefb4e",
+    "experiments/lora/results/phase4/lora_semantic_alignment_summary.csv": "ddaaae09610a11a1bee1cb1ab20eb81ced485fe18398336a1b25d7d6c7853733"
+  },
+  "new_training_performed": false,
+  "runtime_seconds": 6.73,
+  "status": "semantic_alignment_complete"
+}
