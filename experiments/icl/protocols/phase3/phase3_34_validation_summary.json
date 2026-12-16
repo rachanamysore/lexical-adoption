@@ -1,0 +1,20 @@
+{
+  "experiment": "Phase 3.4 real-case identity/self-patch",
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "layer": 21,
+  "case_count": 26,
+  "condition_count": 52,
+  "identity_passes": 52,
+  "self_patch_passes": 52,
+  "max_identity_error": 0.0,
+  "max_self_patch_error": 0.0,
+  "tolerance": 0.002,
+  "all_pass": true,
+  "previous_controls_reused": [
+    "reverse patching",
+    "multi-donor controls",
+    "same-POS donor controls",
+    "scenario-matched controls",
+    "held-out confirmation"
+  ]
+}
