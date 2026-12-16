@@ -1,0 +1,109 @@
+{
+  "phase2_n_words": 13,
+  "phase2_n_cases": 26,
+  "phase4_n_words": 40,
+  "phase4_n_controls": 480,
+  "phase2_peak_rescue_layer": 19,
+  "phase2_peak_suppression_layer": 20,
+  "phase4_peak_alignment_mean_k12": 22,
+  "phase4_peak_alignment_last_k12": 27,
+  "layer21_phase2_rescue_nats": 2.740791595899142,
+  "layer21_phase2_suppression_nats": 2.603713246492239,
+  "layer21_phase4_mean_alignment": 0.04935039030072865,
+  "layer21_phase4_last_alignment": 0.11510882940437503,
+  "layer21_word_correlations": [
+    {
+      "layer": 21,
+      "pooling": "mean",
+      "patching_metric": "patch_rescue_nats",
+      "n_words": 13,
+      "pearson_r": 0.27033593978247156,
+      "pearson_p_naive": 0.37169822761926163,
+      "spearman_rho": -0.04395604395604395,
+      "spearman_p_naive": 0.8866190227890784
+    },
+    {
+      "layer": 21,
+      "pooling": "mean",
+      "patching_metric": "patch_suppression_nats",
+      "n_words": 13,
+      "pearson_r": 0.11459489692466572,
+      "pearson_p_naive": 0.7093140195170292,
+      "spearman_rho": -0.09890109890109891,
+      "spearman_p_naive": 0.7478683035983906
+    },
+    {
+      "layer": 21,
+      "pooling": "last",
+      "patching_metric": "patch_rescue_nats",
+      "n_words": 13,
+      "pearson_r": 0.053010577933603274,
+      "pearson_p_naive": 0.8634433061120969,
+      "spearman_rho": 0.06043956043956044,
+      "spearman_p_naive": 0.8445023706449681
+    },
+    {
+      "layer": 21,
+      "pooling": "last",
+      "patching_metric": "patch_suppression_nats",
+      "n_words": 13,
+      "pearson_r": 0.022382227064313767,
+      "pearson_p_naive": 0.9421429166845918,
+      "spearman_rho": 0.33516483516483514,
+      "spearman_p_naive": 0.26294314035936023
+    }
+  ],
+  "layer_profile_k12_correlations": [
+    {
+      "pooling": "mean",
+      "k": 12,
+      "patching_metric": "rescue_nats",
+      "pearson_r": 0.6853237766372919,
+      "pearson_p_naive": 5.719795168584215e-05,
+      "spearman_rho": 0.4696223316912972,
+      "spearman_p_naive": 0.011689303600223794,
+      "peak_patch_layer": 19,
+      "peak_alignment_layer": 22
+    },
+    {
+      "pooling": "mean",
+      "k": 12,
+      "patching_metric": "suppression_nats",
+      "pearson_r": 0.744478021154178,
+      "pearson_p_naive": 5.557874169431623e-06,
+      "spearman_rho": 0.6026272577996716,
+      "spearman_p_naive": 0.0006895558391605438,
+      "peak_patch_layer": 20,
+      "peak_alignment_layer": 22
+    },
+    {
+      "pooling": "last",
+      "k": 12,
+      "patching_metric": "rescue_nats",
+      "pearson_r": 0.9158176484022037,
+      "pearson_p_naive": 8.394805979929128e-12,
+      "spearman_rho": 0.9217296113847838,
+      "spearman_p_naive": 3.370814488936105e-12,
+      "peak_patch_layer": 19,
+      "peak_alignment_layer": 27
+    },
+    {
+      "pooling": "last",
+      "k": 12,
+      "patching_metric": "suppression_nats",
+      "pearson_r": 0.8991702446063652,
+      "pearson_p_naive": 7.958219528088005e-11,
+      "spearman_rho": 0.8916256157635468,
+      "spearman_p_naive": 1.945725904542831e-10,
+      "peak_patch_layer": 20,
+      "peak_alignment_layer": 27
+    }
+  ],
+  "caveats": [
+    "Phase 2 patching modifies final scoring-prefix position, Phase 4 measures target-word span representations; not equivalent interventions or loci.",
+    "Phase 2 uses only 13 heldout words and two scenarios each, Phase 4 40 words; the same-word analysis uses the 13 overlap.",
+    "Adjacent layers are autocorrelated; naive layerwise correlation p values are invalid as independent-layer significance tests.",
+    "Word-level effect correlations at 13 words are exploratory with considerable uncertainty and multiple comparisons.",
+    "Controlled alignment is evidence of relevant-context specificity, not isolated lexical meaning encoding."
+  ]
+}
