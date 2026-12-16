@@ -1,5 +1,6 @@
 design,condition,target_uses,positive_responses,rate_percent,comparability
-Original distinct runs,6 unique examples,50,400,12.5,independent run; NOT a paired exposure curve
-Original distinct runs,12 unique examples,53,400,13.25,independent run; NOT a paired exposure curve
+
+Original matched main series,6 unique examples,50,400,12.5,"Matched words, scenarios and seed values; nested exposure history"
+Original matched main series,12 unique examples,53,400,13.25,"Matched words, scenarios and seed values; first six demonstrations preserved"
 Separate paired study,6 unique examples,42,400,10.5,paired study condition
 Separate paired study,12 repeated examples,21,400,5.25,paired study condition; NOT 12 unique
