@@ -1,0 +1,46 @@
+{
+  "step": 151,
+  "protocol_sha256": "5628e3cf25b2c73a25e03ae4d9e4e19b5b7998493e00c3a679158a467f591f72",
+  "source_sha256": "0cd25321779260976cb0631772d56a05b3a05e15e56f11611594573a98ab34ea",
+  "lexical_source_sha256": "6da02547517f6c7a129c920e031a4ba079396614f6647e457762e908281f1488",
+  "source_records": 4500,
+  "adapter_responses": 4320,
+  "base_responses": 180,
+  "unique_words": 90,
+  "prompts_per_word": 2,
+  "lexical_adoptions": 601,
+  "correct_semantic_adoptions": 433,
+  "incorrect_semantic_adoptions": 97,
+  "ambiguous_semantic_adoptions": 71,
+  "existing_human_annotation_responses": 148,
+  "preliminary_annotation_responses": 453,
+  "semantic_label_status": "mixed_human_preliminary",
+  "word_level_rate_records": 2160,
+  "word_level_contrast_records": 1800,
+  "aggregation_unit": "word",
+  "effect_unit": "semantic_adoption_rate",
+  "bootstrap_resamples": 10000,
+  "permutation_resamples": 10000,
+  "random_seed": 42,
+  "confidence_level": 0.95,
+  "families": {
+    "F07": {
+      "tests": 20,
+      "significant": 19,
+      "positive_significant": 19,
+      "negative_significant": 0,
+      "correction": "holm"
+    }
+  },
+  "semantic_precision_analysis": "descriptive",
+  "ambiguous_inclusive_analysis": "descriptive",
+  "output_checksums": {
+    "experiments/lora/results/phase5/lora_semantic_generation_word_rates.csv": "6ce978437aa349b88c61846843206b03c0733c5d8abaf4a920f9d4578b4134c7",
+    "experiments/lora/results/phase5/lora_semantic_generation_word_contrasts.csv": "3898a0026b10bc45b0ea2c47013b2931af8174916f1e1650374498a091516753",
+    "experiments/lora/results/phase5/lora_semantic_generation_statistics.csv": "2e493f74458a447f5977894c110d024ed8d4c99f40422e492573f3b60e2e0267",
+    "experiments/lora/results/phase5/lora_semantic_generation_condition_summary.csv": "75a2eb24adfbcf2de4bdfc5ec2f6553f63206f397e4161597e65cdf53db9fb71",
+    "experiments/lora/results/phase5/lora_semantic_generation_statistical_summary.csv": "33b401a53897dd7f58f58eabca501f7e6af43b8c783fb5af35a2165c7a2bc8b0"
+  },
+  "new_training_performed": false,
+  "status": "semantic_generation_statistics_complete"
+}

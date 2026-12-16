@@ -1,0 +1,35 @@
+{
+  "step": 147,
+  "protocol_sha256": "5628e3cf25b2c73a25e03ae4d9e4e19b5b7998493e00c3a679158a467f591f72",
+  "source_sha256": "8c9ee69622482efcea172c2e18462ce9d80cb425f573e1df9b8544b1a612fce0",
+  "source_records": 2688,
+  "unique_words": 50,
+  "matched_prefix_cases": 84,
+  "word_layer_condition_records": 1600,
+  "aggregation_unit": "word",
+  "effect_unit": "log_probability_per_target_token",
+  "bootstrap_resamples": 10000,
+  "permutation_resamples": 10000,
+  "random_seed": 42,
+  "confidence_level": 0.95,
+  "families": {
+    "F02": {
+      "tests": 32,
+      "significant": 32,
+      "correction": "holm"
+    },
+    "F03": {
+      "tests": 4,
+      "significant": 4,
+      "correction": "holm"
+    }
+  },
+  "output_checksums": {
+    "experiments/lora/results/phase5/lora_layer_word_effects.csv": "5e96e559bb7710522758529dbe692c2878750d1edd9d30d0fa8c771cacf04af7",
+    "experiments/lora/results/phase5/lora_layer_statistics.csv": "8499592ed0161fab900f805c3e186b1d5ac90387b136cbe24322d9ad96bf26a7",
+    "experiments/lora/results/phase5/lora_layer_21_vs_24_word_contrasts.csv": "af529606a10132ced8636490e41ab45a61d1cdccd8037dbe7e03c8d0ac84e5e6",
+    "experiments/lora/results/phase5/lora_layer_21_vs_24_statistics.csv": "dde3d752d107dc592029614713471605163c2dbb399efb2d2e77a2fe9da34e00"
+  },
+  "new_training_performed": false,
+  "status": "layer_statistics_complete"
+}

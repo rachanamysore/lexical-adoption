@@ -1,0 +1,32 @@
+{
+  "step": 146,
+  "family_id": "F01",
+  "protocol_sha256": "5628e3cf25b2c73a25e03ae4d9e4e19b5b7998493e00c3a679158a467f591f72",
+  "source_sha256": "6da02547517f6c7a129c920e031a4ba079396614f6647e457762e908281f1488",
+  "source_records": 4500,
+  "analyzed_responses": 720,
+  "unique_words": 90,
+  "conditions": [
+    "low_freq_low_div",
+    "low_freq_high_div",
+    "high_freq_low_div",
+    "high_freq_high_div"
+  ],
+  "prompts_per_word_per_condition": 2,
+  "aggregation_unit": "word",
+  "planned_tests": 3,
+  "completed_tests": 3,
+  "valid_tests": 3,
+  "bootstrap_resamples": 10000,
+  "permutation_resamples": 10000,
+  "random_seed": 42,
+  "correction": "holm",
+  "significant_tests": 3,
+  "output_checksums": {
+    "experiments/lora/results/phase5/lora_factorial_condition_summary.csv": "29bf4b0bbdd0942a99e2985a0e435ab6415ec1ea3579e206612e28f5869e706f",
+    "experiments/lora/results/phase5/lora_factorial_word_contrasts.csv": "1673b1f873a9acc0e759f94f8cf4401dc6606286fa728a0309cc6eae28585e76",
+    "experiments/lora/results/phase5/lora_factorial_statistics.csv": "8c711bbf74a9270b4116ac939c13e90fa1f8d9f85b3152c8a349d9669fb52ae7"
+  },
+  "new_training_performed": false,
+  "status": "factorial_statistics_complete"
+}

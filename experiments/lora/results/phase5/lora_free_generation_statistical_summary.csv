@@ -1,0 +1,6 @@
+intervention,conditions,full_adapter_adoptions,intervention_adoptions,mean_reduction_pp,lost_adoptions,gained_adoptions,significant_conditions,relative_reduction_pct
+all_adapters_disabled,4,313,0,43.47222222222222,313,0,4,100.0
+global_gate_disabled,4,313,3,43.05555555555556,310,0,4,99.04153354632588
+global_up_disabled,4,313,5,42.77777777777778,308,0,4,98.40255591054313
+layer_21_disabled,4,313,81,32.22222222222222,235,3,4,74.12140575079871
+layer_24_disabled,4,313,199,15.833333333333332,131,17,4,36.42172523961661
