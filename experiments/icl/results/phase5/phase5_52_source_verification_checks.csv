@@ -1,6 +1,6 @@
 check_id,section,check,expected,observed,status,implication,source
 P1-01,Phase 1,Original six-exposure positive adoption,50/400 (12.5%),50/400 (12.50%),PASS,Report original 6-exposure run independently from the 12-unique run.,New Folder With Items.zip/qwen_frozen_6exposures_600.csv
-P1-02,Phase 1,Original twelve-unique positive adoption,53/400 (13.25%),53/400 (13.25%),PASS,Do not treat original 6 vs 12 unique as a matched dose response.,qwen_original_function_12unique_600.csv
+P1-02,Phase 1,Original twelve-unique positive adoption,53/400 (13.25%),53/400 (13.25%),PASS,"Original k6 and k12 belong to the matched main-series design. Preserve their exposure comparison, while avoiding unsupported statistical-significance or saturation claims.",qwen_original_function_12unique_600.csv
 P1-03,Phase 1,Separate six-unique versus repeated-six design,42/400 vs 21/400,42/400 vs 21/400,PASS,"Different estimand: twelve repeated, NOT twelve unique examples.",qwen_paired_6_vs_12_1200.csv
 P1-04,Phase 1,Original twelve-unique negative target uses,3/200,"(3, 200)",PASS,Use separate positive/negative rates rather than 53/600.,qwen_original_function_12unique_600.csv
 P2-01,Phase 2,Held-out 26 scenario baseline_gap_nats mean,2.64168,2.641679,PASS,"Scenarios: 26; clustered by 13 words for uncertainty, not 26 independent words.",Phase_2-20261215T120845Z-1-001.zip/phase2_confirmation_26cases.csv
