@@ -1,0 +1,11 @@
+outcome,intervention,conditions,mean_effect_across_conditions,significant_conditions
+invented_vs_english_specificity,all_adapters_disabled,4,11.699597523609796,4
+invented_vs_english_specificity,global_gate_disabled,4,3.202124719321728,4
+invented_vs_english_specificity,global_up_disabled,4,4.021465511620045,4
+invented_vs_english_specificity,layer_21_disabled,4,1.248818612098694,4
+invented_vs_english_specificity,layer_24_disabled,4,1.1168357670307159,4
+lexical_specificity,all_adapters_disabled,4,2.3633228371540707,2
+lexical_specificity,global_gate_disabled,4,1.0454677278796833,2
+lexical_specificity,global_up_disabled,4,0.40134493360916773,1
+lexical_specificity,layer_21_disabled,4,-0.017185998956362414,0
+lexical_specificity,layer_24_disabled,4,-0.06734719276428222,0

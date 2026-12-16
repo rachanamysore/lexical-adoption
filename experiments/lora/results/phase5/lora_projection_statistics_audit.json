@@ -1,0 +1,45 @@
+{
+  "step": 148,
+  "protocol_sha256": "5628e3cf25b2c73a25e03ae4d9e4e19b5b7998493e00c3a679158a467f591f72",
+  "source_sha256": "fbb9dd98d8db4f39a15720b1f61829d530e6f14e813aff86d370fdf9c7326c78",
+  "source_records": 4704,
+  "unique_words": 50,
+  "matched_prefix_cases": 84,
+  "projection_types": [
+    "q_proj",
+    "k_proj",
+    "v_proj",
+    "o_proj",
+    "gate_proj",
+    "up_proj",
+    "down_proj"
+  ],
+  "projection_scopes": [
+    "all_adapted_layers",
+    "layer_21"
+  ],
+  "word_projection_condition_scope_records": 2800,
+  "aggregation_unit": "word",
+  "effect_unit": "log_probability_per_target_token",
+  "bootstrap_resamples": 10000,
+  "permutation_resamples": 10000,
+  "random_seed": 42,
+  "confidence_level": 0.95,
+  "families": {
+    "F04": {
+      "tests": 56,
+      "significant": 51,
+      "correction": "holm"
+    }
+  },
+  "component_summary_type": "descriptive",
+  "projection_ranking_type": "descriptive",
+  "output_checksums": {
+    "experiments/lora/results/phase5/lora_projection_word_effects.csv": "806fb8d5b3d1e91583aa6f768ba7c69f7da3ea745a6a3a511a9130592affa613",
+    "experiments/lora/results/phase5/lora_projection_statistics.csv": "6403a3274da90a8b8eaae4c2a5c9f17d6963f34e2765c1d93fe92d2ba48ce203",
+    "experiments/lora/results/phase5/lora_projection_statistical_ranking.csv": "5191893f85a430253292b26333a866954b14488e447da915ca4dc2233283cb0d",
+    "experiments/lora/results/phase5/lora_projection_component_summary.csv": "73120595a7a9aef5f03204ece9d10f0cb47c0fc3ecd31ad1528914f61f0e7666"
+  },
+  "new_training_performed": false,
+  "status": "projection_statistics_complete"
+}

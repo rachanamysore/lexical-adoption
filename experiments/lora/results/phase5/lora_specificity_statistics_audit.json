@@ -1,0 +1,41 @@
+{
+  "step": 149,
+  "protocol_sha256": "5628e3cf25b2c73a25e03ae4d9e4e19b5b7998493e00c3a679158a467f591f72",
+  "source_sha256": "abaff9167c5eab8715ee881206dc9c18f9ff5117041b606b152ab82ac165017b",
+  "integrated_source_sha256": "0255e18123f55239dabc211cb0653681d357e54e88eb1c7fc0270b3ac1e9fac1",
+  "source_records": 960,
+  "selected_records": 800,
+  "unique_words": 40,
+  "discovery_words": 50,
+  "discovery_specificity_overlap": 0,
+  "word_level_contrast_records": 1600,
+  "aggregation_unit": "word",
+  "effect_unit": "log_probability_per_target_token",
+  "bootstrap_resamples": 10000,
+  "permutation_resamples": 10000,
+  "random_seed": 42,
+  "confidence_level": 0.95,
+  "families": {
+    "F05": {
+      "tests": 40,
+      "significant": 25,
+      "positive_significant": 25,
+      "negative_significant": 0,
+      "correction": "holm"
+    }
+  },
+  "token_matched_analysis": {
+    "type": "descriptive",
+    "matched_unique_words": 39,
+    "matched_records": 780,
+    "new_statistical_tests": 0
+  },
+  "output_checksums": {
+    "experiments/lora/results/phase5/lora_specificity_word_effects.csv": "8ac530f58266b4fd36a36403209d39b24f0f35622ba951907e0ea419dd53a9c9",
+    "experiments/lora/results/phase5/lora_specificity_statistics.csv": "86cbefbf019339e7e77b84a6edb2094683a4564358a671f51a7ada1e59df7d62",
+    "experiments/lora/results/phase5/lora_specificity_statistical_summary.csv": "d9eab3db9d606285441d5bc43387f36048a0637e810fd109eac0747588e87b28",
+    "experiments/lora/results/phase5/lora_specificity_token_matched_summary.csv": "d411ffa3947318281a241fc3d7b9e344da151e1ff3287353ce0d7d9cfc01b1bc"
+  },
+  "new_training_performed": false,
+  "status": "specificity_statistics_complete"
+}

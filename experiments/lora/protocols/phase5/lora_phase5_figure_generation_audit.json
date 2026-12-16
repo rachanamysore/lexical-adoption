@@ -1,0 +1,264 @@
+{
+  "step": 157,
+  "phase": "5.2B",
+  "main_figures": 10,
+  "supplementary_figures": 4,
+  "total_figures": 14,
+  "export_formats": [
+    "pdf",
+    "svg",
+    "png"
+  ],
+  "png_dpi": 600,
+  "total_exported_files": 42,
+  "verified_statistical_files": 54,
+  "statistical_manifest_sha256": "cfa6194817d53ca34c46536611375390e50e61108c5e6395fe795ffb56b4093b",
+  "figure_source_checksums": {
+    "experiments/lora/results/phase5/lora_factorial_condition_summary.csv": "29bf4b0bbdd0942a99e2985a0e435ab6415ec1ea3579e206612e28f5869e706f",
+    "experiments/lora/results/phase5/lora_factorial_statistics.csv": "8c711bbf74a9270b4116ac939c13e90fa1f8d9f85b3152c8a349d9669fb52ae7",
+    "experiments/lora/results/phase5/lora_layer_statistics.csv": "8499592ed0161fab900f805c3e186b1d5ac90387b136cbe24322d9ad96bf26a7",
+    "experiments/lora/results/phase5/lora_layer_21_vs_24_statistics.csv": "dde3d752d107dc592029614713471605163c2dbb399efb2d2e77a2fe9da34e00",
+    "experiments/lora/results/phase5/lora_projection_statistics.csv": "6403a3274da90a8b8eaae4c2a5c9f17d6963f34e2765c1d93fe92d2ba48ce203",
+    "experiments/lora/results/phase5/lora_specificity_statistics.csv": "86cbefbf019339e7e77b84a6edb2094683a4564358a671f51a7ada1e59df7d62",
+    "experiments/lora/results/phase5/lora_free_generation_statistics.csv": "ec1bd81661fa82d4f12156fad008785f7cda2ac7429b1b94172930837970bef7",
+    "experiments/lora/results/phase5/lora_semantic_generation_condition_summary.csv": "75a2eb24adfbcf2de4bdfc5ec2f6553f63206f397e4161597e65cdf53db9fb71",
+    "experiments/lora/results/phase5/lora_semantic_generation_statistics.csv": "2e493f74458a447f5977894c110d024ed8d4c99f40422e492573f3b60e2e0267",
+    "experiments/lora/results/phase5/lora_semantic_representation_statistics.csv": "8c0d34202b77f528cffbcd3eb10662a95fd4c0db87545f4663128e1ca729e6a6",
+    "experiments/lora/results/phase5/lora_representation_relationship_statistics.csv": "54664f383a2647743698d3d52c44b7e130e124e29470dec733ad145dc3021c7e",
+    "experiments/lora/results/phase5/lora_phase5_statistical_family_summary.csv": "cab08b27f7ee8c23fd63dd95a64aa646e5c2fe2b16668ff7dbd3e74d799ce453",
+    "experiments/lora/results/phase5/lora_sensitivity_neutral_vs_contextual_probes.csv": "d3317fa293e9d0023e4937ced379fd09ecc4b874b9169ab2e5887e1be4c97c21",
+    "experiments/lora/results/phase5/lora_sensitivity_last_vs_mean_target_token_pooling.csv": "de8510b757320b566631d9259d8917653d03508f7ebdbce6f34b431f62122ab6",
+    "experiments/lora/results/phase5/lora_sensitivity_baseline_probability_adjustment.csv": "af8f75d8be0061bfca70590002f081a1b178c47e7faf75694fad6fb60cdf3d87",
+    "experiments/lora/results/phase5/lora_sensitivity_target_token_length_adjustment.csv": "3c5fc8632117e92245a8d636f2b348629d0327e0330e01c05264dbc257c2ca95",
+    "experiments/lora/results/phase5/lora_sensitivity_training_exposure_and_optimization_step_audit.csv": "9026eb3bca2d57231556d51cb5746eaaa2a5fa6c31bf5ba112e018c915c75839"
+  },
+  "figure_files": [
+    {
+      "path": "experiments/lora/figures/phase5/figure_01_factorial_effects.pdf",
+      "sha256": "30df875d4b9aff282215d7d20ee495c0907ddc8849afc51ea48ee9f2b206bf5f",
+      "size_bytes": 18500
+    },
+    {
+      "path": "experiments/lora/figures/phase5/figure_01_factorial_effects.svg",
+      "sha256": "4f6460b7bb2b0dd030a1f7f65366fe9299a8de9fa335f97d39cf7febd746cd67",
+      "size_bytes": 16359
+    },
+    {
+      "path": "experiments/lora/figures/phase5/figure_01_factorial_effects.png",
+      "sha256": "e99cf66535abcf1095c76128eac24dd40793fc2482fd723e18203c1d43d9d05c",
+      "size_bytes": 244610
+    },
+    {
+      "path": "experiments/lora/figures/phase5/figure_02_layer_ablation.pdf",
+      "sha256": "f0f35f7cec031d3130c49e2039762e30f451c37f135decf6c045f8fec3f1ca13",
+      "size_bytes": 15494
+    },
+    {
+      "path": "experiments/lora/figures/phase5/figure_02_layer_ablation.svg",
+      "sha256": "74531d72e66ab16e00bacb33473f4acaf120532d85d93d5d841179555749323a",
+      "size_bytes": 20663
+    },
+    {
+      "path": "experiments/lora/figures/phase5/figure_02_layer_ablation.png",
+      "sha256": "5f1dd68656dbea0529334fda6dd6770a55eb2c385b7b3e5c7b17e7b2d95877a0",
+      "size_bytes": 872704
+    },
+    {
+      "path": "experiments/lora/figures/phase5/figure_03_layer21_vs_layer24.pdf",
+      "sha256": "a78c68c7b5a017ee5636267b557b60af458ecc52337ecf12fcf7789e886769b7",
+      "size_bytes": 14841
+    },
+    {
+      "path": "experiments/lora/figures/phase5/figure_03_layer21_vs_layer24.svg",
+      "sha256": "6b1b95ed105e0e03a2928a005cce47435d8a58ca3a7eb84cfd0e639a45bd2658",
+      "size_bytes": 12263
+    },
+    {
+      "path": "experiments/lora/figures/phase5/figure_03_layer21_vs_layer24.png",
+      "sha256": "4b09f7dc65bb2c3b01ce31304dd6f08591070098e14a47e17877c5d8858401c1",
+      "size_bytes": 107956
+    },
+    {
+      "path": "experiments/lora/figures/phase5/figure_04_projection_ablation.pdf",
+      "sha256": "51ff9ef0a3238db3ffd152668b3c1bb98470991b1f99585433e680a7eee2185e",
+      "size_bytes": 20783
+    },
+    {
+      "path": "experiments/lora/figures/phase5/figure_04_projection_ablation.svg",
+      "sha256": "87defaa60a696db9ae3278f5a065fc2f2f2ddfb311e331fc8ce40dcda19cc7ca",
+      "size_bytes": 59304
+    },
+    {
+      "path": "experiments/lora/figures/phase5/figure_04_projection_ablation.png",
+      "sha256": "b209bb7fb83edaf8852833a9878cfc379db070e213db77f4f457970f1ac34d0b",
+      "size_bytes": 379895
+    },
+    {
+      "path": "experiments/lora/figures/phase5/figure_05_lexical_specificity.pdf",
+      "sha256": "c19afc987e245096e1171914a6c6a7a1bba86ab3f17bcda64b8d60e079aa2293",
+      "size_bytes": 19649
+    },
+    {
+      "path": "experiments/lora/figures/phase5/figure_05_lexical_specificity.svg",
+      "sha256": "2f1fc048c037f09a44432cdeca2d2d098c7521b241022b2d8334503f6e34ecd5",
+      "size_bytes": 46524
+    },
+    {
+      "path": "experiments/lora/figures/phase5/figure_05_lexical_specificity.png",
+      "sha256": "78b873e661b5f575ed24f6c24d13dfbd8317d2a42f6c84a553e50aa3d958c9dd",
+      "size_bytes": 351340
+    },
+    {
+      "path": "experiments/lora/figures/phase5/figure_06_free_generation.pdf",
+      "sha256": "a2545e4e41ceb5113790011594e8dc781c3a984f7d0289a1d33798db9649b4bd",
+      "size_bytes": 18744
+    },
+    {
+      "path": "experiments/lora/figures/phase5/figure_06_free_generation.svg",
+      "sha256": "b97570cd2c73ef2cd5bf9b5700be3dbf4bac114b475be039e11e22dd45b62b27",
+      "size_bytes": 36670
+    },
+    {
+      "path": "experiments/lora/figures/phase5/figure_06_free_generation.png",
+      "sha256": "d4bec61e564260cef3c846570a5e92270b89d082c8e7ff38cfb46440102d4481",
+      "size_bytes": 322757
+    },
+    {
+      "path": "experiments/lora/figures/phase5/figure_07_semantic_adoption.pdf",
+      "sha256": "8655c92a2b727ce46d8e7f161da51217ab577edaf1cd049b0b5ad2eaa2a957a8",
+      "size_bytes": 23579
+    },
+    {
+      "path": "experiments/lora/figures/phase5/figure_07_semantic_adoption.svg",
+      "sha256": "9785cb621187ce7ec5adec8697c568ef47a473116c3c3038d80ae8f59f161036",
+      "size_bytes": 51892
+    },
+    {
+      "path": "experiments/lora/figures/phase5/figure_07_semantic_adoption.png",
+      "sha256": "396f5e7de5ad2eda398124bec4ccae22366863e3c9622c1d0d065f28e4f46c00",
+      "size_bytes": 583366
+    },
+    {
+      "path": "experiments/lora/figures/phase5/figure_08_semantic_alignment.pdf",
+      "sha256": "fa3bef278fe81679f1110de2138967bd87adc9279bd1c00eb50ac46132ddf301",
+      "size_bytes": 16538
+    },
+    {
+      "path": "experiments/lora/figures/phase5/figure_08_semantic_alignment.svg",
+      "sha256": "5985598406d5a269d6c8b260ca30f5ad14815a2acd9522fcabbc597c3f93d8c8",
+      "size_bytes": 20768
+    },
+    {
+      "path": "experiments/lora/figures/phase5/figure_08_semantic_alignment.png",
+      "sha256": "a3f1d600ecb963f87658d65828d7fc6e5890dd278d8b04bde7f4c619e3753d76",
+      "size_bytes": 687923
+    },
+    {
+      "path": "experiments/lora/figures/phase5/figure_09_representation_behavior.pdf",
+      "sha256": "76f42453f53e399fcfcfc8b168196cc9c9abde6a2d5625057959c467c9732a8b",
+      "size_bytes": 68085
+    },
+    {
+      "path": "experiments/lora/figures/phase5/figure_09_representation_behavior.svg",
+      "sha256": "8afbf76b9dac50da9025572883a731ca33dfacadea745db123e305f41a35dcc3",
+      "size_bytes": 111677
+    },
+    {
+      "path": "experiments/lora/figures/phase5/figure_09_representation_behavior.png",
+      "sha256": "6575c9becd73cbec27031778571231c4468c67fb48798f93d4a4dd030ce19d0d",
+      "size_bytes": 469787
+    },
+    {
+      "path": "experiments/lora/figures/phase5/figure_10_representation_ablation.pdf",
+      "sha256": "101574a158078065871c4968417721a5816e44d1263ea9fd2ac970b4cc5aafb6",
+      "size_bytes": 50300
+    },
+    {
+      "path": "experiments/lora/figures/phase5/figure_10_representation_ablation.svg",
+      "sha256": "5d3bff7344563af28d5bdca0aff21313be8dcb305bf98afc1f6c349e5d71adb8",
+      "size_bytes": 73463
+    },
+    {
+      "path": "experiments/lora/figures/phase5/figure_10_representation_ablation.png",
+      "sha256": "bdfb8558532410a9792f4b0730990c49c2c5be590f30742409ed853b4a8e2d9c",
+      "size_bytes": 278869
+    },
+    {
+      "path": "experiments/lora/figures/phase5/supplementary_01_statistical_summary.pdf",
+      "sha256": "60d463847271da667a3e662bb8adf93c7327d5bd618b724dda83b5ac98fbe1f3",
+      "size_bytes": 15697
+    },
+    {
+      "path": "experiments/lora/figures/phase5/supplementary_01_statistical_summary.svg",
+      "sha256": "aa37c5d495df8cdb2ea201d68fe4c962f944bb49962df82c1fb3c9765d0a8677",
+      "size_bytes": 14015
+    },
+    {
+      "path": "experiments/lora/figures/phase5/supplementary_01_statistical_summary.png",
+      "sha256": "c5f73844ecf51b40ffd02dae2f0f86134952fd97b4b93b211b5c1ac44219a942",
+      "size_bytes": 185446
+    },
+    {
+      "path": "experiments/lora/figures/phase5/supplementary_02_probe_sensitivity.pdf",
+      "sha256": "29c6f566004f5db7645fa22b17ae07b264d3c1e18b2e8a1ab94920515d0a4c4d",
+      "size_bytes": 24406
+    },
+    {
+      "path": "experiments/lora/figures/phase5/supplementary_02_probe_sensitivity.svg",
+      "sha256": "6785d3c9d8bf7396e50c05693a1293b66a088463fb2169532fcfffb1f2be486e",
+      "size_bytes": 60134
+    },
+    {
+      "path": "experiments/lora/figures/phase5/supplementary_02_probe_sensitivity.png",
+      "sha256": "418cad00dfbce3ca76b269ea479234ca8b9745aa43a83614e030fd823bec7da3",
+      "size_bytes": 1179084
+    },
+    {
+      "path": "experiments/lora/figures/phase5/supplementary_03_correlation_adjustments.pdf",
+      "sha256": "c71849e11f2a18c754a5b2463e3e2da22bf1c688d8503057b6d7d38e23fec629",
+      "size_bytes": 12616
+    },
+    {
+      "path": "experiments/lora/figures/phase5/supplementary_03_correlation_adjustments.svg",
+      "sha256": "de5c6a422b32d2475a210afb9e9e970970c5df62d666c89caf3b2c7c517fe833",
+      "size_bytes": 18827
+    },
+    {
+      "path": "experiments/lora/figures/phase5/supplementary_03_correlation_adjustments.png",
+      "sha256": "d5bf7549b0cbac0586841426869ebe0998f925f437982f3fabd2a024890126bf",
+      "size_bytes": 239740
+    },
+    {
+      "path": "experiments/lora/figures/phase5/supplementary_04_training_exposure.pdf",
+      "sha256": "c311274801d280cd2591784a6720de5de4d07d36c5780accf06cbdd7b281d5ec",
+      "size_bytes": 12635
+    },
+    {
+      "path": "experiments/lora/figures/phase5/supplementary_04_training_exposure.svg",
+      "sha256": "1caf6aec15122de400ada1b1d467f56c55e4d91f0253aeb2e58c9696a32ccfd5",
+      "size_bytes": 21982
+    },
+    {
+      "path": "experiments/lora/figures/phase5/supplementary_04_training_exposure.png",
+      "sha256": "ccfd03979f82fcc01e74ac43ede8dde9636caf6bfdb51d262aa43278adda5842",
+      "size_bytes": 228812
+    }
+  ],
+  "condition_labels": {
+    "low_freq_low_div": "LL",
+    "low_freq_high_div": "LH",
+    "high_freq_low_div": "HL",
+    "high_freq_high_div": "HH"
+  },
+  "condition_colors": {
+    "low_freq_low_div": "#4477AA",
+    "low_freq_high_div": "#66CCEE",
+    "high_freq_low_div": "#228833",
+    "high_freq_high_div": "#CC6677"
+  },
+  "semantic_label_status": "mixed_human_preliminary",
+  "new_training_performed": false,
+  "new_model_inference_performed": false,
+  "new_statistical_tests_performed": false,
+  "status": "publication_figures_generated"
+}

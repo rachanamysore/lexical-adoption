@@ -1,0 +1,241 @@
+{
+  "phase": "5.1B",
+  "steps": [
+    153,
+    154,
+    155
+  ],
+  "protocol_sha256": "5628e3cf25b2c73a25e03ae4d9e4e19b5b7998493e00c3a679158a467f591f72",
+  "statistical_families": 10,
+  "planned_tests": 303,
+  "completed_tests": 303,
+  "valid_tests": 303,
+  "undefined_tests": 0,
+  "significant_tests": 155,
+  "non_significant_valid_tests": 148,
+  "primary_holm_tests": 207,
+  "exploratory_bh_tests": 96,
+  "bootstrap_resamples": 10000,
+  "permutation_resamples": 10000,
+  "random_seed": 42,
+  "aggregation_unit": "word",
+  "families": {
+    "F01": {
+      "tests": 3,
+      "significant": 3,
+      "correction": "holm"
+    },
+    "F02": {
+      "tests": 32,
+      "significant": 32,
+      "correction": "holm"
+    },
+    "F03": {
+      "tests": 4,
+      "significant": 4,
+      "correction": "holm"
+    },
+    "F04": {
+      "tests": 56,
+      "significant": 51,
+      "correction": "holm"
+    },
+    "F05": {
+      "tests": 40,
+      "significant": 25,
+      "positive_significant": 25,
+      "negative_significant": 0,
+      "correction": "holm"
+    },
+    "F06": {
+      "tests": 20,
+      "significant": 20,
+      "positive_significant": 20,
+      "negative_significant": 0,
+      "correction": "holm"
+    },
+    "F07": {
+      "tests": 20,
+      "significant": 19,
+      "positive_significant": 19,
+      "negative_significant": 0,
+      "correction": "holm"
+    },
+    "F08": {
+      "tests": 32,
+      "significant": 0,
+      "positive_significant": 0,
+      "negative_significant": 0,
+      "correction": "holm"
+    },
+    "F09": {
+      "tests": 64,
+      "valid_tests": 64,
+      "undefined_tests": 0,
+      "significant": 0,
+      "positive_significant": 0,
+      "negative_significant": 0,
+      "correction": "fdr_bh"
+    },
+    "F10": {
+      "tests": 32,
+      "valid_tests": 32,
+      "undefined_tests": 0,
+      "significant": 1,
+      "positive_significant": 0,
+      "negative_significant": 1,
+      "correction": "fdr_bh"
+    }
+  },
+  "sensitivity_analyses": {
+    "baseline_probability_adjustment": {
+      "records": 128,
+      "path": "experiments/lora/results/phase5/lora_sensitivity_baseline_probability_adjustment.csv",
+      "analysis_type": "descriptive"
+    },
+    "target_token_length_adjustment": {
+      "records": 128,
+      "path": "experiments/lora/results/phase5/lora_sensitivity_target_token_length_adjustment.csv",
+      "analysis_type": "descriptive"
+    },
+    "discovery_vs_specificity_comparison": {
+      "records": 64,
+      "path": "experiments/lora/results/phase5/lora_sensitivity_discovery_vs_specificity_comparison.csv",
+      "analysis_type": "descriptive"
+    },
+    "neutral_vs_contextual_probes": {
+      "records": 32,
+      "path": "experiments/lora/results/phase5/lora_sensitivity_neutral_vs_contextual_probes.csv",
+      "analysis_type": "descriptive"
+    },
+    "last_vs_mean_target_token_pooling": {
+      "records": 32,
+      "path": "experiments/lora/results/phase5/lora_sensitivity_last_vs_mean_target_token_pooling.csv",
+      "analysis_type": "descriptive"
+    },
+    "related_expression_vs_assigned_meaning": {
+      "records": 32,
+      "path": "experiments/lora/results/phase5/lora_sensitivity_related_expression_vs_assigned_meaning.csv",
+      "analysis_type": "descriptive"
+    },
+    "reference_token_length_matched_controls": {
+      "records": 128,
+      "path": "experiments/lora/results/phase5/lora_sensitivity_reference_token_length_matched_controls.csv",
+      "analysis_type": "descriptive"
+    },
+    "invented_token_length_matched_controls": {
+      "records": 128,
+      "path": "experiments/lora/results/phase5/lora_sensitivity_invented_token_length_matched_controls.csv",
+      "analysis_type": "descriptive"
+    },
+    "strict_vs_ambiguity_inclusive_semantic_adoption": {
+      "records": 24,
+      "path": "experiments/lora/results/phase5/lora_sensitivity_strict_vs_ambiguity_inclusive_semantic_adoption.csv",
+      "analysis_type": "descriptive"
+    },
+    "human_annotated_subset_descriptive_analysis": {
+      "records": 24,
+      "path": "experiments/lora/results/phase5/lora_sensitivity_human_annotated_subset_descriptive_analysis.csv",
+      "analysis_type": "descriptive"
+    },
+    "conditional_semantic_precision": {
+      "records": 24,
+      "path": "experiments/lora/results/phase5/lora_sensitivity_conditional_semantic_precision.csv",
+      "analysis_type": "descriptive"
+    },
+    "training_exposure_and_optimization_step_audit": {
+      "records": 4,
+      "path": "experiments/lora/results/phase5/lora_sensitivity_training_exposure_and_optimization_step_audit.csv",
+      "analysis_type": "descriptive"
+    }
+  },
+  "sensitivity_analyses_executed": 12,
+  "semantic_annotation_status": "mixed_human_preliminary",
+  "training_exposure_counting_method": "case_insensitive_whole_word_matching_in_training_records",
+  "training_input_checksums": {
+    "experiments/lora/configs/low_freq_low_div/adapter_config.json": "395f14ca22114e0137ad9ba6fbeffca2cda59b4bca7afdb68124be566bb60f42",
+    "experiments/lora/data/datasets/mlx_v2/low_freq_low_div/train.jsonl": "9a6c9d67ff3d53e047f2f0e81d2db730cb798513a634701d8e76b4c5bf80fafc",
+    "experiments/lora/configs/low_freq_high_div/adapter_config.json": "4c00a1156c258ca7d1cd079cd5b872104982d67fe51830258e3e6b10a425e5d5",
+    "experiments/lora/data/datasets/mlx_v2/low_freq_high_div/train.jsonl": "e24a6cd039214faf36469e93d8cde8d90af699bc0333ce21b7097d232a30d874",
+    "experiments/lora/configs/high_freq_low_div/adapter_config.json": "fe34ed54bf9160fe55cdca33c85e94f27c51d0e951435bd4b87398a56cfa6b39",
+    "experiments/lora/data/datasets/mlx_v2/high_freq_low_div/train.jsonl": "fd3d6670c6ecd1d050f8c8c8cab93ce0d45a539e308458b3587e390b11ae5912",
+    "experiments/lora/configs/high_freq_high_div/adapter_config.json": "06c5461800055f4c0a2ec125f759a6734a6ca9c18e28594d6d59f154206fc581",
+    "experiments/lora/data/datasets/mlx_v2/high_freq_high_div/train.jsonl": "b9b424157a1a48c6d4319171b4b8607e964c8645baaea3d6f3149f1d4f055b18"
+  },
+  "previous_output_checksums": {
+    "experiments/lora/results/phase5/lora_factorial_condition_summary.csv": "29bf4b0bbdd0942a99e2985a0e435ab6415ec1ea3579e206612e28f5869e706f",
+    "experiments/lora/results/phase5/lora_factorial_word_contrasts.csv": "1673b1f873a9acc0e759f94f8cf4401dc6606286fa728a0309cc6eae28585e76",
+    "experiments/lora/results/phase5/lora_factorial_statistics.csv": "8c711bbf74a9270b4116ac939c13e90fa1f8d9f85b3152c8a349d9669fb52ae7",
+    "experiments/lora/results/phase5/lora_factorial_statistics_audit.json": "3901eb0f680c83d2a5fadbd23a11026f98c924d2d97203264588379e635e6319",
+    "experiments/lora/results/phase5/lora_layer_word_effects.csv": "5e96e559bb7710522758529dbe692c2878750d1edd9d30d0fa8c771cacf04af7",
+    "experiments/lora/results/phase5/lora_layer_statistics.csv": "8499592ed0161fab900f805c3e186b1d5ac90387b136cbe24322d9ad96bf26a7",
+    "experiments/lora/results/phase5/lora_layer_21_vs_24_word_contrasts.csv": "af529606a10132ced8636490e41ab45a61d1cdccd8037dbe7e03c8d0ac84e5e6",
+    "experiments/lora/results/phase5/lora_layer_21_vs_24_statistics.csv": "dde3d752d107dc592029614713471605163c2dbb399efb2d2e77a2fe9da34e00",
+    "experiments/lora/results/phase5/lora_layer_statistics_audit.json": "92c69bcf359719897b077af371cbb809189017a3223bddd2d5e0f7b45cbce179",
+    "experiments/lora/results/phase5/lora_projection_word_effects.csv": "806fb8d5b3d1e91583aa6f768ba7c69f7da3ea745a6a3a511a9130592affa613",
+    "experiments/lora/results/phase5/lora_projection_statistics.csv": "6403a3274da90a8b8eaae4c2a5c9f17d6963f34e2765c1d93fe92d2ba48ce203",
+    "experiments/lora/results/phase5/lora_projection_statistical_ranking.csv": "5191893f85a430253292b26333a866954b14488e447da915ca4dc2233283cb0d",
+    "experiments/lora/results/phase5/lora_projection_component_summary.csv": "73120595a7a9aef5f03204ece9d10f0cb47c0fc3ecd31ad1528914f61f0e7666",
+    "experiments/lora/results/phase5/lora_projection_statistics_audit.json": "4535410c05fc63b573a0a8b6634f1ad0b755b8ff3703b6ef21e9270de7fa7bfb",
+    "experiments/lora/results/phase5/lora_specificity_word_effects.csv": "8ac530f58266b4fd36a36403209d39b24f0f35622ba951907e0ea419dd53a9c9",
+    "experiments/lora/results/phase5/lora_specificity_statistics.csv": "86cbefbf019339e7e77b84a6edb2094683a4564358a671f51a7ada1e59df7d62",
+    "experiments/lora/results/phase5/lora_specificity_statistical_summary.csv": "d9eab3db9d606285441d5bc43387f36048a0637e810fd109eac0747588e87b28",
+    "experiments/lora/results/phase5/lora_specificity_token_matched_summary.csv": "d411ffa3947318281a241fc3d7b9e344da151e1ff3287353ce0d7d9cfc01b1bc",
+    "experiments/lora/results/phase5/lora_specificity_statistics_audit.json": "dc7b98014f8bc9adad11277a6da81782b8f7a913182af594ce5045cf28a86b47",
+    "experiments/lora/results/phase5/lora_free_generation_word_rates.csv": "a6c58a1cc148cf4e6ec010f4bdffefdc2ae050769ad636c7b15499a2f9438547",
+    "experiments/lora/results/phase5/lora_free_generation_word_contrasts.csv": "b4d7a13d4ccb59485012a1d6ffa5649609be0ca26834d4207e48c50078d22892",
+    "experiments/lora/results/phase5/lora_free_generation_statistics.csv": "ec1bd81661fa82d4f12156fad008785f7cda2ac7429b1b94172930837970bef7",
+    "experiments/lora/results/phase5/lora_free_generation_statistical_summary.csv": "aa8cb6e1134d7d5a797d46ff5f93f164462750bc19aacc2f3279a8bf2eaefe21",
+    "experiments/lora/results/phase5/lora_free_generation_statistics_audit.json": "5ab92fdd5de761ff63452aa2c289e7c16594eb06e1fcf330b4df6b47afc63ac1",
+    "experiments/lora/results/phase5/lora_semantic_generation_word_rates.csv": "6ce978437aa349b88c61846843206b03c0733c5d8abaf4a920f9d4578b4134c7",
+    "experiments/lora/results/phase5/lora_semantic_generation_word_contrasts.csv": "3898a0026b10bc45b0ea2c47013b2931af8174916f1e1650374498a091516753",
+    "experiments/lora/results/phase5/lora_semantic_generation_statistics.csv": "2e493f74458a447f5977894c110d024ed8d4c99f40422e492573f3b60e2e0267",
+    "experiments/lora/results/phase5/lora_semantic_generation_condition_summary.csv": "75a2eb24adfbcf2de4bdfc5ec2f6553f63206f397e4161597e65cdf53db9fb71",
+    "experiments/lora/results/phase5/lora_semantic_generation_statistical_summary.csv": "33b401a53897dd7f58f58eabca501f7e6af43b8c783fb5af35a2165c7a2bc8b0",
+    "experiments/lora/results/phase5/lora_semantic_generation_statistics_audit.json": "1d6be79691ddd6c067f982e2bdca74da370007b383ab6e8f7735cd0f09977a18",
+    "experiments/lora/results/phase5/lora_semantic_representation_word_effects.csv": "127896d02e3dda8310817e27942dc4a233efa07dd56a894ad5d898d68bcb19ba",
+    "experiments/lora/results/phase5/lora_semantic_representation_statistics.csv": "8c0d34202b77f528cffbcd3eb10662a95fd4c0db87545f4663128e1ca729e6a6",
+    "experiments/lora/results/phase5/lora_semantic_representation_statistical_summary.csv": "baedab206b061a3b48a6fe43678da7d32cbf4b9400f6889f9a77a19528a6f824",
+    "experiments/lora/results/phase5/lora_semantic_representation_word_group_summary.csv": "66408b0ba1de913a84942db54c1eb7f506e8a8c86ed8828ee0dab0c48581c470",
+    "experiments/lora/results/phase5/lora_semantic_representation_sensitivity_summary.csv": "07d3932b8d56d42cac2bd7db98f7ba8d68dd8148a367424a500347eab0583018",
+    "experiments/lora/results/phase5/lora_semantic_representation_peak_layers.csv": "ef8668ed0b314fcafa7d01aab1a9209e0dafde781fc4ff6a932eb7ed931b94ac",
+    "experiments/lora/results/phase5/lora_semantic_representation_statistics_audit.json": "24d222e2d6644ea92adedc6d1dd8fc08acada54691e1467a4369889b8e1896a4"
+  },
+  "new_output_checksums": {
+    "experiments/lora/results/phase5/lora_representation_relationship_statistics.csv": "54664f383a2647743698d3d52c44b7e130e124e29470dec733ad145dc3021c7e",
+    "experiments/lora/results/phase5/lora_representation_relationship_word_pairs.csv": "19ff04469c27d04a32804c3b6e799ecadd4f01f1aa60f5a46bfaf3d224396fd4",
+    "experiments/lora/results/phase5/lora_sensitivity_baseline_probability_adjustment.csv": "af8f75d8be0061bfca70590002f081a1b178c47e7faf75694fad6fb60cdf3d87",
+    "experiments/lora/results/phase5/lora_sensitivity_target_token_length_adjustment.csv": "3c5fc8632117e92245a8d636f2b348629d0327e0330e01c05264dbc257c2ca95",
+    "experiments/lora/results/phase5/lora_sensitivity_discovery_vs_specificity_comparison.csv": "7a53d37fb06fbfb1de764f27141912553413ad684e0c52ec55b341f2aad28b94",
+    "experiments/lora/results/phase5/lora_sensitivity_neutral_vs_contextual_probes.csv": "d3317fa293e9d0023e4937ced379fd09ecc4b874b9169ab2e5887e1be4c97c21",
+    "experiments/lora/results/phase5/lora_sensitivity_last_vs_mean_target_token_pooling.csv": "de8510b757320b566631d9259d8917653d03508f7ebdbce6f34b431f62122ab6",
+    "experiments/lora/results/phase5/lora_sensitivity_related_expression_vs_assigned_meaning.csv": "165fb70a6aa3c58f195c5d8275881af3ee77168510d0d1ec828cbd53e3491519",
+    "experiments/lora/results/phase5/lora_sensitivity_reference_token_length_matched_controls.csv": "fbc93593a5cc3f4cf2d83e1cdb85e9b596d466bc9966c16d44592ba598af9966",
+    "experiments/lora/results/phase5/lora_sensitivity_invented_token_length_matched_controls.csv": "28a3d2ad954e11ad725ff476e2a8bd74e0c5d5a4fd2e99d35fbe9d19acd68d5e",
+    "experiments/lora/results/phase5/lora_sensitivity_strict_vs_ambiguity_inclusive_semantic_adoption.csv": "9fab58374561efc6563d4b3ad375b3bab8cb3e3c05619b384d25c6af8a9bbb7f",
+    "experiments/lora/results/phase5/lora_sensitivity_human_annotated_subset_descriptive_analysis.csv": "0ea07ab4e8781d36bb466ff30c5c973c51a3d0958634249bab78cd97e41d7f68",
+    "experiments/lora/results/phase5/lora_sensitivity_conditional_semantic_precision.csv": "b81ebd8a2fa6fa2076c446588f7de53a51c2fc98000d69265a01b78f63c1f9a0",
+    "experiments/lora/results/phase5/lora_sensitivity_training_exposure_and_optimization_step_audit.csv": "9026eb3bca2d57231556d51cb5746eaaa2a5fa6c31bf5ba112e018c915c75839",
+    "experiments/lora/results/phase5/lora_training_word_exposure_audit.csv": "54fc67683cdab750dfcf7751299c97228ea1bb35bdaa473513f08c194e1e40f1",
+    "experiments/lora/results/phase5/lora_phase5_all_statistical_tests.csv": "952e8288bc28c13732f730d35910a97fe572fec7d89a31f0b5b7cfade215d7b5",
+    "experiments/lora/results/phase5/lora_phase5_statistical_family_summary.csv": "cab08b27f7ee8c23fd63dd95a64aa646e5c2fe2b16668ff7dbd3e74d799ce453"
+  },
+  "source_checksums": {
+    "full_adapter_baseline": "a27a4e089b448a1dadc8240a5f14d731b93062048c8ea0dd7b6c5e10629f48b3",
+    "layer_ablation": "8c9ee69622482efcea172c2e18462ce9d80cb425f573e1df9b8544b1a612fce0",
+    "projection_ablation": "fbb9dd98d8db4f39a15720b1f61829d530e6f14e813aff86d370fdf9c7326c78",
+    "technical_controls": "3ba258ea16a50184682a1fed25a22d64731d82faeaa73c725f689130c5eea303",
+    "specificity": "abaff9167c5eab8715ee881206dc9c18f9ff5117041b606b152ab82ac165017b",
+    "free_generation": "6da02547517f6c7a129c920e031a4ba079396614f6647e457762e908281f1488",
+    "semantic_generation": "0cd25321779260976cb0631772d56a05b3a05e15e56f11611594573a98ab34ea",
+    "semantic_alignment": "4eb8ad22d7d6ffea833d186bd8e70ac466457d8d690c6cd47467ce4763cefb4e",
+    "semantic_robustness": "322e57848f163e361086378eee8c886d7188c58b75b9f6a86d186f60df4d1501",
+    "matched_subset": "d3a7c5434c2458cae9bc83107faaeb5fbb97617d48f75a04822cf6c4ef437637",
+    "integrated_dataset": "0255e18123f55239dabc211cb0653681d357e54e88eb1c7fc0270b3ac1e9fac1",
+    "representation_relationships": "01ee620565092017dfd383a1e5d22b78277481ed4626c48adb6a2ec814bd8f47"
+  },
+  "script_sha256": "233c6e1095c563b05a50b003cf9a948cd44e590db45cdfd6d12bda64da198cfd",
+  "new_training_performed": false,
+  "new_model_inference_performed": false,
+  "status": "statistical_analyses_executed"
+}
