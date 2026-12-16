@@ -1,0 +1,91 @@
+word,part_of_speech,assigned_meaning,related_expression,unrelated_control_1,unrelated_control_2,unrelated_control_3,original_template_1,original_template_2,review_flags,revised_related_expression,revised_control_1,revised_control_2,revised_control_3,revised_template_1,revised_template_2,review_status
+andiectict,adjective,abrasive,harsh,dense,large,brief,They described it as andiectict.,It seemed andiectict.,subject and adjective compatibility review,,,,,,,pending_review
+arand,adjective,full,filled,useful,active,gentle,They described it as arand.,It seemed arand.,subject and adjective compatibility review,,,,,,,pending_review
+arphysiveny,adjective,persistent,tenacious,less warm,less bright,unclean,They described it as arphysiveny.,It seemed arphysiveny.,subject and adjective compatibility review,,,,,,,pending_review
+astace,adjective,tall,high-reaching,less bright,tenacious,less warm,They described it as astace.,It seemed astace.,subject and adjective compatibility review,,,,,,,pending_review
+atety,adjective,good,excellent,irritated,finished,sufficient,They described it as atety.,It seemed atety.,subject and adjective compatibility review,,,,,,,pending_review
+bershossy,adjective,thick,dense,harsh,brief,useful,They described it as bershossy.,It seemed bershossy.,subject and adjective compatibility review,,,,,,,pending_review
+canorch,noun,month,calendar month,spicy sausage,writing fluid,iron alloy,They mentioned the canorch.,They discussed the canorch.,,,,,,,,pending_review
+carkaran,verb,eat,consume,journey,protect,overcome,They decided to carkaran.,They wanted to carkaran.,potential missing verb complement; verb argument structure requires review,,,,,,,pending_review
+chneoust,noun,bottom,base,limb,rage,java,They mentioned the chneoust.,They discussed the chneoust.,,,,,,,,pending_review
+clighton,noun,sunset,sundown,airstrip,iron alloy,early years,They mentioned the clighton.,They discussed the clighton.,,,,,,,,pending_review
+cloge,noun,research,investigation,sunlight,disgrace,garbage,They mentioned the cloge.,They discussed the cloge.,,,,,,,,pending_review
+cogaid,adjective,savory,flavorful,irritated,merciless,finished,They described it as cogaid.,It seemed cogaid.,subject and adjective compatibility review,,,,,,,pending_review
+conit,noun,chest,torso,proof,base,rage,They mentioned the conit.,They discussed the conit.,,,,,,,,pending_review
+crudge,adjective,handy,useful,filled,gentle,harsh,They described it as crudge.,It seemed crudge.,subject and adjective compatibility review,,,,,,,pending_review
+denterp,noun,student,learner,garbage,liberty,sunlight,They mentioned the denterp.,They discussed the denterp.,,,,,,,,pending_review
+drale,adjective,darker,less bright,tenacious,high-reaching,less warm,They described it as drale.,It seemed drale.,subject and adjective compatibility review,,,,,,,pending_review
+drand,adjective,complete,finished,elevated,powerful,moderate,They described it as drand.,It seemed drand.,subject and adjective compatibility review,,,,,,,pending_review
+dualfish,noun,arm,limb,rage,java,proof,They mentioned the dualfish.,They discussed the dualfish.,,,,,,,,pending_review
+emany,noun,baby,infant,height,summit,torso,They mentioned the emany.,They discussed the emany.,,,,,,,,pending_review
+emusymb,adjective,on,active,filled,gentle,harsh,They described it as emusymb.,It seemed emusymb.,operating-state context required; subject and adjective compatibility review,,,,,,,pending_review
+equestic,adverb,frequently,often,indoors,outdoors,elsewhere,They acted equestic.,They responded equestic.,,,,,,,,pending_review
+evary,adjective,shallow,superficial,sufficient,enthusiastic,excellent,They described it as evary.,It seemed evary.,conceptual depth sense requires context; subject and adjective compatibility review,,,,,,,pending_review
+farienty,adverb,later,afterward,elsewhere,outdoors,indoors,They acted farienty.,They responded farienty.,,,,,,,,pending_review
+forad,adjective,cooler,less warm,tenacious,unclean,high-reaching,They described it as forad.,It seemed forad.,subject and adjective compatibility review,,,,,,,pending_review
+foustead,verb,defeat,overcome,consume,journey,remain,They decided to foustead.,They wanted to foustead.,potential missing verb complement; verb argument structure requires review,,,,,,,pending_review
+freaphood,noun,childhood,early years,iron alloy,greater part,moving air,They mentioned the freaphood.,They discussed the freaphood.,,,,,,,,pending_review
+hilowary,verb,sleep,slumber,call off,journey,protect,They decided to hilowary.,They wanted to hilowary.,potential missing verb complement; verb argument structure requires review,,,,,,,pending_review
+hromassy,adverb,outside,outdoors,afterward,invariably,often,They acted hromassy.,They responded hromassy.,adverb placement or predicate compatibility,,,,,,,pending_review
+iblecticed,noun,steel,iron alloy,moving air,early years,daybreak,They mentioned the iblecticed.,They discussed the iblecticed.,,,,,,,,pending_review
+iculatory,adverb,early,ahead of schedule,in this place,unlawfully,lawfully,They acted iculatory.,They responded iculatory.,,,,,,,,pending_review
+imari,verb,cancel,call off,slumber,consume,journey,They decided to imari.,They wanted to imari.,potential missing verb complement; verb argument structure requires review,,,,,,,pending_review
+iment,noun,anger,rage,base,limb,java,They mentioned the iment.,They discussed the iment.,,,,,,,,pending_review
+inflanty,adverb,here,in this place,ahead of schedule,unlawfully,lawfully,They acted inflanty.,They responded inflanty.,,,,,,,,pending_review
+inhart,noun,sunrise,daybreak,airstrip,iron alloy,early years,They mentioned the inhart.,They discussed the inhart.,,,,,,,,pending_review
+inionat,adjective,first,initial,painful,intense,filled,They described it as inionat.,It seemed inionat.,sequence-specific context required; subject and adjective compatibility review,,,,,,,pending_review
+iplat,adverb,away,elsewhere,afterward,invariably,considerably,They acted iplat.,They responded iplat.,adverb placement or predicate compatibility; location or separation context required,,,,,,,pending_review
+isommust,adverb,far,considerably,invariably,afterward,outdoors,They acted isommust.,They responded isommust.,adverb placement or predicate compatibility; degree modifier requires suitable predicate,,,,,,,pending_review
+jovelly,noun,sun,sunlight,disgrace,learner,garbage,They mentioned the jovelly.,They discussed the jovelly.,sun versus sunlight distinction,,,,,,,pending_review
+laniceny,adverb,inside,indoors,often,afterward,invariably,They acted laniceny.,They responded laniceny.,adverb placement or predicate compatibility,,,,,,,pending_review
+litin,noun,majority,greater part,early years,spicy sausage,writing fluid,They mentioned the litin.,They discussed the litin.,,,,,,,,pending_review
+llint,noun,coffee,java,base,limb,proof,They mentioned the llint.,They discussed the llint.,,,,,,,,pending_review
+lsych,noun,athlete,sportsperson,greater part,spicy sausage,writing fluid,They mentioned the lsych.,They discussed the lsych.,,,,,,,,pending_review
+ltaliced,adjective,over,finished,elevated,powerful,moderate,They described it as ltaliced.,It seemed ltaliced.,event-completion context required; subject and adjective compatibility review,,,,,,,pending_review
+maccust,adjective,bitter,painful,initial,delayed,filled,They described it as maccust.,It seemed maccust.,experiential sense requires context; subject and adjective compatibility review,,,,,,,pending_review
+mesqueng,verb,stay,remain,defeat,consume,dread,They decided to mesqueng.,They wanted to mesqueng.,potential missing verb complement; verb argument structure requires review,,,,,,,pending_review
+moripy,adjective,heavy,intense,initial,delayed,lengthy,They described it as moripy.,It seemed moripy.,colour-intensity sense requires context; subject and adjective compatibility review,,,,,,,pending_review
+mouffulp,noun,level,height,infant,canine,learner,They mentioned the mouffulp.,They discussed the mouffulp.,,,,,,,,pending_review
+nchiter,adjective,bad,poor,damp,aged,dense,They described it as nchiter.,It seemed nchiter.,subject and adjective compatibility review,,,,,,,pending_review
+ndeoust,noun,pepperoni,spicy sausage,writing fluid,calendar month,greater part,They mentioned the ndeoust.,They discussed the ndeoust.,,,,,,,,pending_review
+ndurest,noun,trash,garbage,learner,liberty,sunlight,They mentioned the ndurest.,They discussed the ndurest.,,,,,,,,pending_review
+netioncenty,adjective,enough,sufficient,flavorful,irritated,transparent,They described it as netioncenty.,It seemed netioncenty.,subject and adjective compatibility review,,,,,,,pending_review
+nnegally,adjective,wet,damp,aged,harsh,large,They described it as nnegally.,It seemed nnegally.,subject and adjective compatibility review,,,,,,,pending_review
+nottle,adjective,late,delayed,painful,intense,filled,They described it as nottle.,It seemed nottle.,subject and adjective compatibility review,,,,,,,pending_review
+ntumen,verb,travel,journey,consume,protect,overcome,They decided to ntumen.,They wanted to ntumen.,potential missing verb complement; verb argument structure requires review,,,,,,,pending_review
+onzinte,noun,freedom,liberty,garbage,sunlight,height,They mentioned the onzinte.,They discussed the onzinte.,,,,,,,,pending_review
+osatopal,adverb,illegally,unlawfully,invariably,afterward,elsewhere,They acted osatopal.,They responded osatopal.,adverb placement or predicate compatibility,,,,,,,pending_review
+ownsaw,adjective,high,elevated,finished,inactive,needless,They described it as ownsaw.,It seemed ownsaw.,subject and adjective compatibility review,,,,,,,pending_review
+peadfal,verb,fear,dread,remain,consume,journey,They decided to peadfal.,They wanted to peadfal.,potential missing verb complement; verb argument structure requires review,,,,,,,pending_review
+pircabard,adjective,eager,enthusiastic,transparent,substantial,sufficient,They described it as pircabard.,It seemed pircabard.,animate subject preferred; subject and adjective compatibility review,,,,,,,pending_review
+plogyrinesy,adjective,annoyed,irritated,flavorful,finished,sufficient,They described it as plogyrinesy.,It seemed plogyrinesy.,animate subject preferred; subject and adjective compatibility review,,,,,,,pending_review
+postry,noun,patience,forbearance,iron alloy,greater part,moving air,They mentioned the postry.,They discussed the postry.,,,,,,,,pending_review
+procky,adjective,soft,gentle,filled,useful,active,They described it as procky.,It seemed procky.,subject and adjective compatibility review,,,,,,,pending_review
+prolinage,adjective,off,inactive,elevated,needless,powerful,They described it as prolinage.,It seemed prolinage.,operating-state context required; subject and adjective compatibility review,,,,,,,pending_review
+proted,adjective,tiny,minuscule,unhurried,tenacious,less warm,They described it as proted.,It seemed proted.,subject and adjective compatibility review,,,,,,,pending_review
+pupic,verb,beat,defeat,remain,consume,journey,They decided to pupic.,They wanted to pupic.,potential missing verb complement; verb argument structure requires review,,,,,,,pending_review
+raschiblee,adjective,long,lengthy,painful,intense,filled,They described it as raschiblee.,It seemed raschiblee.,subject and adjective compatibility review,,,,,,,pending_review
+ressm,adverb,always,invariably,elsewhere,outdoors,indoors,They acted ressm.,They responded ressm.,adverb placement or predicate compatibility; frequency adverb placement,,,,,,,pending_review
+rotchish,adjective,unnecessary,needless,elevated,inactive,powerful,They described it as rotchish.,It seemed rotchish.,subject and adjective compatibility review,,,,,,,pending_review
+scater,adjective,big,large,harsh,filled,useful,They described it as scater.,It seemed scater.,subject and adjective compatibility review,,,,,,,pending_review
+schiddy,noun,shame,disgrace,sunlight,learner,garbage,They mentioned the schiddy.,They discussed the schiddy.,,,,,,,,pending_review
+skyronee,noun,strip,airstrip,daybreak,sundown,early years,They mentioned the skyronee.,They discussed the skyronee.,airstrip sense not explicitly supported,,,,,,,pending_review
+soaret,noun,evidence,proof,torso,limb,infant,They mentioned the soaret.,They discussed the soaret.,,,,,,,,pending_review
+sounginal,adjective,clear,transparent,substantial,sufficient,enthusiastic,They described it as sounginal.,It seemed sounginal.,subject and adjective compatibility review,,,,,,,pending_review
+sphonal,adjective,strong,powerful,finished,inactive,needless,They described it as sphonal.,It seemed sphonal.,subject and adjective compatibility review,,,,,,,pending_review
+splovaldy,adverb,legally,lawfully,outdoors,afterward,elsewhere,They acted splovaldy.,They responded splovaldy.,,,,,,,,pending_review
+spriburry,adjective,mild,moderate,finished,inactive,needless,They described it as spriburry.,It seemed spriburry.,subject and adjective compatibility review,,,,,,,pending_review
+sterd,adjective,cruel,merciless,flavorful,finished,sufficient,They described it as sterd.,It seemed sterd.,subject and adjective compatibility review,,,,,,,pending_review
+sudgeoung,adjective,dirty,unclean,tenacious,less warm,high-reaching,They described it as sudgeoung.,It seemed sudgeoung.,subject and adjective compatibility review,,,,,,,pending_review
+tateler,noun,wind,moving air,iron alloy,early years,greater part,They mentioned the tateler.,They discussed the tateler.,,,,,,,,pending_review
+tately,adjective,short,brief,harsh,dense,useful,They described it as tately.,It seemed tately.,subject and adjective compatibility review,,,,,,,pending_review
+tedfibly,adjective,slow,unhurried,minuscule,less warm,less bright,They described it as tedfibly.,It seemed tedfibly.,subject and adjective compatibility review,,,,,,,pending_review
+telsy,noun,dog,canine,height,summit,learner,They mentioned the telsy.,They discussed the telsy.,,,,,,,,pending_review
+terbormia,noun,styrofoam,polystyrene foam,sportsperson,forbearance,calendar month,They mentioned the terbormia.,They discussed the terbormia.,,,,,,,,pending_review
+tiond,verb,attend,be present at,slumber,overcome,consume,They decided to tiond.,They wanted to tiond.,potential missing verb complement; verb argument structure requires review,,,,,,,pending_review
+tivitery,adjective,large,substantial,transparent,enthusiastic,excellent,They described it as tivitery.,It seemed tivitery.,subject and adjective compatibility review,,,,,,,pending_review
+trusy,noun,top,summit,infant,canine,learner,They mentioned the trusy.,They discussed the trusy.,,,,,,,,pending_review
+tuder,adjective,old,aged,damp,harsh,dense,They described it as tuder.,It seemed tuder.,subject and adjective compatibility review,,,,,,,pending_review
+ubjuned,noun,snow,frozen precipitation,spicy sausage,writing fluid,greater part,They mentioned the ubjuned.,They discussed the ubjuned.,,,,,,,,pending_review
+welst,verb,guard,protect,consume,journey,remain,They decided to welst.,They wanted to welst.,potential missing verb complement; verb argument structure requires review,,,,,,,pending_review
+xivety,noun,ink,writing fluid,spicy sausage,calendar month,greater part,They mentioned the xivety.,They discussed the xivety.,,,,,,,,pending_review

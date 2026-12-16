@@ -1,0 +1,59 @@
+{
+  "step": 137,
+  "unique_words": 90,
+  "source_records": 360,
+  "adapter_conditions": [
+    "low_freq_low_div",
+    "low_freq_high_div",
+    "high_freq_low_div",
+    "high_freq_high_div"
+  ],
+  "vocabulary_splits": [
+    "all_words",
+    "discovery",
+    "specificity_control"
+  ],
+  "probe_families": [
+    "neutral",
+    "contextual"
+  ],
+  "pooling_methods": [
+    "last_target_token",
+    "mean_target_tokens"
+  ],
+  "representation_layers": [
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27
+  ],
+  "representation_metrics": [
+    "delta_related_alignment",
+    "delta_meaning_alignment",
+    "delta_reference_matched_alignment"
+  ],
+  "correlation_methods": [
+    "pearson",
+    "spearman"
+  ],
+  "relationship_records": 17280,
+  "status_counts": {
+    "valid": 16992,
+    "constant_outcome": 288
+  },
+  "valid_correlation_pairs": 16992,
+  "aggregation_unit": "word_within_adapter_condition",
+  "missing_values_preserved": true,
+  "inferential_tests_performed": false,
+  "semantic_annotation_status": "mixed_existing_human_and_preliminary",
+  "source_dataset_sha256": "0255e18123f55239dabc211cb0653681d357e54e88eb1c7fc0270b3ac1e9fac1",
+  "source_audit_sha256": "f0aa5c2e9808dcd3c9f279271eccb8c36610c43933d731bc9bfab999b7a3aae8",
+  "output_sha256": "01ee620565092017dfd383a1e5d22b78277481ed4626c48adb6a2ec814bd8f47",
+  "new_training_performed": false,
+  "runtime_seconds": 1.68,
+  "status": "representation_relationships_complete"
+}

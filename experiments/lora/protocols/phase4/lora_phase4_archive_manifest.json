@@ -1,0 +1,12 @@
+{
+  "original_path": "experiments/lora/results/phase4/lora_semantic_alignment_scores.jsonl",
+  "archive_path": "experiments/lora/results/phase4/lora_semantic_alignment_scores.jsonl.gz",
+  "record_count": 126000,
+  "original_sha256": "45490596a9d877f7bac67e1b27235e322502613d77f32d04cd2181555a25012e",
+  "archive_sha256": "075488c18d3b8acbea3478b0106c68bd8fb27b7dc4674c6e0407366b1df43174",
+  "original_size_bytes": 222039342,
+  "archive_size_bytes": 22050116,
+  "decompressed_sha256": "45490596a9d877f7bac67e1b27235e322502613d77f32d04cd2181555a25012e",
+  "lossless_verification": true,
+  "restore_command": "gzip -dc experiments/lora/results/phase4/lora_semantic_alignment_scores.jsonl.gz > experiments/lora/results/phase4/lora_semantic_alignment_scores.jsonl"
+}
