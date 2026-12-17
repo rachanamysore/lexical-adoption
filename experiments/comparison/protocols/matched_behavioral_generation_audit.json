@@ -1,0 +1,28 @@
+{
+  "step": 168,
+  "model": "mlx-community/Qwen2.5-1.5B-Instruct-4bit",
+  "dataset_manifest_sha256": "ed18db4f90f5b21ac92ba313979fe2f50ddf801aceecfad7bc2ad7b2c72d00f3",
+  "pilot_audit_sha256": "1b5e93bcd15ab28a2d777fe30ec46a7f5a455a275111bb3da3faa6b3057cba90",
+  "protocol_fingerprint": "df7905cf8299f9ed91ee7b25aa69e7fe995d6494fbb44255007d44baac859eee",
+  "unique_words": 90,
+  "evaluation_prompts": 180,
+  "new_generations": 1170,
+  "reused_original_responses": 450,
+  "complete_behavioral_records": 1620,
+  "pilot_response_matches": 26,
+  "duplicate_outcomes": 0,
+  "overall_summaries": 9,
+  "context_summaries": 18,
+  "checkpoint_sha256": "477a9463573914e78a244d1c9e664064339729082a58d7cd2b60a13aca235bae",
+  "output_checksums": {
+    "matched_new_generation_scores.jsonl": "477a9463573914e78a244d1c9e664064339729082a58d7cd2b60a13aca235bae",
+    "matched_behavioral_scores.jsonl": "0658317310fbb6258ff8884ecf2f0a66d3066445fc49bc602de3589f8a71039e",
+    "matched_behavioral_summary.csv": "23a8b93808509671c49a7031e6652176974f5bb4b167ef673f1e57bf742e93c6",
+    "matched_behavioral_by_context.csv": "c9ea6a1c310569389962c998c298406469f0c76dda31994c0e37c76a5e2f1091"
+  },
+  "semantic_adjudication_performed": false,
+  "statistical_tests_performed": false,
+  "new_training_performed": false,
+  "runtime_seconds": 162.35,
+  "status": "matched_behavioral_generation_complete"
+}

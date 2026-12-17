@@ -1,0 +1,10 @@
+method,model_condition,context,responses,unique_words,lexical_adoptions,lexical_adoption_rate,lexical_adoption_pct
+BASE,BASE,all,180,90,0,0.0,0.0
+LoRA,low_freq_low_div,all,180,90,29,0.16111111111111112,16.11111111111111
+LoRA,low_freq_high_div,all,180,90,50,0.2777777777777778,27.77777777777778
+LoRA,high_freq_low_div,all,180,90,68,0.37777777777777777,37.77777777777778
+LoRA,high_freq_high_div,all,180,90,113,0.6277777777777778,62.77777777777778
+ICL,low_freq_low_div,all,180,90,110,0.6111111111111112,61.111111111111114
+ICL,low_freq_high_div,all,180,90,129,0.7166666666666667,71.66666666666667
+ICL,high_freq_low_div,all,180,90,139,0.7722222222222223,77.22222222222223
+ICL,high_freq_high_div,all,180,90,165,0.9166666666666666,91.66666666666667

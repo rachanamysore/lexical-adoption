@@ -1,0 +1,29 @@
+{
+  "step": 172,
+  "source_commit": "9ad3cac02f4270890b4fba1d1811710a0b5fa605",
+  "analysis_type": "cross_method_evidence_synthesis",
+  "matched_behavioral_design": {
+    "words": 90,
+    "contexts": [
+      "shipping",
+      "community events"
+    ],
+    "conditions": 4,
+    "total_responses": 1620
+  },
+  "mechanistic_source_designs": {
+    "ICL": "activation_patching_and_residual_transfer",
+    "LoRA": "reversible_adapter_ablation"
+  },
+  "comparison_rules": {
+    "raw_causal_effects": "within_method_only",
+    "normalized_layer_profiles": "within_source_profile_only",
+    "representation_metrics": "retain_original_definitions",
+    "statistical_results": "retain_original_correction_families",
+    "behavioral_comparisons": "matched_word_level_analysis",
+    "semantic_results": "mixed_human_preliminary"
+  },
+  "new_cross_method_mechanistic_hypothesis_tests": false,
+  "new_training": false,
+  "new_inference": false
+}

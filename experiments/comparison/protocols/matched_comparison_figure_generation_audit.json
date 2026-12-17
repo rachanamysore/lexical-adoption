@@ -1,0 +1,524 @@
+{
+  "step": 173,
+  "source_commit": "9ad3cac02f4270890b4fba1d1811710a0b5fa605",
+  "main_figures": 10,
+  "supplementary_figures": 6,
+  "total_figures": 16,
+  "export_formats": [
+    "pdf",
+    "svg",
+    "png"
+  ],
+  "png_dpi": 600,
+  "total_figure_files": 48,
+  "publication_tables": 8,
+  "figure_caption_records": 16,
+  "verified_local_sources": 34,
+  "verified_frozen_source_tables": 49,
+  "additional_frozen_source_checksums": {
+    "experiments/lora/results/phase3/lora_free_generation_scores.jsonl": "6da02547517f6c7a129c920e031a4ba079396614f6647e457762e908281f1488"
+  },
+  "upstream_audit_checksums": {
+    "matched_semantic_merge_audit.json": "15dfbe58c83a888c87a9d6b37e258dcb5fa8e6389ce5411f5cccb2d4baedddad",
+    "matched_behavioral_statistics_audit.json": "4ddb5112191688c540db93e0f3daf089ea8c0c30ac692842a1ffb86ab723eed5",
+    "matched_semantic_statistics_audit.json": "9aa329a6834a69cbb3c27117e4cb497cc38afbff430efde11dca69a8fca70cb3",
+    "matched_mechanistic_synthesis_audit.json": "adbc87264ad923473a57a2dd603721c50c2121f14545be8f9ca621a0f6dc46e5"
+  },
+  "source_checksums": {
+    "results/matched_semantic_scores.jsonl": "0d103c3c6c4290d090032f19eeab50a991f01880138dbafb4352a89550ca9278",
+    "data/semantic_review/matched_semantic_all_annotations.jsonl": "a6b1c9fec811198e5cad46139cf4e0153d438f7ea982e7ba501b097a6088e473",
+    "results/matched_semantic_condition_summary.csv": "64ca12753595a8df7203b35b054dba3580780654520ba38e186cfa3493c0f7cd",
+    "results/matched_semantic_context_summary.csv": "8ea919f7888fbcb9d4c46e403af7611d4d19d5fbc92c2515678631a6c0e3d713",
+    "results/matched_semantic_method_summary.csv": "b44c6fa47ce4a39b0b9d4ef70bf142878fac7f7eae90f097b4499bfe0281614d",
+    "results/matched_behavioral_statistics.csv": "7a83b148d2d764bf403dc184c1d0498fec452b3cb2c186fafa4f1d31985da64f",
+    "results/matched_behavioral_word_contrasts.csv": "e9be3a2e7de67a22061ae256e082544d9aa5625647fce323af656d22edcc40e7",
+    "results/matched_behavioral_word_rates.csv": "c0c4876f44aeb7fcd5ed4b38f213f5a9323ce0d2c57a6f0a94eaba1904efc2bf",
+    "results/matched_behavioral_discordance.csv": "23523d5c74e018c854718749d9427cf0acb47755b7284e3c72dc0f470c9c1ac0",
+    "results/matched_semantic_statistics.csv": "33bb4cdaa4485b14e00f1f16dac0d4619d7eda2b94620086b0784b466e462833",
+    "results/matched_semantic_word_contrasts.csv": "007b93fcae020803911e5ebbf50b9017fba8a3be31503e642dc7b4fd68e0724b",
+    "results/matched_semantic_word_rates.csv": "389c2ca815fc98a8bfb8c478ced39d7b4431908b3123a1de3f3bb90d3fc3283b",
+    "results/matched_semantic_factorial_summary.csv": "3be218753c81546997518aad95d2708edb7aa11f4e655c2a4d1e282b4145f94b",
+    "results/matched_semantic_statistical_family_summary.csv": "f05adc547cc52e016c531584915a9776bcab275a1f618c0b5bef65450162d78b",
+    "results/matched_semantic_conditional_precision.csv": "7581ac33278a28fc1c4d6f68c8bd89854ce29646bf1a23116a0fb9727d94a8e9",
+    "results/matched_semantic_discordance.csv": "c65cbb8e7250d0cbd6ddc0acb903876ce73d71417af914175029bd7efe498b83",
+    "results/matched_semantic_annotation_provenance.csv": "d1e3c00e9ef831c7477a8cc5a5891f15aea1dd19e0c7a59c71d03e0e679274d7",
+    "results/matched_semantic_provenance_bounds.csv": "b0d07a791045448264a3d8e1a2ec5ab17cd0ca758aa40dcc5664b22d06aeeb4d",
+    "results/matched_semantic_preliminary_only_summary.csv": "f2eb4b0d98f220ba208fe9dc08a8d83be795d78d7192e55076a0843aef64975a",
+    "results/matched_semantic_ambiguity_sensitivity.csv": "41d22e0ffdef73be1e82bb3ab4a26a5d1bac253b5c7b2f9ff9a5f512300d4b94",
+    "results/matched_mechanistic_source_inventory.csv": "10b1eafe03c045862b464659a48609e6383698b3b1d374b90912007a63c4eca5",
+    "results/matched_mechanistic_source_evidence.csv": "b5583b899cbf824c1d6c635e4c85009d04c83d5b67448ca7c991db3eb8802f95",
+    "results/matched_mechanistic_layer_schema.csv": "55b67309e8cd677607d6fb5cbead949ddeaf185370f62ddb55769ec6fe26bfe1",
+    "results/matched_mechanistic_component_evidence.csv": "ac08d3a5298f77be8fd1d090fc4917c692689a0a2ff8ce86b82fec69e448a1a6",
+    "results/matched_mechanistic_specificity_evidence.csv": "443a82d7dae50bf4d9885bdd0380d34a3f1284147b3aa1675eb821422009bd45",
+    "results/matched_mechanistic_representation_evidence.csv": "97790fdc2f4ca2c4f6d39e12871211183464c8ef8f900f068409d5fa0474a588",
+    "results/matched_mechanistic_generation_evidence.csv": "830c3b5487db2e6e1e6d2ed3dafe22338b883dde8aee080a5c42e44c1390c38a",
+    "results/matched_mechanistic_behavioral_semantic_evidence.csv": "c11dc92bee862b26619664e9bfbcc4978d3130cf58dc0b26492c32aabbac709f",
+    "results/matched_mechanistic_key_behavioral_results.csv": "5feaaf2f037d42d4c98c82a729e6b294c9c20de336dd38344850b4999de2c8f5",
+    "results/matched_mechanistic_evidence_matrix.csv": "8b3cde4126380b62a50217350c989cc345d4637591d0b836c1c8d4469dd944a8",
+    "results/matched_mechanistic_icl_key_findings.csv": "8f4c25f38d551e9ecf9b5e57c6cf8119fa23e6cf464ef6d1486d20525fb2471e",
+    "results/matched_mechanistic_lora_family_findings.csv": "c406ab51e4f683de624067ca66a98845f664fa910c55212b319196b0f1afc81b",
+    "results/matched_mechanistic_normalized_layer_profiles.csv": "ac696ad5dca3b39de6e8f1294b015b985cb2cce58b9cb850bb6d65e65fb24da3",
+    "results/matched_mechanistic_synthesis.md": "9675642305fbe97836b01742706c0eab2e5ae938ec4893c1dfca2f834787a965"
+  },
+  "figure_files": [
+    {
+      "figure": "figure_01_matched_experimental_design",
+      "format": "pdf",
+      "path": "figures/figure_01_matched_experimental_design.pdf",
+      "sha256": "289f053ef554e7555861d29e514203cc841bfd5ec2c189263f52d6bdcd0f3d63",
+      "size_bytes": 18801
+    },
+    {
+      "figure": "figure_01_matched_experimental_design",
+      "format": "svg",
+      "path": "figures/figure_01_matched_experimental_design.svg",
+      "sha256": "5de846f7c819dbb7f73d6258b3dbc056d20f83d093b536cb3d412a892e4f39de",
+      "size_bytes": 8689
+    },
+    {
+      "figure": "figure_01_matched_experimental_design",
+      "format": "png",
+      "path": "figures/figure_01_matched_experimental_design.png",
+      "sha256": "7296ab6ef75c45ef3356b59c6bd44b3b93495434395d83049cac740e6cc8d695",
+      "size_bytes": 346448
+    },
+    {
+      "figure": "figure_02_lexical_adoption",
+      "format": "pdf",
+      "path": "figures/figure_02_lexical_adoption.pdf",
+      "sha256": "3261127e049ec020951631806b13c2223cc07424cc98eb8edad8d35a6bd8d6f7",
+      "size_bytes": 17885
+    },
+    {
+      "figure": "figure_02_lexical_adoption",
+      "format": "svg",
+      "path": "figures/figure_02_lexical_adoption.svg",
+      "sha256": "e286f273ffd4433eaa65ecc2195ff62110639a322f8ec0b2013d51893937f959",
+      "size_bytes": 12008
+    },
+    {
+      "figure": "figure_02_lexical_adoption",
+      "format": "png",
+      "path": "figures/figure_02_lexical_adoption.png",
+      "sha256": "71a509a559ab7780bca6bf3820e832c9372b9ad3d4d2bfcd17e8f5b45fa88fd1",
+      "size_bytes": 138757
+    },
+    {
+      "figure": "figure_03_factorial_effects",
+      "format": "pdf",
+      "path": "figures/figure_03_factorial_effects.pdf",
+      "sha256": "c77f131457cabcf6cb1ca986e97ef388fe214ead23adcbe89fa099c3a2eb7f23",
+      "size_bytes": 26573
+    },
+    {
+      "figure": "figure_03_factorial_effects",
+      "format": "svg",
+      "path": "figures/figure_03_factorial_effects.svg",
+      "sha256": "6146239a40b401c41d51c1c76f1355227294fcedbfd13aa89f552ff1aa53e79e",
+      "size_bytes": 25494
+    },
+    {
+      "figure": "figure_03_factorial_effects",
+      "format": "png",
+      "path": "figures/figure_03_factorial_effects.png",
+      "sha256": "fa30098f2db69d65c0da1199f42fdfae7db501c912b829c8818d4967cee57d59",
+      "size_bytes": 223341
+    },
+    {
+      "figure": "figure_04_context_specific_adoption",
+      "format": "pdf",
+      "path": "figures/figure_04_context_specific_adoption.pdf",
+      "sha256": "515bcf7bbca343a3332366e795d9bbac92fd9658dc642c4f65b488bb7ef03679",
+      "size_bytes": 20025
+    },
+    {
+      "figure": "figure_04_context_specific_adoption",
+      "format": "svg",
+      "path": "figures/figure_04_context_specific_adoption.svg",
+      "sha256": "0a9db21610758825eaa674023097e22403239eb38bd338dcc8abef6c67c4c671",
+      "size_bytes": 21731
+    },
+    {
+      "figure": "figure_04_context_specific_adoption",
+      "format": "png",
+      "path": "figures/figure_04_context_specific_adoption.png",
+      "sha256": "01a2f478f340f5f534da6ed2ee83adb9f722a52b91530fe6e304f98c251045a4",
+      "size_bytes": 228594
+    },
+    {
+      "figure": "figure_05_strict_semantic_adoption",
+      "format": "pdf",
+      "path": "figures/figure_05_strict_semantic_adoption.pdf",
+      "sha256": "8fb3c93409a87732f2c213ed6115664e070056f46c9c2e63b0de6ba96fffd415",
+      "size_bytes": 18801
+    },
+    {
+      "figure": "figure_05_strict_semantic_adoption",
+      "format": "svg",
+      "path": "figures/figure_05_strict_semantic_adoption.svg",
+      "sha256": "7a643487dd1ba346c180c41520d9fbbc7ddf07b0233f6c030fd49266630ebfeb",
+      "size_bytes": 12030
+    },
+    {
+      "figure": "figure_05_strict_semantic_adoption",
+      "format": "png",
+      "path": "figures/figure_05_strict_semantic_adoption.png",
+      "sha256": "8d91c2876a6b9495c680084a8721c6c74633eb88836788ad84163c1f34b70875",
+      "size_bytes": 148195
+    },
+    {
+      "figure": "figure_06_inclusive_semantic_adoption",
+      "format": "pdf",
+      "path": "figures/figure_06_inclusive_semantic_adoption.pdf",
+      "sha256": "18a3b1aed986705773c3bb1911a0351e02b40e0d9255237e8f98fedaa2130576",
+      "size_bytes": 19260
+    },
+    {
+      "figure": "figure_06_inclusive_semantic_adoption",
+      "format": "svg",
+      "path": "figures/figure_06_inclusive_semantic_adoption.svg",
+      "sha256": "65eaf22d7e610575170260cd5b144a496ba7344619176299957ccab536712da6",
+      "size_bytes": 20429
+    },
+    {
+      "figure": "figure_06_inclusive_semantic_adoption",
+      "format": "png",
+      "path": "figures/figure_06_inclusive_semantic_adoption.png",
+      "sha256": "e6551fc2f87dc4de9a7448241bff0921e67587f2a5ebc312b8520b26c00aa9a0",
+      "size_bytes": 259134
+    },
+    {
+      "figure": "figure_07_conditional_semantic_precision",
+      "format": "pdf",
+      "path": "figures/figure_07_conditional_semantic_precision.pdf",
+      "sha256": "44c2d8de401a31257276eba616e9e609a65461f8c24806ed8d70feab3b4565c8",
+      "size_bytes": 21044
+    },
+    {
+      "figure": "figure_07_conditional_semantic_precision",
+      "format": "svg",
+      "path": "figures/figure_07_conditional_semantic_precision.svg",
+      "sha256": "8072d813a239fa3e3d7d1569015613f086f0a4d7a4ada878fbae706cfff23357",
+      "size_bytes": 24901
+    },
+    {
+      "figure": "figure_07_conditional_semantic_precision",
+      "format": "png",
+      "path": "figures/figure_07_conditional_semantic_precision.png",
+      "sha256": "fe6d4eb04277dd290d543ea7c65e789b6cd07a3bd2122efafeb95a4ee6881fd2",
+      "size_bytes": 308634
+    },
+    {
+      "figure": "figure_08_causal_layer_localization",
+      "format": "pdf",
+      "path": "figures/figure_08_causal_layer_localization.pdf",
+      "sha256": "69bfdef25764abf28d540e28216050ecbdf7005b99357265eefe377913c209c2",
+      "size_bytes": 29167
+    },
+    {
+      "figure": "figure_08_causal_layer_localization",
+      "format": "svg",
+      "path": "figures/figure_08_causal_layer_localization.svg",
+      "sha256": "27c16b45a5a17afdf2f418554d249b0292c0288b2d9928386196cf94dbbd8f74",
+      "size_bytes": 36850
+    },
+    {
+      "figure": "figure_08_causal_layer_localization",
+      "format": "png",
+      "path": "figures/figure_08_causal_layer_localization.png",
+      "sha256": "8ebb9ead13e99b1a4a5cbc98b747304f1aee3a27f5c4b82167edfc87e536b93c",
+      "size_bytes": 675013
+    },
+    {
+      "figure": "figure_09_free_generation_validation",
+      "format": "pdf",
+      "path": "figures/figure_09_free_generation_validation.pdf",
+      "sha256": "b3779dd7e0cb7c2e853bb3bedfaa0f4eb85b9e90c293a32ed1aec547310fb7de",
+      "size_bytes": 24351
+    },
+    {
+      "figure": "figure_09_free_generation_validation",
+      "format": "svg",
+      "path": "figures/figure_09_free_generation_validation.svg",
+      "sha256": "f5744fb66313244ff025d398d11a57a9b5627facdffbe500951920a743c1028b",
+      "size_bytes": 19314
+    },
+    {
+      "figure": "figure_09_free_generation_validation",
+      "format": "png",
+      "path": "figures/figure_09_free_generation_validation.png",
+      "sha256": "5d5b61e840d4af49b8fb24be389d5b65fba711d9c2489fc79c98d5b2a45c5b7d",
+      "size_bytes": 268673
+    },
+    {
+      "figure": "figure_10_semantic_representation_evidence",
+      "format": "pdf",
+      "path": "figures/figure_10_semantic_representation_evidence.pdf",
+      "sha256": "242162fc547b9e64a0208b84bfd559286378d455b381946b486999148f7b0576",
+      "size_bytes": 25962
+    },
+    {
+      "figure": "figure_10_semantic_representation_evidence",
+      "format": "svg",
+      "path": "figures/figure_10_semantic_representation_evidence.svg",
+      "sha256": "67c8eecb31c2855f05655d0fb47ea1cef4caeab748cfad9792c28d6ac8447856",
+      "size_bytes": 20250
+    },
+    {
+      "figure": "figure_10_semantic_representation_evidence",
+      "format": "png",
+      "path": "figures/figure_10_semantic_representation_evidence.png",
+      "sha256": "5face7a61a352c09f55185f194d14a4b65b8cd1ec8d4370845a3727336cff258",
+      "size_bytes": 339993
+    },
+    {
+      "figure": "supplementary_01_statistical_summary",
+      "format": "pdf",
+      "path": "figures/supplementary_01_statistical_summary.pdf",
+      "sha256": "9d9db86f0e2c1e762457b4451f257d62a387e2810d0a1aa074827be7af357d90",
+      "size_bytes": 21708
+    },
+    {
+      "figure": "supplementary_01_statistical_summary",
+      "format": "svg",
+      "path": "figures/supplementary_01_statistical_summary.svg",
+      "sha256": "13d96ee984fc2f89fc250ad585b29a0071a1e5982df18aa6c4f43c032a8aa00f",
+      "size_bytes": 10082
+    },
+    {
+      "figure": "supplementary_01_statistical_summary",
+      "format": "png",
+      "path": "figures/supplementary_01_statistical_summary.png",
+      "sha256": "643ab288f8f134be8b028c2bdbf1703b5cac90acce33ad56329db38232715206",
+      "size_bytes": 149857
+    },
+    {
+      "figure": "supplementary_02_annotation_provenance",
+      "format": "pdf",
+      "path": "figures/supplementary_02_annotation_provenance.pdf",
+      "sha256": "2a2893683b92f178eb9988e18583b9f10b761187e86109791106aef0a88f4010",
+      "size_bytes": 18133
+    },
+    {
+      "figure": "supplementary_02_annotation_provenance",
+      "format": "svg",
+      "path": "figures/supplementary_02_annotation_provenance.svg",
+      "sha256": "ba44e8cb091969cdff31c153789902226bdc81d20edb677a156cb4f314210de3",
+      "size_bytes": 9308
+    },
+    {
+      "figure": "supplementary_02_annotation_provenance",
+      "format": "png",
+      "path": "figures/supplementary_02_annotation_provenance.png",
+      "sha256": "3c03f16d51c31622106a6e3a0de1104a35d9601f990e768cba4a878d53fadd88",
+      "size_bytes": 149036
+    },
+    {
+      "figure": "supplementary_03_ambiguity_sensitivity",
+      "format": "pdf",
+      "path": "figures/supplementary_03_ambiguity_sensitivity.pdf",
+      "sha256": "ea68ca92cc4f50aa605945f52ab71bf5b1b1562d9b6618da0b9f3b9933947010",
+      "size_bytes": 22461
+    },
+    {
+      "figure": "supplementary_03_ambiguity_sensitivity",
+      "format": "svg",
+      "path": "figures/supplementary_03_ambiguity_sensitivity.svg",
+      "sha256": "8dd83706103a7d2f203d92145aed033d316c385d96c60cf97e769c9e5908e0e9",
+      "size_bytes": 13166
+    },
+    {
+      "figure": "supplementary_03_ambiguity_sensitivity",
+      "format": "png",
+      "path": "figures/supplementary_03_ambiguity_sensitivity.png",
+      "sha256": "8f75dd4f3759834393254776dcd483e15763af82658961de977ee4f81677c394",
+      "size_bytes": 287235
+    },
+    {
+      "figure": "supplementary_04_training_exposure",
+      "format": "pdf",
+      "path": "figures/supplementary_04_training_exposure.pdf",
+      "sha256": "bc1db69d888dfc11bcfe4701a4e94a2b333fbaeab320cce8c79e48099061f156",
+      "size_bytes": 18167
+    },
+    {
+      "figure": "supplementary_04_training_exposure",
+      "format": "svg",
+      "path": "figures/supplementary_04_training_exposure.svg",
+      "sha256": "8833da4e650d0c4e42d08d1c89b8f1256b3d9a68591b88b9c007292bfd87cf17",
+      "size_bytes": 20653
+    },
+    {
+      "figure": "supplementary_04_training_exposure",
+      "format": "png",
+      "path": "figures/supplementary_04_training_exposure.png",
+      "sha256": "8a2c90a9df44b95340711fb5db96c9db66e944a00b74d697531b6990f3b0d89c",
+      "size_bytes": 198149
+    },
+    {
+      "figure": "supplementary_05_representation_relationships",
+      "format": "pdf",
+      "path": "figures/supplementary_05_representation_relationships.pdf",
+      "sha256": "0687b06f5b4c1e39ad333b3380bccc40c6603515a92cd5de555928b348cf9d3f",
+      "size_bytes": 28866
+    },
+    {
+      "figure": "supplementary_05_representation_relationships",
+      "format": "svg",
+      "path": "figures/supplementary_05_representation_relationships.svg",
+      "sha256": "e63ba49b592eda4f73f25d407964142c58c150fd1c1a35aeeffc726f822740d9",
+      "size_bytes": 17552
+    },
+    {
+      "figure": "supplementary_05_representation_relationships",
+      "format": "png",
+      "path": "figures/supplementary_05_representation_relationships.png",
+      "sha256": "434560e8702a899e076415aa3e7f11ceb64e2c14a6d8a421945b6233cf83d43e",
+      "size_bytes": 283259
+    },
+    {
+      "figure": "supplementary_06_verification_bounds",
+      "format": "pdf",
+      "path": "figures/supplementary_06_verification_bounds.pdf",
+      "sha256": "6520421a68b08ca4b25fdf5e5e803decf7183d3e7506efea568ea9189b234100",
+      "size_bytes": 22323
+    },
+    {
+      "figure": "supplementary_06_verification_bounds",
+      "format": "svg",
+      "path": "figures/supplementary_06_verification_bounds.svg",
+      "sha256": "db7b72e2f0fe7198e364fc8aea2b46e8fd1eb1819e4a1678fbeef9cf9f30a7bc",
+      "size_bytes": 9432
+    },
+    {
+      "figure": "supplementary_06_verification_bounds",
+      "format": "png",
+      "path": "figures/supplementary_06_verification_bounds.png",
+      "sha256": "6bc67392bca02c64c3f7cc462723d8c8b0cf8933fc714f46757b71811574263e",
+      "size_bytes": 139626
+    }
+  ],
+  "table_files": [
+    {
+      "table": "table_01_matched_adoption",
+      "path": "results/publication_tables/table_01_matched_adoption.csv",
+      "records": 11,
+      "sha256": "bca1c854ed86290b5049cd3597f6d2865ee0639ef2a84c7365cc51a3d25d62ac"
+    },
+    {
+      "table": "table_02_lexical_statistics",
+      "path": "results/publication_tables/table_02_lexical_statistics.csv",
+      "records": 39,
+      "sha256": "7a83b148d2d764bf403dc184c1d0498fec452b3cb2c186fafa4f1d31985da64f"
+    },
+    {
+      "table": "table_03_semantic_statistics",
+      "path": "results/publication_tables/table_03_semantic_statistics.csv",
+      "records": 84,
+      "sha256": "33bb4cdaa4485b14e00f1f16dac0d4619d7eda2b94620086b0784b466e462833"
+    },
+    {
+      "table": "table_04_conditional_precision",
+      "path": "results/publication_tables/table_04_conditional_precision.csv",
+      "records": 30,
+      "sha256": "7581ac33278a28fc1c4d6f68c8bd89854ce29646bf1a23116a0fb9727d94a8e9"
+    },
+    {
+      "table": "table_05_mechanistic_evidence",
+      "path": "results/publication_tables/table_05_mechanistic_evidence.csv",
+      "records": 8,
+      "sha256": "8b3cde4126380b62a50217350c989cc345d4637591d0b836c1c8d4469dd944a8"
+    },
+    {
+      "table": "table_06_annotation_provenance",
+      "path": "results/publication_tables/table_06_annotation_provenance.csv",
+      "records": 60,
+      "sha256": "d1e3c00e9ef831c7477a8cc5a5891f15aea1dd19e0c7a59c71d03e0e679274d7"
+    },
+    {
+      "table": "table_07_training_exposure",
+      "path": "results/publication_tables/table_07_training_exposure.csv",
+      "records": 4,
+      "sha256": "ad95626c2587478f71289fe78ea69546ed126d39198bdabf610d6c932d6ad879"
+    },
+    {
+      "table": "table_08_ambiguity_sensitivity",
+      "path": "results/publication_tables/table_08_ambiguity_sensitivity.csv",
+      "records": 42,
+      "sha256": "41d22e0ffdef73be1e82bb3ab4a26a5d1bac253b5c7b2f9ff9a5f512300d4b94"
+    }
+  ],
+  "output_checksums": {
+    "figures/figure_01_matched_experimental_design.pdf": "289f053ef554e7555861d29e514203cc841bfd5ec2c189263f52d6bdcd0f3d63",
+    "figures/figure_01_matched_experimental_design.svg": "5de846f7c819dbb7f73d6258b3dbc056d20f83d093b536cb3d412a892e4f39de",
+    "figures/figure_01_matched_experimental_design.png": "7296ab6ef75c45ef3356b59c6bd44b3b93495434395d83049cac740e6cc8d695",
+    "figures/figure_02_lexical_adoption.pdf": "3261127e049ec020951631806b13c2223cc07424cc98eb8edad8d35a6bd8d6f7",
+    "figures/figure_02_lexical_adoption.svg": "e286f273ffd4433eaa65ecc2195ff62110639a322f8ec0b2013d51893937f959",
+    "figures/figure_02_lexical_adoption.png": "71a509a559ab7780bca6bf3820e832c9372b9ad3d4d2bfcd17e8f5b45fa88fd1",
+    "figures/figure_03_factorial_effects.pdf": "c77f131457cabcf6cb1ca986e97ef388fe214ead23adcbe89fa099c3a2eb7f23",
+    "figures/figure_03_factorial_effects.svg": "6146239a40b401c41d51c1c76f1355227294fcedbfd13aa89f552ff1aa53e79e",
+    "figures/figure_03_factorial_effects.png": "fa30098f2db69d65c0da1199f42fdfae7db501c912b829c8818d4967cee57d59",
+    "figures/figure_04_context_specific_adoption.pdf": "515bcf7bbca343a3332366e795d9bbac92fd9658dc642c4f65b488bb7ef03679",
+    "figures/figure_04_context_specific_adoption.svg": "0a9db21610758825eaa674023097e22403239eb38bd338dcc8abef6c67c4c671",
+    "figures/figure_04_context_specific_adoption.png": "01a2f478f340f5f534da6ed2ee83adb9f722a52b91530fe6e304f98c251045a4",
+    "figures/figure_05_strict_semantic_adoption.pdf": "8fb3c93409a87732f2c213ed6115664e070056f46c9c2e63b0de6ba96fffd415",
+    "figures/figure_05_strict_semantic_adoption.svg": "7a643487dd1ba346c180c41520d9fbbc7ddf07b0233f6c030fd49266630ebfeb",
+    "figures/figure_05_strict_semantic_adoption.png": "8d91c2876a6b9495c680084a8721c6c74633eb88836788ad84163c1f34b70875",
+    "figures/figure_06_inclusive_semantic_adoption.pdf": "18a3b1aed986705773c3bb1911a0351e02b40e0d9255237e8f98fedaa2130576",
+    "figures/figure_06_inclusive_semantic_adoption.svg": "65eaf22d7e610575170260cd5b144a496ba7344619176299957ccab536712da6",
+    "figures/figure_06_inclusive_semantic_adoption.png": "e6551fc2f87dc4de9a7448241bff0921e67587f2a5ebc312b8520b26c00aa9a0",
+    "figures/figure_07_conditional_semantic_precision.pdf": "44c2d8de401a31257276eba616e9e609a65461f8c24806ed8d70feab3b4565c8",
+    "figures/figure_07_conditional_semantic_precision.svg": "8072d813a239fa3e3d7d1569015613f086f0a4d7a4ada878fbae706cfff23357",
+    "figures/figure_07_conditional_semantic_precision.png": "fe6d4eb04277dd290d543ea7c65e789b6cd07a3bd2122efafeb95a4ee6881fd2",
+    "figures/figure_08_causal_layer_localization.pdf": "69bfdef25764abf28d540e28216050ecbdf7005b99357265eefe377913c209c2",
+    "figures/figure_08_causal_layer_localization.svg": "27c16b45a5a17afdf2f418554d249b0292c0288b2d9928386196cf94dbbd8f74",
+    "figures/figure_08_causal_layer_localization.png": "8ebb9ead13e99b1a4a5cbc98b747304f1aee3a27f5c4b82167edfc87e536b93c",
+    "figures/figure_09_free_generation_validation.pdf": "b3779dd7e0cb7c2e853bb3bedfaa0f4eb85b9e90c293a32ed1aec547310fb7de",
+    "figures/figure_09_free_generation_validation.svg": "f5744fb66313244ff025d398d11a57a9b5627facdffbe500951920a743c1028b",
+    "figures/figure_09_free_generation_validation.png": "5d5b61e840d4af49b8fb24be389d5b65fba711d9c2489fc79c98d5b2a45c5b7d",
+    "figures/figure_10_semantic_representation_evidence.pdf": "242162fc547b9e64a0208b84bfd559286378d455b381946b486999148f7b0576",
+    "figures/figure_10_semantic_representation_evidence.svg": "67c8eecb31c2855f05655d0fb47ea1cef4caeab748cfad9792c28d6ac8447856",
+    "figures/figure_10_semantic_representation_evidence.png": "5face7a61a352c09f55185f194d14a4b65b8cd1ec8d4370845a3727336cff258",
+    "figures/supplementary_01_statistical_summary.pdf": "9d9db86f0e2c1e762457b4451f257d62a387e2810d0a1aa074827be7af357d90",
+    "figures/supplementary_01_statistical_summary.svg": "13d96ee984fc2f89fc250ad585b29a0071a1e5982df18aa6c4f43c032a8aa00f",
+    "figures/supplementary_01_statistical_summary.png": "643ab288f8f134be8b028c2bdbf1703b5cac90acce33ad56329db38232715206",
+    "figures/supplementary_02_annotation_provenance.pdf": "2a2893683b92f178eb9988e18583b9f10b761187e86109791106aef0a88f4010",
+    "figures/supplementary_02_annotation_provenance.svg": "ba44e8cb091969cdff31c153789902226bdc81d20edb677a156cb4f314210de3",
+    "figures/supplementary_02_annotation_provenance.png": "3c03f16d51c31622106a6e3a0de1104a35d9601f990e768cba4a878d53fadd88",
+    "figures/supplementary_03_ambiguity_sensitivity.pdf": "ea68ca92cc4f50aa605945f52ab71bf5b1b1562d9b6618da0b9f3b9933947010",
+    "figures/supplementary_03_ambiguity_sensitivity.svg": "8dd83706103a7d2f203d92145aed033d316c385d96c60cf97e769c9e5908e0e9",
+    "figures/supplementary_03_ambiguity_sensitivity.png": "8f75dd4f3759834393254776dcd483e15763af82658961de977ee4f81677c394",
+    "figures/supplementary_04_training_exposure.pdf": "bc1db69d888dfc11bcfe4701a4e94a2b333fbaeab320cce8c79e48099061f156",
+    "figures/supplementary_04_training_exposure.svg": "8833da4e650d0c4e42d08d1c89b8f1256b3d9a68591b88b9c007292bfd87cf17",
+    "figures/supplementary_04_training_exposure.png": "8a2c90a9df44b95340711fb5db96c9db66e944a00b74d697531b6990f3b0d89c",
+    "figures/supplementary_05_representation_relationships.pdf": "0687b06f5b4c1e39ad333b3380bccc40c6603515a92cd5de555928b348cf9d3f",
+    "figures/supplementary_05_representation_relationships.svg": "e63ba49b592eda4f73f25d407964142c58c150fd1c1a35aeeffc726f822740d9",
+    "figures/supplementary_05_representation_relationships.png": "434560e8702a899e076415aa3e7f11ceb64e2c14a6d8a421945b6233cf83d43e",
+    "figures/supplementary_06_verification_bounds.pdf": "6520421a68b08ca4b25fdf5e5e803decf7183d3e7506efea568ea9189b234100",
+    "figures/supplementary_06_verification_bounds.svg": "db7b72e2f0fe7198e364fc8aea2b46e8fd1eb1819e4a1678fbeef9cf9f30a7bc",
+    "figures/supplementary_06_verification_bounds.png": "6bc67392bca02c64c3f7cc462723d8c8b0cf8933fc714f46757b71811574263e",
+    "results/publication_tables/table_01_matched_adoption.csv": "bca1c854ed86290b5049cd3597f6d2865ee0639ef2a84c7365cc51a3d25d62ac",
+    "results/publication_tables/table_02_lexical_statistics.csv": "7a83b148d2d764bf403dc184c1d0498fec452b3cb2c186fafa4f1d31985da64f",
+    "results/publication_tables/table_03_semantic_statistics.csv": "33bb4cdaa4485b14e00f1f16dac0d4619d7eda2b94620086b0784b466e462833",
+    "results/publication_tables/table_04_conditional_precision.csv": "7581ac33278a28fc1c4d6f68c8bd89854ce29646bf1a23116a0fb9727d94a8e9",
+    "results/publication_tables/table_05_mechanistic_evidence.csv": "8b3cde4126380b62a50217350c989cc345d4637591d0b836c1c8d4469dd944a8",
+    "results/publication_tables/table_06_annotation_provenance.csv": "d1e3c00e9ef831c7477a8cc5a5891f15aea1dd19e0c7a59c71d03e0e679274d7",
+    "results/publication_tables/table_07_training_exposure.csv": "ad95626c2587478f71289fe78ea69546ed126d39198bdabf610d6c932d6ad879",
+    "results/publication_tables/table_08_ambiguity_sensitivity.csv": "41d22e0ffdef73be1e82bb3ab4a26a5d1bac253b5c7b2f9ff9a5f512300d4b94",
+    "figures/figure_captions.csv": "3b07f68471ad5daf9445bbaeb8d8a8d0776c3ba4a9ca590591090694996a4e82",
+    "figures/figure_captions.md": "b66601667cb61bbe52fe52941dc758bc5df7db1925bc69db10d083fb522963f3",
+    "figures/publication_figure_index.csv": "d94d88705c359f16dc6c489428ab459be2f482f1e221645e85959596bf06a3b1"
+  },
+  "script_sha256": "8350aef9a33cb6787a97d3036a51c56c5af66bf6e0e67fcccf7cb63fc1afe255",
+  "matplotlib_version": "3.11.2",
+  "numpy_version": "2.4.6",
+  "semantic_annotation_status": "mixed_human_preliminary",
+  "new_training": false,
+  "new_inference": false,
+  "new_hypothesis_tests": false,
+  "original_repository_modified": false,
+  "git_commit": false,
+  "git_push": false,
+  "runtime_seconds": 4.954,
+  "status": "comparison_publication_figures_complete"
+}
