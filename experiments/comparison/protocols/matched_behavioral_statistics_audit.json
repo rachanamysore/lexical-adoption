@@ -10,10 +10,10 @@
   "word_contrasts": 3510,
   "discordance_records": 12,
   "output_checksums": {
-    "matched_behavioral_statistics.csv": "7a83b148d2d764bf403dc184c1d0498fec452b3cb2c186fafa4f1d31985da64f",
-    "matched_behavioral_word_contrasts.csv": "e9be3a2e7de67a22061ae256e082544d9aa5625647fce323af656d22edcc40e7",
-    "matched_behavioral_word_rates.csv": "c0c4876f44aeb7fcd5ed4b38f213f5a9323ce0d2c57a6f0a94eaba1904efc2bf",
-    "matched_behavioral_discordance.csv": "23523d5c74e018c854718749d9427cf0acb47755b7284e3c72dc0f470c9c1ac0"
+    "matched_behavioral_statistics.csv": "3538fd7f637a8193fa694cce73523a97284073fdbe676b230bb21da1e6b1233d",
+    "matched_behavioral_word_contrasts.csv": "779ac1b75999586a932c37712ec694ebc36d3aacd67695dd3059250e6ccfb475",
+    "matched_behavioral_word_rates.csv": "a1b0a7c9bc5c794c42322bc1886662cc4c6d9139253f70e710f47a1dc1845267",
+    "matched_behavioral_discordance.csv": "8cd1d278c6ae516de7166f51832a9208a6d3a87edeef931ea8c6685aaee3a6cd"
   },
   "script_sha256": "4f79cee9b8152b102be072f216eb0756a704f389efb698e48cad8343c10e3949",
   "new_training_performed": false,
