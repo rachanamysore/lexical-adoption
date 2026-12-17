@@ -1,0 +1,63 @@
+{
+  "step": 167,
+  "model": "mlx-community/Qwen2.5-1.5B-Instruct-4bit",
+  "pilot_words": [
+    "pircabard",
+    "terbormia"
+  ],
+  "prompt_length_checks": 720,
+  "token_length_summary": {
+    "low_freq_low_div": {
+      "minimum": 168,
+      "maximum": 222,
+      "mean": 198.06666666666666
+    },
+    "low_freq_high_div": {
+      "minimum": 186,
+      "maximum": 219,
+      "mean": 198.26666666666668
+    },
+    "high_freq_low_div": {
+      "minimum": 604,
+      "maximum": 775,
+      "mean": 665.6
+    },
+    "high_freq_high_div": {
+      "minimum": 621,
+      "maximum": 743,
+      "mean": 667.4222222222222
+    }
+  },
+  "icl_generations": 16,
+  "new_lora_generations": 8,
+  "new_base_generations": 2,
+  "reproduction_checks": 10,
+  "exact_response_matches": 10,
+  "adoption_matches": 10,
+  "adapter_checksums": {
+    "low_freq_low_div": {
+      "configuration_sha256": "395f14ca22114e0137ad9ba6fbeffca2cda59b4bca7afdb68124be566bb60f42",
+      "weights_sha256": "c52c8a9314f5f24d8207707747c3cbfaf4007a81cacb2bc5a815791843054271"
+    },
+    "low_freq_high_div": {
+      "configuration_sha256": "4c00a1156c258ca7d1cd079cd5b872104982d67fe51830258e3e6b10a425e5d5",
+      "weights_sha256": "e5422df4aa256f388f16bd6856cc93efc298af2a87fed37d51add9003274af1b"
+    },
+    "high_freq_low_div": {
+      "configuration_sha256": "fe34ed54bf9160fe55cdca33c85e94f27c51d0e951435bd4b87398a56cfa6b39",
+      "weights_sha256": "ade1653f3dcdcdd329c609c212f616a61b2d656d79a822345e5bb58640665ce3"
+    },
+    "high_freq_high_div": {
+      "configuration_sha256": "06c5461800055f4c0a2ec125f759a6734a6ca9c18e28594d6d59f154206fc581",
+      "weights_sha256": "400fb68be42e78ccea631a4762b83dc2fe8bd775fab8b40d15c388280a039dd2"
+    }
+  },
+  "output_checksums": {
+    "matched_inference_pilot.jsonl": "d71d702c23265b77887b7ff01c7c39119b11aa68298205ac247b2e325841c046",
+    "matched_pilot_reproduction.jsonl": "8611f169a1c547227887cc543d3ffefaa415a5abfba99a71091822ef1fca87fb"
+  },
+  "dataset_manifest_sha256": "ed18db4f90f5b21ac92ba313979fe2f50ddf801aceecfad7bc2ad7b2c72d00f3",
+  "new_training_performed": false,
+  "runtime_seconds": 8.4,
+  "status": "pilot_passed"
+}

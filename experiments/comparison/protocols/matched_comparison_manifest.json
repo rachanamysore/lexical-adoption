@@ -1,0 +1,50 @@
+{
+  "step": "166C",
+  "source_commit": "9ad3cac02f4270890b4fba1d1811710a0b5fa605",
+  "source_checksums": {
+    "experiments/lora/results/phase3/lora_free_generation_scores.jsonl": "6da02547517f6c7a129c920e031a4ba079396614f6647e457762e908281f1488",
+    "experiments/lora/results/phase5/lora_sensitivity_training_exposure_and_optimization_step_audit.csv": "9026eb3bca2d57231556d51cb5746eaaa2a5fa6c31bf5ba112e018c915c75839",
+    "experiments/lora/data/datasets/mlx_v2/low_freq_low_div/train.jsonl": "9a6c9d67ff3d53e047f2f0e81d2db730cb798513a634701d8e76b4c5bf80fafc",
+    "experiments/lora/data/datasets/mlx_v2/low_freq_high_div/train.jsonl": "e24a6cd039214faf36469e93d8cde8d90af699bc0333ce21b7097d232a30d874",
+    "experiments/lora/data/datasets/mlx_v2/high_freq_low_div/train.jsonl": "fd3d6670c6ecd1d050f8c8c8cab93ce0d45a539e308458b3587e390b11ae5912",
+    "experiments/lora/data/datasets/mlx_v2/high_freq_high_div/train.jsonl": "b9b424157a1a48c6d4319171b4b8607e964c8645baaea3d6f3149f1d4f055b18"
+  },
+  "base_model": "mlx-community/Qwen2.5-1.5B-Instruct-4bit",
+  "unique_words": 90,
+  "conditions": [
+    "low_freq_low_div",
+    "low_freq_high_div",
+    "high_freq_low_div",
+    "high_freq_high_div"
+  ],
+  "evaluation_contexts": [
+    "shipping",
+    "community events"
+  ],
+  "primary_context": "shipping",
+  "secondary_context": "community events",
+  "demonstration_groups": 360,
+  "training_demonstrations": 3600,
+  "evaluation_prompts": 180,
+  "reused_original_responses": 450,
+  "planned_icl_generations": 720,
+  "planned_new_lora_and_base_generations": 450,
+  "planned_complete_behavioral_records": 1620,
+  "exact_training_prompt_overlaps": 0,
+  "demonstration_order": "original_training_file_order",
+  "decoding": "greedy",
+  "temperature": 0,
+  "max_tokens": 100,
+  "new_training_performed": false,
+  "new_inference_performed": false,
+  "design_note": "Matched per-word exposure material, not identical optimization or computational budget.",
+  "output_checksums": {
+    "matched_demonstration_groups.jsonl": "7be8805e5b1ec472e02c0980b2233b785943c543989a8da577152cdbd218ab0d",
+    "matched_evaluation_prompts.jsonl": "350ccc6f1581c9f046e974de03ba2e2d8dc63964bd7873fd3624095ea3e0e770",
+    "existing_shipping_responses.jsonl": "d1901a1519580df4fe2f99f868221d6f116fcfe8291258a9d6b6ec42771e2123",
+    "matched_icl_jobs.jsonl": "5f5590e4450f22cb99124ee50bba80225bb139a514db263c45e9687b612f1492",
+    "matched_new_lora_jobs.jsonl": "563749a21d388b19c25de795d03f5d578640b5b499872f1418395ec80ce4a316"
+  },
+  "preparation_script_sha256": "3095d0c30cf1c28ae9be9dec888a76f8b75647f9aa84589539e0fcb44dbae045",
+  "status": "matched_dataset_prepared"
+}

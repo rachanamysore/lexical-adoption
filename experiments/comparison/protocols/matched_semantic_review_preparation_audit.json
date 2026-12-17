@@ -1,0 +1,36 @@
+{
+  "step": "170A",
+  "source_commit": "9ad3cac02f4270890b4fba1d1811710a0b5fa605",
+  "behavioral_source_sha256": "0658317310fbb6258ff8884ecf2f0a66d3066445fc49bc602de3589f8a71039e",
+  "source_annotation_checksums": {
+    "experiments/lora/results/phase3/lora_generation_reused_annotations.csv": "c529064d0ce62bce3ea083e1ff3b6bf39edb1bb181ff3094cfd3fb0c33343038",
+    "experiments/lora/results/phase3/lora_generation_new_review.jsonl": "fffbca7f347e871620319dbd9adb5f6d73e22136319f49ee4c9b1c29c3acba4e"
+  },
+  "total_responses": 1620,
+  "lexical_adoptions": 803,
+  "unique_semantic_cases": 792,
+  "duplicate_cases_consolidated": 11,
+  "reused_annotations": 134,
+  "case_annotation_distribution": {
+    "human_recorded": 63,
+    "preliminary_ai": 71,
+    "unlabeled": 658
+  },
+  "response_annotation_distribution": {
+    "unlabeled": 669,
+    "human_recorded": 63,
+    "preliminary_ai": 71
+  },
+  "new_cases_requiring_preliminary_annotation": 658,
+  "cases_requiring_human_review": 729,
+  "output_checksums": {
+    "data/semantic_review/matched_semantic_unique_cases.jsonl": "c13a95a275bfe25bd36e77c5f4cb34136aea1018c5aa4b309b0e694fdb22abd6",
+    "data/semantic_review/matched_semantic_annotation_mapping.jsonl": "0466c451b6670f31c98dc1e25a3ce73a3c23d701ce5a58d5a632315c604f9afc",
+    "data/semantic_review/matched_semantic_reused_annotations.jsonl": "0cbe540abd2519c2a62959057befef6e8030e8cdc0c3241766c7592a17a8b836",
+    "data/semantic_review/matched_semantic_blinded_human_review.csv": "291eac089e747d3173eaf6754576266eecfd99ba386ca6b483514c0b9ad14d97",
+    "data/semantic_review/matched_semantic_new_cases.csv": "8711fe33bd16bdf4a11fa47cfaed40eb6cc4e6f95da4121e29df79d8780c2a6a"
+  },
+  "script_sha256": "3d1e63cd23f3694632c804fdbff274bc50c4aec2aec726b79795dce67ba259db",
+  "new_annotations_performed": false,
+  "status": "matched_semantic_review_prepared"
+}
