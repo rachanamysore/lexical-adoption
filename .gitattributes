@@ -1,0 +1,13 @@
+# Frozen comparison artifacts are checksummed byte-for-byte.
+# Store and check out these text files with LF endings on every platform,
+# regardless of core.autocrlf, so working-tree hashes match the frozen inventory.
+experiments/comparison/**/*.csv    text eol=lf
+experiments/comparison/**/*.md     text eol=lf
+experiments/comparison/**/*.jsonl  text eol=lf
+experiments/comparison/**/*.json   text eol=lf
+experiments/comparison/**/*.sha256 text eol=lf
+experiments/comparison/**/*.svg    text eol=lf
+experiments/comparison/**/*.py     text eol=lf
+experiments/comparison/**/*.txt    text eol=lf
+experiments/comparison/**/*.pdf    binary
+experiments/comparison/**/*.png    binary

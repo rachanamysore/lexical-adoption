@@ -14,10 +14,10 @@
   "figure_exports_verified": 48,
   "publication_tables_verified": 8,
   "frozen_files": 135,
-  "total_frozen_bytes": 24179691,
+  "total_frozen_bytes": 24148648,
   "oversized_files": [],
-  "manifest_sha256": "24314b0ced3b3990d21623a59d3a30bedd602f5f2dafa42612d2171f070e1913",
-  "checksum_inventory_sha256": "d597ff71ebdf32dd15194ecfa6f2d0e8ee82264040b952d6185afa026cb8e09c",
+  "manifest_sha256": "9db3104955c9acba2523a85bb15a6f75e995e1ef03e74b1b2fe2b416f6f6d04b",
+  "checksum_inventory_sha256": "23d3f95cf90d4ec34270a907bcf1b17a3d0cc735b9c3b63b00eb9225a30b66ab",
   "script_sha256": "850fffe7496fbb26b75195ded3f73d554fda5dbdd7273c8f466ddff3c4ad83bf",
   "semantic_annotation_status": "mixed_human_preliminary",
   "pending_human_review_cases": 729,
@@ -28,5 +28,27 @@
   "git_commit": false,
   "git_push": false,
   "runtime_seconds": 1.766,
-  "status": "comparison_final_freeze_complete"
+  "status": "comparison_final_freeze_complete",
+  "checksum_regeneration": {
+    "date_utc": "2026-12-17T01:53:54.134928+00:00",
+    "reason": "Git normalized CRLF line endings to LF when the CSV outputs were committed; the frozen SHA-256 values had been computed on the original CRLF bytes.",
+    "files_renormalized": 46,
+    "crlf_reconstruction_matched_frozen_sha256": 46,
+    "unexplained_mismatches": 0,
+    "upstream_audits_updated": [
+      "matched_behavioral_generation_audit.json",
+      "matched_behavioral_statistics_audit.json",
+      "matched_comparison_figure_generation_audit.json",
+      "matched_mechanistic_synthesis_audit.json",
+      "matched_semantic_merge_audit.json",
+      "matched_semantic_review_preparation_audit.json",
+      "matched_semantic_statistical_protocol.json",
+      "matched_semantic_statistics_audit.json"
+    ],
+    "content_changed_other_than_line_endings": false,
+    "training_inference_statistics_or_figures_rerun": false,
+    "original_manifest_sha256": "24314b0ced3b3990d21623a59d3a30bedd602f5f2dafa42612d2171f070e1913",
+    "original_checksum_inventory_sha256": "d597ff71ebdf32dd15194ecfa6f2d0e8ee82264040b952d6185afa026cb8e09c",
+    "original_total_frozen_bytes": 24179691
+  }
 }
