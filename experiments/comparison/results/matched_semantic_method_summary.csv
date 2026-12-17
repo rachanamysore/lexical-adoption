@@ -1,0 +1,4 @@
+method,model_condition,context,total_responses,lexical_adoptions,semantic_correct,semantic_incorrect,semantic_ambiguous,human_recorded,preliminary_ai,lexical_adoption_percent,strict_semantic_adoption_percent,inclusive_semantic_adoption_percent,conditional_semantic_precision_percent
+BASE,ALL,ALL,180,0,0,0,0,0,0,0.0,0.0,0.0,
+ICL,ALL,ALL,720,543,404,45,94,0,543,75.41666666666667,56.111111111111114,69.16666666666667,74.40147329650092
+LoRA,ALL,ALL,720,260,177,43,40,63,197,36.111111111111114,24.583333333333332,30.13888888888889,68.07692307692308

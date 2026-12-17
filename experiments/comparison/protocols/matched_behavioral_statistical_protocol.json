@@ -1,0 +1,35 @@
+{
+  "step": 169,
+  "source_sha256": "0658317310fbb6258ff8884ecf2f0a66d3066445fc49bc602de3589f8a71039e",
+  "analysis_timing": "Specified after descriptive generation results and before these inferential calculations",
+  "primary_context": "shipping",
+  "secondary_contexts": [
+    "community_events",
+    "pooled"
+  ],
+  "methods": [
+    "LoRA",
+    "ICL"
+  ],
+  "conditions": [
+    "low_freq_low_div",
+    "low_freq_high_div",
+    "high_freq_low_div",
+    "high_freq_high_div"
+  ],
+  "aggregation_unit": "invented_word",
+  "bootstrap_resamples": 10000,
+  "sign_flip_resamples": 10000,
+  "seed": 42,
+  "confidence_level": 0.95,
+  "test_direction": "two_sided",
+  "method_contrast": "ICL_minus_LoRA",
+  "factorial_contrasts": {
+    "frequency": "(HL + HH - LL - LH) / 2",
+    "diversity": "(LH + HH - LL - HL) / 2",
+    "interaction": "HH - HL - LH + LL"
+  },
+  "multiple_comparison_control": "Holm separately within each scope for method and factorial families",
+  "planned_tests": 39,
+  "interpretation": "Paired comparisons conditional on fixed models, exposure protocols and evaluation prompts; not randomized training-method assignment"
+}

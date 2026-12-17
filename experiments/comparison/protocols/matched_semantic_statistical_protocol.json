@@ -1,0 +1,34 @@
+{
+  "step": 171,
+  "source_sha256": "0d103c3c6c4290d090032f19eeab50a991f01880138dbafb4352a89550ca9278",
+  "merge_audit_sha256": "15dfbe58c83a888c87a9d6b37e258dcb5fa8e6389ce5411f5cccb2d4baedddad",
+  "analysis_unit": "invented_word",
+  "words": 90,
+  "primary_context": "shipping",
+  "secondary_context": "community events",
+  "pooled_contexts": [
+    "shipping",
+    "community events"
+  ],
+  "primary_semantic_outcome": "CORRECT",
+  "sensitivity_semantic_outcome": "CORRECT_or_AMBIGUOUS",
+  "bootstrap_iterations": 10000,
+  "permutation_iterations": 10000,
+  "seed": 42,
+  "confidence_interval": "95_percent_word_bootstrap_percentile",
+  "hypothesis_test": "two_sided_paired_word_sign_flip",
+  "permutation_p_value": "plus_one_correction",
+  "multiple_comparison_correction": "Holm",
+  "correction_families": "separate_by_outcome_scope_and_contrast_family",
+  "direct_method_tests_per_family": 5,
+  "factorial_tests_per_family": 9,
+  "conditional_precision_analysis": "descriptive_ratio_with_paired_word_bootstrap",
+  "annotation_provenance_analysis": "descriptive",
+  "semantic_annotation_status": "mixed_human_preliminary",
+  "protocol_timing": "defined_after_descriptive_results_before_inferential_analysis",
+  "factorial_definitions": {
+    "frequency": "(HL + HH - LL - LH) / 2",
+    "diversity": "(LH + HH - LL - HL) / 2",
+    "interaction": "HH - HL - LH + LL"
+  }
+}

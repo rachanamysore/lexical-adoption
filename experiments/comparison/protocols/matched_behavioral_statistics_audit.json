@@ -1,0 +1,22 @@
+{
+  "step": 169,
+  "source_sha256": "0658317310fbb6258ff8884ecf2f0a66d3066445fc49bc602de3589f8a71039e",
+  "protocol_sha256": "4cba149fca4f1bb2850f12007e38761c3991b5d926a05da33599e8e5ca91147c",
+  "unique_words": 90,
+  "behavioral_records": 1620,
+  "tests_completed": 39,
+  "comparison_families": 6,
+  "significant_tests": 23,
+  "word_contrasts": 3510,
+  "discordance_records": 12,
+  "output_checksums": {
+    "matched_behavioral_statistics.csv": "7a83b148d2d764bf403dc184c1d0498fec452b3cb2c186fafa4f1d31985da64f",
+    "matched_behavioral_word_contrasts.csv": "e9be3a2e7de67a22061ae256e082544d9aa5625647fce323af656d22edcc40e7",
+    "matched_behavioral_word_rates.csv": "c0c4876f44aeb7fcd5ed4b38f213f5a9323ce0d2c57a6f0a94eaba1904efc2bf",
+    "matched_behavioral_discordance.csv": "23523d5c74e018c854718749d9427cf0acb47755b7284e3c72dc0f470c9c1ac0"
+  },
+  "script_sha256": "4f79cee9b8152b102be072f216eb0756a704f389efb698e48cad8343c10e3949",
+  "new_training_performed": false,
+  "new_inference_performed": false,
+  "status": "matched_behavioral_statistics_complete"
+}

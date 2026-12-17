@@ -1,0 +1,11 @@
+source_path,source_record_number,family_id,family_name,planned_tests,completed_tests,valid_tests,undefined_tests,significant_tests,non_significant_valid_tests,correction
+experiments/lora/results/phase5/lora_phase5_statistical_family_summary.csv,1,F01,frequency_diversity_factorial,3,3,3,0,3,0,holm
+experiments/lora/results/phase5/lora_phase5_statistical_family_summary.csv,2,F02,layer_ablation,32,32,32,0,32,0,holm
+experiments/lora/results/phase5/lora_phase5_statistical_family_summary.csv,3,F03,layer_21_vs_layer_24,4,4,4,0,4,0,holm
+experiments/lora/results/phase5/lora_phase5_statistical_family_summary.csv,4,F04,projection_ablation,56,56,56,0,51,5,holm
+experiments/lora/results/phase5/lora_phase5_statistical_family_summary.csv,5,F05,lexical_specificity,40,40,40,0,25,15,holm
+experiments/lora/results/phase5/lora_phase5_statistical_family_summary.csv,6,F06,free_generation_interventions,20,20,20,0,20,0,holm
+experiments/lora/results/phase5/lora_phase5_statistical_family_summary.csv,7,F07,semantic_generation_interventions,20,20,20,0,19,1,holm
+experiments/lora/results/phase5/lora_phase5_statistical_family_summary.csv,8,F08,semantic_representation_alignment,32,32,32,0,0,32,holm
+experiments/lora/results/phase5/lora_phase5_statistical_family_summary.csv,9,F09,representation_behavior_relationship,64,64,64,0,0,64,fdr_bh
+experiments/lora/results/phase5/lora_phase5_statistical_family_summary.csv,10,F10,representation_ablation_relationship,32,32,32,0,1,31,fdr_bh

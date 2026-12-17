@@ -1,0 +1,19 @@
+method,model_condition,context,responses,unique_words,lexical_adoptions,lexical_adoption_rate,lexical_adoption_pct
+BASE,BASE,shipping,90,90,0,0.0,0.0
+BASE,BASE,community events,90,90,0,0.0,0.0
+LoRA,low_freq_low_div,shipping,90,90,16,0.17777777777777778,17.77777777777778
+LoRA,low_freq_low_div,community events,90,90,13,0.14444444444444443,14.444444444444445
+LoRA,low_freq_high_div,shipping,90,90,27,0.3,30.0
+LoRA,low_freq_high_div,community events,90,90,23,0.25555555555555554,25.555555555555557
+LoRA,high_freq_low_div,shipping,90,90,34,0.37777777777777777,37.77777777777778
+LoRA,high_freq_low_div,community events,90,90,34,0.37777777777777777,37.77777777777778
+LoRA,high_freq_high_div,shipping,90,90,57,0.6333333333333333,63.333333333333336
+LoRA,high_freq_high_div,community events,90,90,56,0.6222222222222222,62.22222222222222
+ICL,low_freq_low_div,shipping,90,90,50,0.5555555555555556,55.55555555555556
+ICL,low_freq_low_div,community events,90,90,60,0.6666666666666666,66.66666666666667
+ICL,low_freq_high_div,shipping,90,90,60,0.6666666666666666,66.66666666666667
+ICL,low_freq_high_div,community events,90,90,69,0.7666666666666667,76.66666666666667
+ICL,high_freq_low_div,shipping,90,90,57,0.6333333333333333,63.333333333333336
+ICL,high_freq_low_div,community events,90,90,82,0.9111111111111111,91.11111111111111
+ICL,high_freq_high_div,shipping,90,90,81,0.9,90.0
+ICL,high_freq_high_div,community events,90,90,84,0.9333333333333333,93.33333333333333
