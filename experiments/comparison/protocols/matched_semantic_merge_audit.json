@@ -1,0 +1,63 @@
+{
+  "step": "170C",
+  "source_commit": "9ad3cac02f4270890b4fba1d1811710a0b5fa605",
+  "preparation_audit_sha256": "9bb0b6d1b36bca6c9583c37563c91c1cd5e99e365d2e1c51f5d06aaba62f41e0",
+  "behavioral_source_sha256": "0658317310fbb6258ff8884ecf2f0a66d3066445fc49bc602de3589f8a71039e",
+  "preliminary_annotations_sha256": "c17f6ab1ae0681e57d5dc85e99d29dc34c81e8f2c01f899fc0d7201da6298078",
+  "source_annotation_checksums": {
+    "experiments/lora/results/phase3/lora_generation_reused_annotations.csv": "c529064d0ce62bce3ea083e1ff3b6bf39edb1bb181ff3094cfd3fb0c33343038",
+    "experiments/lora/results/phase3/lora_generation_new_review.jsonl": "fffbca7f347e871620319dbd9adb5f6d73e22136319f49ee4c9b1c29c3acba4e"
+  },
+  "total_responses": 1620,
+  "lexical_adoptions": 803,
+  "unique_semantic_cases": 792,
+  "duplicate_cases_consolidated": 11,
+  "existing_human_cases": 63,
+  "existing_preliminary_cases": 71,
+  "new_preliminary_cases": 658,
+  "pending_human_review_cases": 729,
+  "pending_human_review_responses": 740,
+  "case_annotation_distribution": {
+    "human_recorded": 63,
+    "preliminary_ai": 729
+  },
+  "response_annotation_distribution": {
+    "not_applicable": 817,
+    "human_recorded": 63,
+    "preliminary_ai": 740
+  },
+  "unique_case_label_distribution": {
+    "INCORRECT": 88,
+    "CORRECT": 570,
+    "AMBIGUOUS": 134
+  },
+  "response_label_distribution": {
+    "INCORRECT": 88,
+    "CORRECT": 581,
+    "AMBIGUOUS": 134
+  },
+  "strict_semantic_adoptions": 581,
+  "inclusive_semantic_adoptions": 715,
+  "unmatched_adopted_responses": 0,
+  "condition_summary_rows": 9,
+  "context_summary_rows": 18,
+  "method_summary_rows": 3,
+  "semantic_annotation_status": "mixed_human_preliminary",
+  "strict_semantic_definition": "CORRECT",
+  "inclusive_semantic_definition": "CORRECT_or_AMBIGUOUS",
+  "original_behavioral_fields_preserved": true,
+  "output_checksums": {
+    "results/matched_semantic_scores.jsonl": "0d103c3c6c4290d090032f19eeab50a991f01880138dbafb4352a89550ca9278",
+    "data/semantic_review/matched_semantic_all_annotations.jsonl": "a6b1c9fec811198e5cad46139cf4e0153d438f7ea982e7ba501b097a6088e473",
+    "results/matched_semantic_condition_summary.csv": "64ca12753595a8df7203b35b054dba3580780654520ba38e186cfa3493c0f7cd",
+    "results/matched_semantic_context_summary.csv": "8ea919f7888fbcb9d4c46e403af7611d4d19d5fbc92c2515678631a6c0e3d713",
+    "results/matched_semantic_method_summary.csv": "b44c6fa47ce4a39b0b9d4ef70bf142878fac7f7eae90f097b4499bfe0281614d"
+  },
+  "script_sha256": "3ff912bc2a13c760ce32e7e80db88c56fdda5040c9cdc8d688df4e728fb3f575",
+  "new_training": false,
+  "new_inference": false,
+  "new_statistical_tests": false,
+  "git_commit": false,
+  "git_push": false,
+  "status": "matched_semantic_annotation_merge_complete"
+}
