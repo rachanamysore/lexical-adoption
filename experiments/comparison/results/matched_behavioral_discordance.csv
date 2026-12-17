@@ -1,0 +1,13 @@
+scope,model_condition,matched_prompts,both_adopted,icl_only,lora_only,neither_adopted
+shipping,low_freq_low_div,90,8,42,8,32
+shipping,low_freq_high_div,90,19,41,8,22
+shipping,high_freq_low_div,90,22,35,12,21
+shipping,high_freq_high_div,90,51,30,6,3
+community_events,low_freq_low_div,90,10,50,3,27
+community_events,low_freq_high_div,90,20,49,3,18
+community_events,high_freq_low_div,90,31,51,3,5
+community_events,high_freq_high_div,90,51,33,5,1
+pooled,low_freq_low_div,180,18,92,11,59
+pooled,low_freq_high_div,180,39,90,11,40
+pooled,high_freq_low_div,180,53,86,15,26
+pooled,high_freq_high_div,180,102,63,11,4

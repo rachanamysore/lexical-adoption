@@ -1,0 +1,18 @@
+source_path,source_record_number,phase,measurement,analysis_scope,unit,value,interpretation_notes,source_artifact
+experiments/icl/results/phase5/phase5_51A_key_numerical_results.csv,1,P1,positive target use,k12,count,53,of 400 responses,Phase 1.pdf
+experiments/icl/results/phase5/phase5_51A_key_numerical_results.csv,2,P1,semantically correct target use,k12,count,50,of 53 target uses,Phase 1.pdf
+experiments/icl/results/phase5/phase5_51A_key_numerical_results.csv,3,P1,positive target use rate,k6,percent,12.5,nested-exposure descriptive,Phase 1.pdf
+experiments/icl/results/phase5/phase5_51A_key_numerical_results.csv,4,P1,positive target use rate,k12,percent,13.25,53/400,Phase 1.pdf
+experiments/icl/results/phase5/phase5_51A_key_numerical_results.csv,5,P2,clean-minus-corrupt first-token log probability,held-out 13,nats,2.64168,"95% word-cluster bootstrap [1.43605, 4.09515]",Phase_2_Final_Research_Report_Steps_1-40.pdf
+experiments/icl/results/phase5/phase5_51A_key_numerical_results.csv,6,P2,layer21 rescue,held-out 13,nats,2.74079,"95% bootstrap [1.78757, 3.94430]",Phase_2_Final_Research_Report_Steps_1-40.pdf
+experiments/icl/results/phase5/phase5_51A_key_numerical_results.csv,7,P2,layer21 suppression,held-out 13,nats,2.60371,"95% bootstrap [1.84758, 3.51892]",Phase_2_Final_Research_Report_Steps_1-40.pdf
+experiments/icl/results/phase5/phase5_51A_key_numerical_results.csv,8,P3,clean free-generation target uses,26 scenarios,count,10,out of 26,Phase_3_Final_Research_Report_Final_With_Quoted_Prefix_Sensitivity.pdf
+experiments/icl/results/phase5/phase5_51A_key_numerical_results.csv,9,P3,corrupt free-generation target uses,26 scenarios,count,0,out of 26,Phase_3_Final_Research_Report_Final_With_Quoted_Prefix_Sensitivity.pdf
+experiments/icl/results/phase5/phase5_51A_key_numerical_results.csv,10,P3,rescue free-generation target uses,26 scenarios,count,0,out of 26,Phase_3_Final_Research_Report_Final_With_Quoted_Prefix_Sensitivity.pdf
+experiments/icl/results/phase5/phase5_51A_key_numerical_results.csv,11,P3,suppression free-generation target uses,26 scenarios,count,6,out of 26; paired 4 losses zero gains vs clean; p=.125,Phase_3_Final_Research_Report_Final_With_Quoted_Prefix_Sensitivity.pdf
+experiments/icl/results/phase5/phase5_51A_key_numerical_results.csv,12,P4.4A,mean alignment margin gain,layer21 k12-k0,cosine margin,0.0472650103,33/40 positive,phase4_44A_analysis/phase4_44A_layer_exposure_summary_280.csv
+experiments/icl/results/phase5/phase5_51A_key_numerical_results.csv,13,P4.4C,real-minus-irrelevant,layer21 k12 mean,cosine margin,0.04935,"35/40 positive; CI [.034632,.065972]",Phase4_44C_Matched_Control_Analysis.zip
+experiments/icl/results/phase5/phase5_51A_key_numerical_results.csv,14,P4.4D,real-minus-swap,layer21 k12 mean,cosine margin,0.049902215394797764,"32/40; CI [0.03203,0.06968]",phase4_44D_meaning_swap_summary.csv
+experiments/icl/results/phase5/phase5_51A_key_numerical_results.csv,15,P4.4E,donor-preference shift,layer21 k12 mean,cosine preference,0.0881266462597733,"38/40; CI [0.06337,0.11389]",phase4_44E_donor_attraction_summary.csv
+experiments/icl/results/phase5/phase5_51A_key_numerical_results.csv,16,P4.5A,patching rescue vs alignment mean profile,k12 28 layers,Pearson r,0.685324,"dependent layers, descriptive",phase4_45A_integration/phase4_45A_layer_profile_correlations_16.csv
+experiments/icl/results/phase5/phase5_51A_key_numerical_results.csv,17,P4.5A,patching rescue vs alignment last profile,k12 28 layers,Pearson r,0.915818,"dependent layers, descriptive",phase4_45A_integration/phase4_45A_layer_profile_correlations_16.csv
