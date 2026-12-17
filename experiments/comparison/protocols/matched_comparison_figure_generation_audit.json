@@ -19,45 +19,45 @@
     "experiments/lora/results/phase3/lora_free_generation_scores.jsonl": "6da02547517f6c7a129c920e031a4ba079396614f6647e457762e908281f1488"
   },
   "upstream_audit_checksums": {
-    "matched_semantic_merge_audit.json": "15dfbe58c83a888c87a9d6b37e258dcb5fa8e6389ce5411f5cccb2d4baedddad",
-    "matched_behavioral_statistics_audit.json": "4ddb5112191688c540db93e0f3daf089ea8c0c30ac692842a1ffb86ab723eed5",
-    "matched_semantic_statistics_audit.json": "9aa329a6834a69cbb3c27117e4cb497cc38afbff430efde11dca69a8fca70cb3",
-    "matched_mechanistic_synthesis_audit.json": "adbc87264ad923473a57a2dd603721c50c2121f14545be8f9ca621a0f6dc46e5"
+    "matched_semantic_merge_audit.json": "07f895712c714cd9a7afa46b98c3ea44b2c3fecafbf1c645507cf279bc51c025",
+    "matched_behavioral_statistics_audit.json": "fc4620f18b16a310db80e958de0b8007afb7537ef8dd28557b7ad7ea1324acb9",
+    "matched_semantic_statistics_audit.json": "09d72bf0f15bbd0776aea284fb038715d44ac1c6b511a686a2d22f3b896ba02d",
+    "matched_mechanistic_synthesis_audit.json": "54dc01554ef981019089ff392cca5878646992e991e986b78b6c2e9296288154"
   },
   "source_checksums": {
     "results/matched_semantic_scores.jsonl": "0d103c3c6c4290d090032f19eeab50a991f01880138dbafb4352a89550ca9278",
     "data/semantic_review/matched_semantic_all_annotations.jsonl": "a6b1c9fec811198e5cad46139cf4e0153d438f7ea982e7ba501b097a6088e473",
-    "results/matched_semantic_condition_summary.csv": "64ca12753595a8df7203b35b054dba3580780654520ba38e186cfa3493c0f7cd",
-    "results/matched_semantic_context_summary.csv": "8ea919f7888fbcb9d4c46e403af7611d4d19d5fbc92c2515678631a6c0e3d713",
-    "results/matched_semantic_method_summary.csv": "b44c6fa47ce4a39b0b9d4ef70bf142878fac7f7eae90f097b4499bfe0281614d",
-    "results/matched_behavioral_statistics.csv": "7a83b148d2d764bf403dc184c1d0498fec452b3cb2c186fafa4f1d31985da64f",
-    "results/matched_behavioral_word_contrasts.csv": "e9be3a2e7de67a22061ae256e082544d9aa5625647fce323af656d22edcc40e7",
-    "results/matched_behavioral_word_rates.csv": "c0c4876f44aeb7fcd5ed4b38f213f5a9323ce0d2c57a6f0a94eaba1904efc2bf",
-    "results/matched_behavioral_discordance.csv": "23523d5c74e018c854718749d9427cf0acb47755b7284e3c72dc0f470c9c1ac0",
-    "results/matched_semantic_statistics.csv": "33bb4cdaa4485b14e00f1f16dac0d4619d7eda2b94620086b0784b466e462833",
-    "results/matched_semantic_word_contrasts.csv": "007b93fcae020803911e5ebbf50b9017fba8a3be31503e642dc7b4fd68e0724b",
-    "results/matched_semantic_word_rates.csv": "389c2ca815fc98a8bfb8c478ced39d7b4431908b3123a1de3f3bb90d3fc3283b",
-    "results/matched_semantic_factorial_summary.csv": "3be218753c81546997518aad95d2708edb7aa11f4e655c2a4d1e282b4145f94b",
-    "results/matched_semantic_statistical_family_summary.csv": "f05adc547cc52e016c531584915a9776bcab275a1f618c0b5bef65450162d78b",
-    "results/matched_semantic_conditional_precision.csv": "7581ac33278a28fc1c4d6f68c8bd89854ce29646bf1a23116a0fb9727d94a8e9",
-    "results/matched_semantic_discordance.csv": "c65cbb8e7250d0cbd6ddc0acb903876ce73d71417af914175029bd7efe498b83",
-    "results/matched_semantic_annotation_provenance.csv": "d1e3c00e9ef831c7477a8cc5a5891f15aea1dd19e0c7a59c71d03e0e679274d7",
-    "results/matched_semantic_provenance_bounds.csv": "b0d07a791045448264a3d8e1a2ec5ab17cd0ca758aa40dcc5664b22d06aeeb4d",
-    "results/matched_semantic_preliminary_only_summary.csv": "f2eb4b0d98f220ba208fe9dc08a8d83be795d78d7192e55076a0843aef64975a",
-    "results/matched_semantic_ambiguity_sensitivity.csv": "41d22e0ffdef73be1e82bb3ab4a26a5d1bac253b5c7b2f9ff9a5f512300d4b94",
-    "results/matched_mechanistic_source_inventory.csv": "10b1eafe03c045862b464659a48609e6383698b3b1d374b90912007a63c4eca5",
-    "results/matched_mechanistic_source_evidence.csv": "b5583b899cbf824c1d6c635e4c85009d04c83d5b67448ca7c991db3eb8802f95",
-    "results/matched_mechanistic_layer_schema.csv": "55b67309e8cd677607d6fb5cbead949ddeaf185370f62ddb55769ec6fe26bfe1",
-    "results/matched_mechanistic_component_evidence.csv": "ac08d3a5298f77be8fd1d090fc4917c692689a0a2ff8ce86b82fec69e448a1a6",
-    "results/matched_mechanistic_specificity_evidence.csv": "443a82d7dae50bf4d9885bdd0380d34a3f1284147b3aa1675eb821422009bd45",
-    "results/matched_mechanistic_representation_evidence.csv": "97790fdc2f4ca2c4f6d39e12871211183464c8ef8f900f068409d5fa0474a588",
-    "results/matched_mechanistic_generation_evidence.csv": "830c3b5487db2e6e1e6d2ed3dafe22338b883dde8aee080a5c42e44c1390c38a",
-    "results/matched_mechanistic_behavioral_semantic_evidence.csv": "c11dc92bee862b26619664e9bfbcc4978d3130cf58dc0b26492c32aabbac709f",
-    "results/matched_mechanistic_key_behavioral_results.csv": "5feaaf2f037d42d4c98c82a729e6b294c9c20de336dd38344850b4999de2c8f5",
-    "results/matched_mechanistic_evidence_matrix.csv": "8b3cde4126380b62a50217350c989cc345d4637591d0b836c1c8d4469dd944a8",
-    "results/matched_mechanistic_icl_key_findings.csv": "8f4c25f38d551e9ecf9b5e57c6cf8119fa23e6cf464ef6d1486d20525fb2471e",
-    "results/matched_mechanistic_lora_family_findings.csv": "c406ab51e4f683de624067ca66a98845f664fa910c55212b319196b0f1afc81b",
-    "results/matched_mechanistic_normalized_layer_profiles.csv": "ac696ad5dca3b39de6e8f1294b015b985cb2cce58b9cb850bb6d65e65fb24da3",
+    "results/matched_semantic_condition_summary.csv": "6843c29492da934d9e172077880f58a798ecf4791a02f928f271eb8635441f19",
+    "results/matched_semantic_context_summary.csv": "e1a1d329c5d51a67731c11df0bd4819bc65d8168fcc9e0675a9910d4a5437447",
+    "results/matched_semantic_method_summary.csv": "42ab824d94b60ddc4634b08f7755c166b3a0caf70af9fee67e414b4506194e99",
+    "results/matched_behavioral_statistics.csv": "3538fd7f637a8193fa694cce73523a97284073fdbe676b230bb21da1e6b1233d",
+    "results/matched_behavioral_word_contrasts.csv": "779ac1b75999586a932c37712ec694ebc36d3aacd67695dd3059250e6ccfb475",
+    "results/matched_behavioral_word_rates.csv": "a1b0a7c9bc5c794c42322bc1886662cc4c6d9139253f70e710f47a1dc1845267",
+    "results/matched_behavioral_discordance.csv": "8cd1d278c6ae516de7166f51832a9208a6d3a87edeef931ea8c6685aaee3a6cd",
+    "results/matched_semantic_statistics.csv": "4136f01af654737a3ed93e06bbf7e914e03c8d7c576ff269414b072518c96f17",
+    "results/matched_semantic_word_contrasts.csv": "ed28e8eef109608528853902890944f15b2fcb2389396527ea3d7ce61dd3f7cd",
+    "results/matched_semantic_word_rates.csv": "bb3f2ec648d7df9078ede80bb9f3ac111fa3bb436973d991164ec2b8bb46a378",
+    "results/matched_semantic_factorial_summary.csv": "42ed4d70f8f2a64d33b4a6e25e06cdf08c118724c39d0cc534f146302093c229",
+    "results/matched_semantic_statistical_family_summary.csv": "004110842143d451ba3ed0e22128fec340362e850a8eac4d55978bde861db90e",
+    "results/matched_semantic_conditional_precision.csv": "6e4835f46d706fecbb47f01c72d1f9024c5377ebf34abe237cb31b407ac4f4dc",
+    "results/matched_semantic_discordance.csv": "185fbaf73d6ed449eeb6e03eff9a06d52dca2263d21bf4965f6d8533e929ca19",
+    "results/matched_semantic_annotation_provenance.csv": "9d6116a5e2a41b773f66550b1aecf5a5d4516a7203ffec383b9b82abc3f94627",
+    "results/matched_semantic_provenance_bounds.csv": "c79084306023ce4ea88fd99cd392bea065660dfbc9c7773990a946ddf66b1356",
+    "results/matched_semantic_preliminary_only_summary.csv": "b333978ed9246e30b8b2e8d557046d381fd28c92573a0e4967554ce6fda6d05e",
+    "results/matched_semantic_ambiguity_sensitivity.csv": "9d5847b9af4ec575e249cbfa2953ec141885b9fd2486293559ed34783718e360",
+    "results/matched_mechanistic_source_inventory.csv": "070ff75e3b78547883590ecb07a5ceeb5a20c3ec8875e30ef68d3ba96f767756",
+    "results/matched_mechanistic_source_evidence.csv": "2d7e63946119a431aa20176e740328ae2e7e23132f4a36aa55698b7fa6fb8cad",
+    "results/matched_mechanistic_layer_schema.csv": "6396ddf35defcbe02dba3eca1ce2721f5e75500e1d19a9399bf5576d2362e22f",
+    "results/matched_mechanistic_component_evidence.csv": "2538faa0d9ac95a8d5224c1dd3b3d43b74f8f13344e231b310704fe1c9d16068",
+    "results/matched_mechanistic_specificity_evidence.csv": "638d7d1a36e3c44253b229f1137d830b7d49cbcd3347425ca865bb063e8d0179",
+    "results/matched_mechanistic_representation_evidence.csv": "cd12b2a190062ef46a7500ea45171c37f3d7d302a7900ff6968df988f41f959d",
+    "results/matched_mechanistic_generation_evidence.csv": "37095864e933ef9b7c6c2f202b0ceef548606a0ecbbe731575632a7ff17f17a7",
+    "results/matched_mechanistic_behavioral_semantic_evidence.csv": "d0c169416d700d3194bca2679f3bba1f0a1ca6acb82303ed29d70f37a93451f9",
+    "results/matched_mechanistic_key_behavioral_results.csv": "8991d4396f236ff8c4511df43ff2092a4f127912d93e9fbc1620b86253e2a924",
+    "results/matched_mechanistic_evidence_matrix.csv": "6d172b4026e858f5b5c20f3be6673d2dda5d69ad41b4a1ea0d83874383b15be0",
+    "results/matched_mechanistic_icl_key_findings.csv": "154d4cafbce4bb176a02dc23a862e7553a710d3703bf81af8eeecf33404f3bc0",
+    "results/matched_mechanistic_lora_family_findings.csv": "83926464554df0de9ab191cb5be70d43a31b8d5ff081624ba0137b51c8648fad",
+    "results/matched_mechanistic_normalized_layer_profiles.csv": "4133d6e4a9f24b57652550e1acd2ea062abccc56784872b260b0553e63f745c2",
     "results/matched_mechanistic_synthesis.md": "9675642305fbe97836b01742706c0eab2e5ae938ec4893c1dfca2f834787a965"
   },
   "figure_files": [
@@ -403,49 +403,49 @@
       "table": "table_01_matched_adoption",
       "path": "results/publication_tables/table_01_matched_adoption.csv",
       "records": 11,
-      "sha256": "bca1c854ed86290b5049cd3597f6d2865ee0639ef2a84c7365cc51a3d25d62ac"
+      "sha256": "71eb4dcab20f7c411c9c50b4d591330af4706c4f12026d3479e44aa5f39e560c"
     },
     {
       "table": "table_02_lexical_statistics",
       "path": "results/publication_tables/table_02_lexical_statistics.csv",
       "records": 39,
-      "sha256": "7a83b148d2d764bf403dc184c1d0498fec452b3cb2c186fafa4f1d31985da64f"
+      "sha256": "3538fd7f637a8193fa694cce73523a97284073fdbe676b230bb21da1e6b1233d"
     },
     {
       "table": "table_03_semantic_statistics",
       "path": "results/publication_tables/table_03_semantic_statistics.csv",
       "records": 84,
-      "sha256": "33bb4cdaa4485b14e00f1f16dac0d4619d7eda2b94620086b0784b466e462833"
+      "sha256": "4136f01af654737a3ed93e06bbf7e914e03c8d7c576ff269414b072518c96f17"
     },
     {
       "table": "table_04_conditional_precision",
       "path": "results/publication_tables/table_04_conditional_precision.csv",
       "records": 30,
-      "sha256": "7581ac33278a28fc1c4d6f68c8bd89854ce29646bf1a23116a0fb9727d94a8e9"
+      "sha256": "6e4835f46d706fecbb47f01c72d1f9024c5377ebf34abe237cb31b407ac4f4dc"
     },
     {
       "table": "table_05_mechanistic_evidence",
       "path": "results/publication_tables/table_05_mechanistic_evidence.csv",
       "records": 8,
-      "sha256": "8b3cde4126380b62a50217350c989cc345d4637591d0b836c1c8d4469dd944a8"
+      "sha256": "6d172b4026e858f5b5c20f3be6673d2dda5d69ad41b4a1ea0d83874383b15be0"
     },
     {
       "table": "table_06_annotation_provenance",
       "path": "results/publication_tables/table_06_annotation_provenance.csv",
       "records": 60,
-      "sha256": "d1e3c00e9ef831c7477a8cc5a5891f15aea1dd19e0c7a59c71d03e0e679274d7"
+      "sha256": "9d6116a5e2a41b773f66550b1aecf5a5d4516a7203ffec383b9b82abc3f94627"
     },
     {
       "table": "table_07_training_exposure",
       "path": "results/publication_tables/table_07_training_exposure.csv",
       "records": 4,
-      "sha256": "ad95626c2587478f71289fe78ea69546ed126d39198bdabf610d6c932d6ad879"
+      "sha256": "9026eb3bca2d57231556d51cb5746eaaa2a5fa6c31bf5ba112e018c915c75839"
     },
     {
       "table": "table_08_ambiguity_sensitivity",
       "path": "results/publication_tables/table_08_ambiguity_sensitivity.csv",
       "records": 42,
-      "sha256": "41d22e0ffdef73be1e82bb3ab4a26a5d1bac253b5c7b2f9ff9a5f512300d4b94"
+      "sha256": "9d5847b9af4ec575e249cbfa2953ec141885b9fd2486293559ed34783718e360"
     }
   ],
   "output_checksums": {
@@ -497,17 +497,17 @@
     "figures/supplementary_06_verification_bounds.pdf": "6520421a68b08ca4b25fdf5e5e803decf7183d3e7506efea568ea9189b234100",
     "figures/supplementary_06_verification_bounds.svg": "db7b72e2f0fe7198e364fc8aea2b46e8fd1eb1819e4a1678fbeef9cf9f30a7bc",
     "figures/supplementary_06_verification_bounds.png": "6bc67392bca02c64c3f7cc462723d8c8b0cf8933fc714f46757b71811574263e",
-    "results/publication_tables/table_01_matched_adoption.csv": "bca1c854ed86290b5049cd3597f6d2865ee0639ef2a84c7365cc51a3d25d62ac",
-    "results/publication_tables/table_02_lexical_statistics.csv": "7a83b148d2d764bf403dc184c1d0498fec452b3cb2c186fafa4f1d31985da64f",
-    "results/publication_tables/table_03_semantic_statistics.csv": "33bb4cdaa4485b14e00f1f16dac0d4619d7eda2b94620086b0784b466e462833",
-    "results/publication_tables/table_04_conditional_precision.csv": "7581ac33278a28fc1c4d6f68c8bd89854ce29646bf1a23116a0fb9727d94a8e9",
-    "results/publication_tables/table_05_mechanistic_evidence.csv": "8b3cde4126380b62a50217350c989cc345d4637591d0b836c1c8d4469dd944a8",
-    "results/publication_tables/table_06_annotation_provenance.csv": "d1e3c00e9ef831c7477a8cc5a5891f15aea1dd19e0c7a59c71d03e0e679274d7",
-    "results/publication_tables/table_07_training_exposure.csv": "ad95626c2587478f71289fe78ea69546ed126d39198bdabf610d6c932d6ad879",
-    "results/publication_tables/table_08_ambiguity_sensitivity.csv": "41d22e0ffdef73be1e82bb3ab4a26a5d1bac253b5c7b2f9ff9a5f512300d4b94",
-    "figures/figure_captions.csv": "3b07f68471ad5daf9445bbaeb8d8a8d0776c3ba4a9ca590591090694996a4e82",
+    "results/publication_tables/table_01_matched_adoption.csv": "71eb4dcab20f7c411c9c50b4d591330af4706c4f12026d3479e44aa5f39e560c",
+    "results/publication_tables/table_02_lexical_statistics.csv": "3538fd7f637a8193fa694cce73523a97284073fdbe676b230bb21da1e6b1233d",
+    "results/publication_tables/table_03_semantic_statistics.csv": "4136f01af654737a3ed93e06bbf7e914e03c8d7c576ff269414b072518c96f17",
+    "results/publication_tables/table_04_conditional_precision.csv": "6e4835f46d706fecbb47f01c72d1f9024c5377ebf34abe237cb31b407ac4f4dc",
+    "results/publication_tables/table_05_mechanistic_evidence.csv": "6d172b4026e858f5b5c20f3be6673d2dda5d69ad41b4a1ea0d83874383b15be0",
+    "results/publication_tables/table_06_annotation_provenance.csv": "9d6116a5e2a41b773f66550b1aecf5a5d4516a7203ffec383b9b82abc3f94627",
+    "results/publication_tables/table_07_training_exposure.csv": "9026eb3bca2d57231556d51cb5746eaaa2a5fa6c31bf5ba112e018c915c75839",
+    "results/publication_tables/table_08_ambiguity_sensitivity.csv": "9d5847b9af4ec575e249cbfa2953ec141885b9fd2486293559ed34783718e360",
+    "figures/figure_captions.csv": "28d9e9eef942331f2bfa602f868d0b91041e9454bec084eb4ac018c5299c44d2",
     "figures/figure_captions.md": "b66601667cb61bbe52fe52941dc758bc5df7db1925bc69db10d083fb522963f3",
-    "figures/publication_figure_index.csv": "d94d88705c359f16dc6c489428ab459be2f482f1e221645e85959596bf06a3b1"
+    "figures/publication_figure_index.csv": "c6a8d19350da1b734dc50c082741ccee103c8130288bf1498f109170005c922e"
   },
   "script_sha256": "8350aef9a33cb6787a97d3036a51c56c5af66bf6e0e67fcccf7cb63fc1afe255",
   "matplotlib_version": "3.11.2",
