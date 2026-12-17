@@ -1,0 +1,13 @@
+outcome,scope,family,tests,significant_holm,not_significant_holm
+strict_semantic,shipping,direct_method,5,5,0
+strict_semantic,shipping,factorial,9,3,6
+strict_semantic,community_events,direct_method,5,5,0
+strict_semantic,community_events,factorial,9,3,6
+strict_semantic,pooled,direct_method,5,5,0
+strict_semantic,pooled,factorial,9,4,5
+inclusive_semantic,shipping,direct_method,5,5,0
+inclusive_semantic,shipping,factorial,9,3,6
+inclusive_semantic,community_events,direct_method,5,5,0
+inclusive_semantic,community_events,factorial,9,4,5
+inclusive_semantic,pooled,direct_method,5,5,0
+inclusive_semantic,pooled,factorial,9,4,5
